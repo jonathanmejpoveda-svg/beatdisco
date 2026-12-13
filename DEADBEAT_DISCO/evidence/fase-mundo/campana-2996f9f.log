@@ -1,0 +1,29 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] hueco observado durante encuentro: {"id":"GAP-1","state":"warn","x":1070,"y":650,"hw":90.76610472953946,"hh":111.22623115707911,"warn":2.2,"life":8.414209942545263,"t":0.16680000000000292}
+[1280x800] sondeo daño 3 → 2
+[1280x800] sondeo daño 2 → 1
+[1280x800] sondeo daño 1 → 0
+[1280x800] observaciones de entidades en huecos activos (cuadros muestreados): {"activeFrames":168,"enemyInsideFrames":0,"friendlyProjectileInsideFrames":0,"hostileProjectileInsideFrames":0}
+[1280x800] sondeo real de huecos: aviso=true, activo=true, salida=false, retirada=false, colisión=false, vida=0, derrota=true
+[1280x800] traza de director/huecos (solo lectura): [{"time":0,"floor":0,"room":"r0","intent":"BUILD","response":null,"result":null,"pending":false,"gaps":[]},{"time":12.67,"floor":0,"room":"r2","intent":"BUILD","response":null,"result":null,"pending":false,"gaps":[]},{"time":15.75,"floor":0,"room":"r2","intent":"BUILD","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":16.63,"floor":0,"room":"r2","intent":"TRAP","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":23.65,"floor":0,"room":"r2","intent":"PRESSURE","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":30.68,"floor":0,"room":"r2","intent":"TEMPTATION","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":31.68,"floor":0,"room":"r2","intent":"TEMPTATION","response":"STAGE_GAP","result":"announced","pending":true,"gaps":[]},{"time":32.83,"floor":0,"room":"r2","intent":"TEMPTATION","response":"STAGE_GAP","result":"committed","pending":false,"gaps":[{"id":"GAP-1","state":"warn","x":1070,"y":650}]},{"time":35.02,"floor":0,"room":"r2","intent":"TEMPTATION","response":"STAGE_GAP","result":"committed","pending":false,"gaps":[{"id":"GAP-1","state":"on","x":1070,"y":650}]},{"time":36.7,"floor":0,"room":"r2","intent":"BREATHER","response":"STAGE_GAP","result":"committed","pending":false,"gaps":[{"id":"GAP-1","state":"on","x":1070,"y":650}]},{"time":39.72,"floor":0,"room":"r2","intent":"BREATHER","response":"SPAWN_LEAD","result":"committed","pending":false,"gaps":[{"id":"GAP-1","state":"on","x":1070,"y":650}]},{"time":41.22,"floor":0,"room":"r2","intent":"RECOVERY","response":"SPAWN_LEAD","result":"committed","pending":false,"gaps":[{"id":"GAP-1","state":"on","x":1070,"y":650}]}]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: No se observó ciclo completo de hueco con entradas reales
+    at file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:64:344 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v22.22.3
+EXIT=1
