@@ -10,3 +10,32 @@ export function ejectFromStageGaps(gaps,entity,radius){for(const g of gaps){if(g
 // Source fallback after ejection if solids reinsert the player into a gap.
 // The source ic/lc/Fc routines are represented here by Room.resolve.
 export function resolvePlayerStageGaps(room,player){if(!room.inGap(player.x,player.y,player.r+1))return false;ejectFromStageGaps(room.gaps,player,player.r+3);room.resolve(player);if(room.inGap(player.x,player.y,player.r+1)){const origin={x:player.x,y:player.y};for(let i=0;i<64;i++){const angle=i*Math.PI/8,distance=24+20*Math.floor(i/16),p={x:origin.x+Math.cos(angle)*distance,y:origin.y+Math.sin(angle)*distance,r:player.r+5};room.resolve(p);if(!room.inGap(p.x,p.y,player.r+1)&&(!room.boundary||room.boundary.contains(p.x,p.y,p.r))){player.x=p.x;player.y=p.y;break}}}return true}
+
+// Partial adapter for jc/L2 -> te2 -> ne2. It only proposes a candidate;
+// the source Gr scheduler and its announce/revalidation/commit are not ported.
+// Room's polygon and spatial hash replace the original Ps/tc/ec geometry.
+export function validateStageGap(room,player,gap,{pickups=[],turrets=[]}={}){
+ const {x,y,hw,hh}=gap,w=2*hw,h=2*hh;
+ if(x-hw<70||x+hw>room.width-70||y-hh<70||y+hh>room.height-70)return {ok:false,reason:'margen'};
+ if(Math.hypot(player.x-x,player.y-y)<Math.max(hw,hh)+110)return {ok:false,reason:'jugador'};
+ const overlaps=(a,m)=>a.x>x-hw-m&&a.x<x+hw+m&&a.y>y-hh-m&&a.y<y+hh+m;
+ if(pickups.some(a=>overlaps(a,26)))return {ok:false,reason:'pickup'};
+ if(turrets.some(a=>overlaps(a,30)))return {ok:false,reason:'torreta'};
+ if(w*h>room.width*room.height*.22)return {ok:false,reason:'área'};
+ const cell=28,cols=Math.ceil(room.width/cell),rows=Math.ceil(room.height/cell),total=cols*rows,blocked=new Uint8Array(total);
+ for(let row=0;row<rows;row++)for(let col=0;col<cols;col++){
+  const px=(col+.5)*cell,py=(row+.5)*cell,p={x:px,y:py,r:14};let hit=px<22||px>room.width-22||py<22||py>room.height-22||(room.boundary&&!room.boundary.contains(px,py,14));
+  if(!hit)hit=room.hash.query({x:px-14,y:py-14,w:28,h:28}).some(shape=>shape.r!==undefined?Math.hypot(px-shape.x,py-shape.y)<shape.r+14:(Math.hypot(px-Math.max(shape.x,Math.min(px,shape.x+shape.w)),py-Math.max(shape.y,Math.min(py,shape.y+shape.h)))<14));
+  if(!hit&&px>x-hw-14&&px<x+hw+14&&py>y-hh-14&&py<y+hh+14)hit=true;blocked[row*cols+col]=hit?1:0;
+ }
+ const index=(px,py)=>Math.max(0,Math.min(rows-1,Math.floor(py/cell)))*cols+Math.max(0,Math.min(cols-1,Math.floor(px/cell)));
+ const visited=new Uint8Array(total),start=index(room.width/2,room.height/2),queue=[start];visited[start]=1;
+ for(let i=0;i<queue.length;i++){const n=queue[i],col=n%cols;for(const next of [col>0?n-1:-1,col<cols-1?n+1:-1,n>=cols?n-cols:-1,n+cols<total?n+cols:-1])if(next>=0&&!visited[next]&&!blocked[next]){visited[next]=1;queue.push(next)}}
+ let free=0,isolated=0;for(let i=0;i<total;i++)if(!blocked[i]){free++;if(!visited[i])isolated++}
+ if(free/total<.55)return {ok:false,reason:'suelo'};if(isolated>2)return {ok:false,reason:'bolsillo'};const playerCell=index(player.x,player.y);if(!blocked[playerCell]&&!visited[playerCell])return {ok:false,reason:'aislamiento'};return {ok:true,free:free/total};
+}
+export function proposeStageGap(room,player,{zoneCount=0,pickups=[],turrets=[],random=Math.random,warnMul=1}={}){
+ if(room.gaps.length>=2||room.gaps.length+zoneCount>=3)return null;const positions=[];for(let y=110;y<=room.height-110;y+=60)for(let x=110;x<=room.width-110;x+=60)positions.push({x,y});
+ for(let i=positions.length-1;i>0;i--){const j=Math.floor(random()*(i+1))%(i+1);[positions[i],positions[j]]=[positions[j],positions[i]]}
+ for(const p of positions.slice(0,10)){const w=170+random()*150,h=130+random()*130,gap={kind:'gap',x:p.x,y:p.y,w,h,hw:w/2,hh:h/2,life:7+random()*5,warn:2.2*warnMul,t:0,state:'warn',outT:0,col:'#22d3ee'};if(validateStageGap(room,player,gap,{pickups,turrets}).ok)return gap}return null;
+}
