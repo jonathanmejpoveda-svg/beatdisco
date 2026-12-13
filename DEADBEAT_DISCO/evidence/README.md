@@ -90,3 +90,5 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 ### Comparaciones de la nueva fase
 
 `escenas/repro-47f81dd/` contiene capturas reproducibles del menú y entrada al HUB, contextos limpios a 1280×800 con controles normales. `escenas/menu-*-baseline.png` y `hub-modular-139e72a.png` son referencias anteriores a las mejoras. `escenas/smoke-2127aed.log` contiene smoke con estado simulado explícito; `escenas/campana-139e72a.log` y `residentes-139e72a/` son encuentro parcial con entradas reales, sin inyección. No confundir con una comparación de combate original/modular ni con campaña completa. El proceso `tools/compare-scenes.mjs` no calcula fidelidad ni sincroniza animaciones.
+
+`escenas/campana-2127aed.log` y `escenas/residentes-2127aed/` registran la campaña completa posterior con controles reales de bot, sin inyección y victoria persistida. TRAIDOR aparece recortado; no son escenas emparejadas con el original. No se observaron huecos en ese recorrido.

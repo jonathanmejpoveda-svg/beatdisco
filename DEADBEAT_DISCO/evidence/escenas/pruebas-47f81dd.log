@@ -1,0 +1,28 @@
+Build de código: 47f81dd
+  duration_ms: 0.804717
+  type: 'test'
+  ...
+1..253
+# tests 253
+# suites 0
+# pass 253
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5786.074306
+
+> deadbeat-disco-reconstruction@0.1.0 precheck
+> npm run assets
+
+
+> deadbeat-disco-reconstruction@0.1.0 assets
+> node tools/extract-assets.js
+
+Extraídos 91/91 recursos identificados; 641 entradas indexadas disponibles.
+
+> deadbeat-disco-reconstruction@0.1.0 check
+> node tools/check.js
+
+Sintaxis, JSON y recursos comprobados
+4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993  ../index.html
