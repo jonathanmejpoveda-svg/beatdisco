@@ -27,3 +27,7 @@ Para ejecutar, controles, recuperación y pruebas, consultar [README.md](README.
 ## Siguiente fase — IA (avance parcial)
 
 Se integró en campaña una adaptación del sprinter basada en las fórmulas base de `iu` y los estados de `eu`, con recursos `enemy_fanatic_*`, persistencia y comprobaciones automatizadas. La vida usa escala ×23 para coexistir con el daño modular aún sin normalizar. La asignación determinista, navegación y contacto son adaptaciones; selección por director, slots, anticipación, variantes, élites, otros tipos y residentes siguen pendientes. No es la IA original completa. En esta fase: `npm test` 34/34 y `npm run check` correctos; el smoke integrado se repetirá al cerrar las fases restantes.
+
+## Siguiente fase — HUB (avance parcial)
+
+Nueva partida empieza en el refugio: forma octogonal y seis posiciones de `buildHubSpace`, punto inicial, grieta al sur, dos líneas originales, entrada a campaña y retorno tras residente con desbloqueo de planta. Se guarda ubicación y planta abierta y se mantienen compatibles los guardados anteriores. La selección directa de la última planta, dibujo, colisiones y retorno inmediato son adaptaciones; faltan selector de círculos, estaciones completas, progresión permanente, narrativa, baliza, invasión, decorado y transiciones originales. `npm test` 36/36, `npm run check` y smoke Chromium en ambos tamaños (incluye HUB → campaña) correctos. El regreso se comprobó con una derrota simulada en test, no con una partida completa.

@@ -26,7 +26,7 @@ const lookupSource=source.replace(/\\\r?\n/g,'');
 const block=lookupSource.match(/window\.__DD_PORTABLE_MAP=\{([\s\S]*?)\};/);
 if(!block) throw Error('Mapa de recursos portable no encontrado');
 for(const m of block[1].matchAll(/"([^"]+)":window\.__DD_IMAGES_R1\[(\d+)\]/g)) portable.set(m[1],+m[2]);
-const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','npc_bartender_hub','menu_main_backdrop','logo_deadbeat_graffiti','enemy_dancer_walk','enemy_dancer_attack','enemy_dancer_death','enemy_fanatic_walk','enemy_fanatic_windup','enemy_fanatic_attack'];
+const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','npc_bartender_hub','menu_main_backdrop','logo_deadbeat_graffiti','enemy_dancer_walk','enemy_dancer_attack','enemy_dancer_death','enemy_fanatic_walk','enemy_fanatic_windup','enemy_fanatic_attack','floor_10_hub_checker','npc_dj_booth_world','hub_portal_frame'];
 const manifest={source:'../index.html',assets:{}}; mkdirSync(resolve(root,'assets/extracted'),{recursive:true});
 for(const id of ids){
  const escaped=id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

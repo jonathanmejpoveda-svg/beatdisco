@@ -176,6 +176,27 @@
       "availability": "embedded-image",
       "sha256": "27a9ec110954162fd919a8d2f4759fc0aa5b516b0cee5c4dbbb3a18ed3056ade"
     },
+    "floor_10_hub_checker": {
+      "path": "assets/extracted/floor_10_hub_checker.webp",
+      "index": 105,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_10_hub_checker.png\"]",
+      "availability": "embedded-image",
+      "sha256": "cc04e7ae7a83505e2b28e3db7c65fe4f514dbf42a8fa0b7a4c812ae501347e3e"
+    },
+    "npc_dj_booth_world": {
+      "path": "assets/extracted/npc_dj_booth_world.webp",
+      "index": 2,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/npc_dj_booth_world.png\"]",
+      "availability": "embedded-image",
+      "sha256": "49895f83c6d43857618c4be34ab9e3744d264dfd2a6d5a738c1abe924adea65e"
+    },
+    "hub_portal_frame": {
+      "path": "assets/extracted/hub_portal_frame.webp",
+      "index": 530,
+      "sourceReference": "window.__DD_IMAGES_R1[530]",
+      "availability": "embedded-image",
+      "sha256": "a675726b980a089dfb38439a8759d286f93975b2f151361644bf2efeb29876d0"
+    },
     "atlas_pixel_v5": {
       "path": "assets/extracted/atlas_pixel_v5.png",
       "index": 550,
