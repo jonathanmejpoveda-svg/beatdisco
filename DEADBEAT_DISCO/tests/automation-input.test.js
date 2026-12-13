@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {screenPoint} from '../tools/automation-input.mjs';
+test('puntería con ratón transforma coordenadas de mundo y cámara sin alterar el estado',()=>{const target={x:1000,y:600},camera={x:100,y:50,width:1800,height:1100},canvas={x:20,y:30,width:900,height:550};assert.deepEqual(screenPoint(target,camera,canvas),{x:470,y:305});assert.deepEqual(target,{x:1000,y:600})});
+test('puntería fuera de cámara se limita al área del lienzo',()=>{assert.deepEqual(screenPoint({x:5000,y:-10},{x:0,y:0,width:100,height:100},{x:10,y:20,width:300,height:200}),{x:309,y:21})});
