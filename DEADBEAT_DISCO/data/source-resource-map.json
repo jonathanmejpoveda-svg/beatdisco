@@ -8,7 +8,7 @@
     "withSourceAlias": 636,
     "withRuntimeMentionCandidates": 285,
     "unresolved": 594,
-    "integrated": 71
+    "integrated": 74
   },
   "records": [
     {
@@ -20489,9 +20489,14 @@
           "offset": 24585069
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_fox_crest_emblem"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": false,
       "unresolved": true
@@ -22013,9 +22018,14 @@
           "offset": 24587835
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_dj_shrine"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": false,
       "unresolved": true
@@ -22135,9 +22145,14 @@
           "offset": 24587976
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_pista_medallion"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": false,
       "unresolved": true

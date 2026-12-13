@@ -741,6 +741,27 @@
       "availability": "embedded-image",
       "sha256": "9c055e18a593fd6dc96b074a3be121001fe3f28a4d0596e5d9ed5dc4415d077d"
     },
+    "hub_fox_crest_emblem": {
+      "path": "assets/extracted/hub_fox_crest_emblem.webp",
+      "index": 557,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_fox_crest_emblem",
+      "availability": "embedded-image",
+      "sha256": "89975f17109bfbd78c2e3c88c7339c9fd5e730e350bab7bec6f43aed4b34fd13"
+    },
+    "hub_dj_shrine": {
+      "path": "assets/extracted/hub_dj_shrine.webp",
+      "index": 593,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_dj_shrine",
+      "availability": "embedded-image",
+      "sha256": "bb4874835cc46af3be86cff20db150ea1769621519708b29a613a5af989d5771"
+    },
+    "hub_pista_medallion": {
+      "path": "assets/extracted/hub_pista_medallion.webp",
+      "index": 596,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_pista_medallion",
+      "availability": "embedded-image",
+      "sha256": "94a08ccf80035a623fe1f6bc1ed2c007afcd7ddb13251f78d0447d1fbd175eca"
+    },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",
       "index": 619,

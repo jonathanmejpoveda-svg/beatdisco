@@ -9,10 +9,10 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 103,
-    "integrated": 71,
+    "loaded": 106,
+    "integrated": 74,
     "comparedPixels": 60,
-    "pendingIntegration": 583,
+    "pendingIntegration": 580,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -19930,11 +19930,18 @@
       ],
       "visiblePixels": 131781,
       "extractedPath": "assets/extracted/all/557.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_fox_crest_emblem"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_fox_crest_emblem.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21010,11 +21017,18 @@
       ],
       "visiblePixels": 208059,
       "extractedPath": "assets/extracted/all/593.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_dj_shrine"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_dj_shrine.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21100,11 +21114,18 @@
       ],
       "visiblePixels": 260984,
       "extractedPath": "assets/extracted/all/596.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_pista_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_pista_medallion.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
