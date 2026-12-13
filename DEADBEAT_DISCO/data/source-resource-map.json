@@ -8,7 +8,7 @@
     "withSourceAlias": 636,
     "withRuntimeMentionCandidates": 285,
     "unresolved": 594,
-    "integrated": 69
+    "integrated": 71
   },
   "records": [
     {
@@ -2008,9 +2008,13 @@
           "offset": 24855936
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "player_walk_02"
+      ],
+      "modularUsage": [
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -2054,9 +2058,13 @@
           "offset": 24855989
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "player_walk_03"
+      ],
+      "modularUsage": [
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false

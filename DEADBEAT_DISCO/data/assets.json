@@ -113,6 +113,20 @@
       "availability": "embedded-image",
       "sha256": "b9490f960dafc21ddcdfda6b7dccef727b3e3625ce32fb8d6df730b3e6d4b346"
     },
+    "player_walk_02": {
+      "path": "assets/extracted/player_walk_02.webp",
+      "index": 63,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_walk_02.png\"]",
+      "availability": "embedded-image",
+      "sha256": "36d4d21b97759cc6721fd2f03a2a81ca644c7ee4545080a52ff019ce37407685"
+    },
+    "player_walk_03": {
+      "path": "assets/extracted/player_walk_03.webp",
+      "index": 64,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_walk_03.png\"]",
+      "availability": "embedded-image",
+      "sha256": "8269f69ae1dc4c452cba324cd67f569d5958d88e6f85dc6aed17b7fb2a9b0d99"
+    },
     "npc_bartender_hub": {
       "path": "assets/extracted/npc_bartender_hub.webp",
       "index": 1,

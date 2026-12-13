@@ -9,10 +9,10 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 100,
-    "integrated": 69,
+    "loaded": 102,
+    "integrated": 71,
     "comparedPixels": 60,
-    "pendingIntegration": 585,
+    "pendingIntegration": 583,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -2095,11 +2095,17 @@
       ],
       "visiblePixels": 44150,
       "extractedPath": "assets/extracted/all/63.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "player_walk_02"
+      ],
+      "modularPaths": [
+        "assets/extracted/player_walk_02.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -2127,11 +2133,17 @@
       ],
       "visiblePixels": 45929,
       "extractedPath": "assets/extracted/all/64.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "player_walk_03"
+      ],
+      "modularPaths": [
+        "assets/extracted/player_walk_03.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,

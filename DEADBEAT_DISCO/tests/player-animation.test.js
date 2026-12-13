@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {advanceWalk,walkSprite} from '../src/player-animation.js';
+test('source stride advances through four frames and stops without resetting phase',()=>{let phase=0;const frames=[];for(let i=0;i<4;i++){const r=advanceWalk(phase,1/13.02,210,0,0);phase=r.phase;frames.push(r.frame)}assert.deepEqual(frames,[1,2,3,0]);assert.deepEqual(advanceWalk(phase,1,0,0),{phase,frame:null});assert.equal(walkSprite(null),'player_idle_00')});
+test('backwards reverses the order and speed is clamped',()=>{assert.equal(advanceWalk(0,.01,-210,0,0).frame,3);assert.equal(advanceWalk(0,.1,20,0).phase,.45);assert.equal(advanceWalk(0,.1,1000,0).phase,1.4500000000000002);assert.equal(walkSprite(3),'player_walk_03')});
