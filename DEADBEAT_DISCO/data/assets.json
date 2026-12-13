@@ -197,6 +197,27 @@
       "availability": "embedded-image",
       "sha256": "a675726b980a089dfb38439a8759d286f93975b2f151361644bf2efeb29876d0"
     },
+    "enemy_chef_walk": {
+      "path": "assets/extracted/enemy_chef_walk.webp",
+      "index": 389,
+      "sourceReference": "window.__DD_IMAGES_R1[389]",
+      "availability": "embedded-image",
+      "sha256": "01188e9b984c55e5226ec4b95024c525d94b85069aeb3fcb16260003535ff478"
+    },
+    "enemy_chef_windup": {
+      "path": "assets/extracted/enemy_chef_windup.webp",
+      "index": 390,
+      "sourceReference": "window.__DD_IMAGES_R1[390]",
+      "availability": "embedded-image",
+      "sha256": "ab83c65b7b9cb3e4d223b4b3e21800fa5922dff511c4a51eecb2ab7b1630d14e"
+    },
+    "enemy_chef_attack": {
+      "path": "assets/extracted/enemy_chef_attack.webp",
+      "index": 391,
+      "sourceReference": "window.__DD_IMAGES_R1[391]",
+      "availability": "embedded-image",
+      "sha256": "29445caf4bfe5069acd073342f9dd9ad0f41227e462a5880d1e30cb55a29a188"
+    },
     "atlas_pixel_v5": {
       "path": "assets/extracted/atlas_pixel_v5.png",
       "index": 550,

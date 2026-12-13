@@ -47,3 +47,7 @@ Se recuperó `dd-opening-24`, con 16 recursos originales del mapa portable, intr
 ## Integración global de esta fase
 
 El smoke real recorre menú → intro → HUB (desplazamiento con teclado hasta la grieta) → descenso → campaña → combate → tienda → guardado → residente → HUB → siguiente planta. El objetivo de combate, créditos, cambio a tienda y derrota del residente se preparan desde el test: **no es una partida completa ni prueba de equilibrio o navegación integral**. Las simulaciones validan que el flujo y la persistencia conectados no son demostraciones aisladas. La IA, HUB, tienda y audio siguen siendo parciales; los sistemas esenciales y recursos de otros subsistemas aún no están completamente recuperados. No se han identificado archivos de audio/vídeo Base64 `data:audio/` o `data:video/`; otras asociaciones/recursos no investigados suficientemente siguen sin catalogar, no se declaran inexistentes.
+
+## Continuación de IA — tanque
+
+Además del sprinter se adaptaron las fases `advance`, `windup`, `charge` y `recover` del tanque (`eu`), estadísticas base de `iu` e imágenes `enemy_chef_*`. Mantiene la escala ×23 y la selección determinista de adaptación. Sin sectores, ataque por turnos, director, predicción de velocidad ni variantes originales; dancer, speaker, guardianes y residentes siguen sin su IA original. `npm test` **43/43**, `npm run check` y smoke Chromium en ambos tamaños han pasado después de esta integración.

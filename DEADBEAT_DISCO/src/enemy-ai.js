@@ -33,3 +33,27 @@ export function updateSprinter(e,player,dt,clearPath){
  }
  return {x:vx*speed*dt,y:vy*speed*dt};
 }
+
+// Partial port of the tank advance/windup/charge/recover branch of eu.
+// The original's sectors, velocity prediction and attack slot scheduler remain absent.
+export function updateTank(e,player,dt,clearPath){
+ let dx=player.x-e.x,dy=player.y-e.y,d=Math.hypot(dx,dy)||1;dx/=d;dy/=d;
+ let vx=0,vy=0,speed=0;
+ const aim=()=>{e.aimX=dx;e.aimY=dy};
+ const path=()=>clearPath(e,e.aimX,e.aimY,2.5*e.speed*.5+e.r+8);
+ if(!e.st)e.st='advance';
+ if(e.st==='advance'){
+  vx=dx;vy=dy;speed=.55*e.speed;
+  if(d<165){aim();if(path()){e.st='windup';e.stT=.88;e.aimLocked=false}}
+ }else if(e.st==='windup'){
+  e.stT-=dt;if(!e.aimLocked)aim();if(e.stT<=.28)e.aimLocked=true;
+  if(e.stT<=0){if(path()){e.st='charge';e.stT=.5;e.charging=true}else{e.st='recover';e.stT=.5;e.charging=false;e.aimLocked=false}}
+ }else if(e.st==='charge'){
+  vx=e.aimX;vy=e.aimY;speed=2.5*e.speed;e.stT-=dt;
+  if(e.stT<=0){e.st='recover';e.stT=.9;e.charging=false;e.aimLocked=false}
+ }else if(e.st==='recover'){
+  vx=-e.aimX;vy=-e.aimY;speed=.4*e.speed;e.stT-=dt;
+  if(e.stT<=0){e.st='advance';e.aimLocked=false}
+ }
+ return {x:vx*speed*dt,y:vy*speed*dt};
+}
