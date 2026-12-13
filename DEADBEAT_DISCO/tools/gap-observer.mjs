@@ -23,6 +23,9 @@ export function installGapObserver(host=window,options={}){
    if(r.status!=='invalid-transition')r.status=reason?'interrupted':last==='out'&&r.events.some(e=>e.state==='warn')&&r.events.some(e=>e.state==='on')?'complete':last==='out'?'incomplete-observation':'unexpected-disappearance';
    tracked.delete(key);
   }
+  // A later center inside the former footprint, with no active gap touching
+  // the player's circle, is an observation of re-entry, not proof of a full path.
+  const p=g.player;if(p&&!g.dead)for(const r of records){if(r.status!=='complete'||r.reentered||r.floor!==g.floor||r.room!==room.id)continue;if(p.x<r.x-r.hw||p.x>r.x+r.hw||p.y<r.y-r.hh||p.y>r.y+r.hh)continue;const blocked=(room.gaps||[]).some(z=>{if(z.state!=='on')return false;const x=Math.max(z.x-z.hw,Math.min(p.x,z.x+z.hw)),y=Math.max(z.y-z.hh,Math.min(p.y,z.y+z.hh));return Math.hypot(p.x-x,p.y-y)<(p.r||0)});if(!blocked)r.reentered={...stamp(g,wall),x:p.x,y:p.y};}
  }
  host.__gapLifecycle={records,announcements,sample};
  if(options.auto!==false){const run=wall=>{sample(host.DEADBEAT?.game,wall);host.requestAnimationFrame(run)};host.requestAnimationFrame(run)}
