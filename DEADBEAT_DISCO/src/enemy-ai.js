@@ -76,3 +76,7 @@ export function updateSpeaker(e,player,dt,pursue,clearPath,emit){
  else if(e.st==='windup'){e.stT-=dt;if(!e.aimLocked)aim();if(e.stT<=.24)e.aimLocked=true;if(e.stT<=0){const a=Math.atan2(e.aimY,e.aimX);if(clearPath(e,ux,uy,d))for(let i=-1;i<=1;i++){const angle=a+.22*i;emit({x:e.x+Math.cos(angle)*(e.r+6),y:e.y+Math.sin(angle)*(e.r+6),vx:190*Math.cos(angle),vy:190*Math.sin(angle),r:6,life:0,maxLife:3.6,color:'#2dd4bf',pattern:'speaker'})}e.st='recover';e.stT=.35;e.aimLocked=false}}
  else{mv={x:-e.aimX*.3*e.speed*dt,y:-e.aimY*.3*e.speed*dt};e.stT-=dt;if(e.stT<=0)e.st='kite'}return mv;
 }
+
+// Source dd-engine-v88, projectile collision branch: tank braces toward its
+// locked aim during windup/charge and takes 45% damage from the front.
+export function enemyHitMultiplier(enemy,projectile){if(enemy.type!=='tank'||!['windup','charge'].includes(enemy.st))return 1;const incoming=Math.atan2(-projectile.vy,-projectile.vx),facing=Math.atan2(enemy.aimY,enemy.aimX);let delta=Math.abs(incoming-facing)%(2*Math.PI);if(delta>Math.PI)delta=2*Math.PI-delta;return delta<1.22?.45:1}
