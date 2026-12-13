@@ -35,8 +35,12 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
 // by the modular room's boundary resolver; no source director/gap system.
 export function placeResidentZones(boss,player,room){
  const type=boss.zonePattern.type,r=type==='elec'?126:122,limit=type==='elec'?2:3,remaining=Math.max(0,limit-boss.zones.length),chosen=[];
- for(let i=0;i<12&&chosen.length<remaining;i++){const a=.73*(boss.finalPatternIndex||0)+(boss.finalStage===3?.38:0)+i*Math.PI/6,d=250+i%3*42,p=freePoint(room,player.x+Math.cos(a)*d,player.y+Math.sin(a)*d,r+55);if(!p||Math.hypot(p.x-player.x,p.y-player.y)<r+72||boss.zones.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<r+z.r+35)||chosen.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<2*r+45))continue;chosen.push(p)}
- for(const p of chosen)boss.zones.push({type,x:p.x,y:p.y,r,life:type==='elec'?3.35:3.55,warn:type==='elec'?1.7:1.45,t:0,state:'warn',outT:0,dmgT:0,pulseT:0,zapHit:false,enT:0});
+ const accept=p=>{if(Math.hypot(p.x-player.x,p.y-player.y)<r+72||boss.zones.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<r+z.r+35)||chosen.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<2*r+45))return;chosen.push(p)};
+ // Qs constrains to the arena boundary only; it does not resolve props.
+ for(let i=0;i<12;i++){const a=.73*(boss.finalPatternIndex||0)+(boss.finalStage===3?.38:0)+i*Math.PI/6,d=250+i%3*42,x=player.x+Math.cos(a)*d,y=player.y+Math.sin(a)*d,p=room.boundary?room.boundary.project({x,y},r+55):{x:Math.max(r+55,Math.min(room.width-r-55,x)),y:Math.max(r+55,Math.min(room.height-r-55,y))};accept(p)}
+ // du fallback uses the source arena's rectangular coordinates without Qs.
+ for(const [x,y] of [[.18,.22],[.82,.22],[.82,.78],[.18,.78],[.5,.18],[.5,.82]]){if(chosen.length>=remaining)break;accept({x:room.width*x,y:room.height*y})}
+ for(const p of chosen.slice(0,remaining))boss.zones.push({type,x:p.x,y:p.y,r,life:type==='elec'?3.35:3.55,warn:type==='elec'?1.7:1.45,t:0,state:'warn',outT:0,dmgT:0,pulseT:0,zapHit:false,enT:0});
  if(chosen.length)boss.finalPatternIndex++;return chosen.length>0;
 }
 // jc/ae2 damages Ta, not sr. Base enemy HP uses the modular x23 scale.
