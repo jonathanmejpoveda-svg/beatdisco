@@ -14,6 +14,7 @@ function mentions(id){if(id.length<5)return [];const term=JSON.stringify(id),mat
 const knownPlayer=new Set(['player_idle_00','player_walk_00','player_walk_01','player_walk_02','player_walk_03','player_shoot_00','player_fire2','player_hurt_00','player_roll_00','player_death_00','player_boost_00','hero_walk_00','hero_walk_01','hero_walk_02','hero_walk_03']);
 const records=inventory.resources.map(r=>{const index=/^__DD_IMAGES_R1\[(\d+)\]$/.exec(r.id),i=index?+index[1]:null,a=aliases.get(i)||[],entries=meta.get(i)||[],names=[...new Set([...r.originalIdentifiers,...entries.map(x=>x.id),...a.map(x=>x.id),...(r.portableAliases||[])])],refs=names.filter(x=>!x.startsWith('window.')).flatMap(mentions).slice(0,12);let exact=null,condition=null;
  if(i===636){exact='dd-ui-24: menuBackdropSrc';condition='fondo de menú principal y transición principal'}
+ else if([557,593,596].includes(i)){exact=i===593?'dd-engine-v88: buildHubSpace / hub_dj_shrine':'dd-engine-v88: drawHubFloorLayer / '+(i===557?'hub_fox_crest_emblem':'hub_pista_medallion');condition='decoración del HUB cuando el recurso está disponible'}
  else if(i===550){exact='dd-engine-v88: d.atlas / Yb';condition='atlas de píxeles, también usado como alternativa'}
  else if(i===619){exact='dd-ui-24: __DDM_GET_V5 / jc.drawZones';condition='hueco de escenario, según ciclo de aviso/activación'}
  else if(entries.some(x=>knownPlayer.has(x.id))){exact='dd-world-24: resolvePlayerPose / drawProtagonist';condition='pose elegida por estado, movimiento, arma y ángulo; algunas requieren separación cintura'}

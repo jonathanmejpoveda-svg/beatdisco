@@ -4,10 +4,10 @@
   "method": "referencias estáticas y selectores identificados; candidatos no demuestran uso en ejecución",
   "counts": {
     "records": 654,
-    "originalFunctionIdentified": 60,
+    "originalFunctionIdentified": 63,
     "withSourceAlias": 636,
     "withRuntimeMentionCandidates": 285,
-    "unresolved": 594,
+    "unresolved": 591,
     "integrated": 74
   },
   "records": [
@@ -20479,9 +20479,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: drawHubFloorLayer / hub_fox_crest_emblem",
+      "condition": "decoración del HUB cuando el recurso está disponible",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -20498,8 +20498,8 @@
       ],
       "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[558]",
@@ -21998,9 +21998,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_dj_shrine",
+      "condition": "decoración del HUB cuando el recurso está disponible",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22027,8 +22027,8 @@
       ],
       "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[594]",
@@ -22135,9 +22135,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: drawHubFloorLayer / hub_pista_medallion",
+      "condition": "decoración del HUB cuando el recurso está disponible",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22154,8 +22154,8 @@
       ],
       "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[597]",
