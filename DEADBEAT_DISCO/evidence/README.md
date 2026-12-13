@@ -69,3 +69,12 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `audio-165070a.log`: prueba controlada de secuenciador y señales simuladas; `smoke-165070a.log`: viewports de escritorio y móvil con estado simulado donde indica. No equivalen a escucha física, tacto real ni partida íntegra.
 - `audio-soak-de5eca4.log`: 60 s en HUB con audio, entrada real, CDP y GC explícito; registra heap JS, DOM y listeners antes/después, sin escrituras de estado. No mide memoria nativa de audio ni demuestra ausencia de fugas; otra campaña corría simultáneamente.
 - `campana-reactiva-de5eca4.log`: repetición sobre código fijado `de5eca4`, salida 0, diez residentes y victoria persistente sin escribir estado. La traza sobrevive recargas: no hubo reacción ni hueco en esta ruta. El sondeo de audio se ejecutó parcialmente en paralelo.
+
+## Integración cruzada
+
+- `cruzada-colision-3f705da.log`: salida 0 con copia fijada `3f705da`, controles reales sin escribir estado; choque observado contra hueco activo en ausencia de sólido detectado, ciclo completo y vida 2. Es un sondeo en campaña, no una campaña completa; coincidió con otros procesos Chromium.
+- `cruzada-audio-459c322.log`: salida 0, smoke de audio con señales de jefe simuladas sobre copia fijada; no es escucha física.
+- `cruzada-campana-1-3f705da.log` y `cruzada-campana-2-3f705da.log`: salida 0 cada una, build fija `3f705da`, diez residentes y victoria modular conservada al recargar con entradas reales y sin escribir estado. La primera registró la respuesta `SPAWN_LEAD` (todavía sin efecto), la segunda ninguna; ninguna observó anuncios ni huecos.
+- `cruzada-campana-3-459c322.log`: salida 0, diez residentes y victoria persistente sobre build fija con las nuevas señales musicales `xi`, sin escribir estado. No hubo respuesta ni hueco registrado.
+- `cruzada-campana-4-b4d9184.log`: salida 0, diez residentes y victoria persistente sobre build fija que incluye la corrección de cupos, sin escribir estado. No hubo respuesta ni hueco registrado.
+- Las cuatro campañas se solaparon en parte y usan bot y Chromium headless de escritorio; el número de repeticiones no verifica tacto físico, escucha, paridad, ni rendimiento aislado. La prueba de colisión es separada y no debe atribuirse a estas campañas.

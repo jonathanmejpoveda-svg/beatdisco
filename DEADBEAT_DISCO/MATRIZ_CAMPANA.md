@@ -16,6 +16,21 @@ Inspección del HTML suministrado `../index.html` (SHA-256 en `data/source-catal
 | Cinemáticas | Introducción y descenso de `dd-opening-24`, código `dd-cine-24` y `CINE_SCENES` del motor. | Introducción y descenso recuperados con puente modular y salto. | Cinemáticas narrativas, residentes y resto de transiciones; no se han visto enteras en tiempo real. |
 | Victoria / derrota / guardado | Condiciones de daño `wp`, cámara y retorno `canReturnToHubNow`/`returnToHubFromMilestone`, persistencia original. | Derrota, reinicio, retorno y victoria del núcleo **adaptados**, guardado modular independiente. | Mecánicas originales de final, baliza y guardados originales; no son intercambiables. |
 
+
+## Integración cruzada — estado actualizado (07a79e8)
+
+Esta tabla actualiza las afirmaciones históricas posteriores. «Integración» significa pruebas controladas salvo que se indique expresamente navegador; no implica paridad. Cuatro campañas adicionales completaron los diez residentes con victoria persistente en Chromium, sobre builds fijadas y sin modificar estado; ninguna observó huecos (el choque se observó en sondeo separado). El smoke de audio utiliza señales simuladas.
+
+| Sistema | Recuperado / integrado | Validación individual y cruzada | Adaptado / pendiente |
+|---|---|---|---|
+| Director y coordinación | Fórmulas y cupos parciales `Lp/Gp/Up/Cp`; corrección de exención de limpieza a 1–4 enemigos vivos. | Perfiles y slots individuales; grupo de seis y reducción a cuatro en `cross-integration.test.js`. | `Ko/Jo`, oleadas, respuesta de aparición/láser/barrera, sectores y comportamiento específico completos pendientes. La equivalencia de limpieza por grupo vivo es aproximada. |
+| Huecos, rutas y combate | Ciclo `jc`, propuesta y corredor de residente; comprobación conservadora de la unión de huecos activos/anunciados. | Pruebas controladas de conectividad conjunta, anillo interrumpido y conservación de proyectiles. Sondeo real `cruzada-colision-3f705da.log`: choque contra hueco activo y ciclo completo mediante teclas, sin escribir estado. | Geometría de sala y comprobación conjunta adaptadas; una colisión no valida todas las rutas, esquivas ni posibles escenarios. No hay bloqueo general de enemigos/proyectiles en llamadas fuente inspeccionadas. |
+| Zonas y auxiliares | `ae2` elimina enemigos muertos inmediatamente; adaptador impide su actuación y retira protección antes del impacto de proyectil. | Dos pruebas de orden y prueba simultánea de ocho auxiliares; cancelación de aviso al morir el jefe. | Faltan interacciones específicas y geometría original completa; pruebas controladas, no prueba de todos los residentes. |
+| Fases y música | `xi` recuperada para jefe, despeje y descenso; eventos de fase posteriores al cambio y sin tono duplicado del núcleo. | Fases y señal únicas en integración controlada; smoke de audio `cruzada-audio-459c322.log` usa señales simuladas. | Conductor, mezcla y resto de eventos incompletos; falta escucha física y análisis largo de audio nativo. |
+| Efectos | Ráfagas parciales `vs`, visuales y algunos tonos recuperados. | Pruebas existentes controladas; campañas observan juego y errores, no equivalencia audiovisual. | Persisten recursos/ramas no conectados; anclajes de sprites y efectos originales pendientes. |
+| Derrota, reinicio, persistencia | Guardado modular, limpieza al entrar y cancelación de anuncios. | Pruebas de derrota/reintento previas; cien transiciones controladas sin pago duplicado ni restos. | Guardado y final originales no portados; faltan estrés de sesiones largas y hardware real. |
+
+
 ## Identidad específica de cada cámara en la fuente
 
 Los patrones siguientes son datos originales; los cinco están conectados parcialmente a los residentes correspondientes. La implementación no reproduce todas las interacciones con el director y el entorno.
