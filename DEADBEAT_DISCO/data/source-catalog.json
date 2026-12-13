@@ -14,6 +14,16 @@
       "Ye",
       "We"
     ],
+    "additionalVariables": [
+      "sa",
+      "Zl",
+      "ho",
+      "go",
+      "mu",
+      "Ao",
+      "ei",
+      "ai"
+    ],
     "note": "Literales recuperados; las reglas que los transforman no están todas migradas."
   },
   "rooms": [
@@ -12029,5 +12039,420 @@
     "shielded": true,
     "final": true,
     "rule": "REGLA · Tres fases: barrido con hueco, anillos y zonas eléctricas, y sobrecarga con fuego marcado."
+  },
+  "circles": [
+    {
+      "id": 1,
+      "nombre": "CÍRCULO I · LIMBO",
+      "desde": 1,
+      "hasta": 11,
+      "color": "#9fb3c8",
+      "foco": "SALA DE ESPERA · INVITACIÓN 001 · salida pendiente."
+    },
+    {
+      "id": 2,
+      "nombre": "CÍRCULO II · LUJURIA",
+      "desde": 12,
+      "hasta": 22,
+      "color": "#f472b6",
+      "foco": "SALÓN DE LOS DESEOS · rompe la persecución."
+    },
+    {
+      "id": 3,
+      "nombre": "CÍRCULO III · GULA",
+      "desde": 23,
+      "hasta": 33,
+      "color": "#f59e0b",
+      "foco": "BANQUETE INTERMINABLE · conserva sitio para escapar."
+    },
+    {
+      "id": 4,
+      "nombre": "CÍRCULO IV · AVARICIA",
+      "desde": 34,
+      "hasta": 44,
+      "color": "#eab308",
+      "foco": "CLUB VIP · compra ahora o espera al residente."
+    },
+    {
+      "id": 5,
+      "nombre": "CÍRCULO V · IRA",
+      "desde": 45,
+      "hasta": 55,
+      "color": "#ef4444",
+      "foco": "PISTA DE LAS PELEAS · cambia de diagonal."
+    },
+    {
+      "id": 6,
+      "nombre": "CÍRCULO VI · HEREJÍA",
+      "desde": 56,
+      "hasta": 66,
+      "color": "#a855f7",
+      "foco": "CATEDRAL DEL RUIDO · acólitos antes que oficiante."
+    },
+    {
+      "id": 7,
+      "nombre": "CÍRCULO VII · VIOLENCIA",
+      "desde": 67,
+      "hasta": 77,
+      "color": "#dc2626",
+      "foco": "MATADERO DE LA PISTA · guarda un corredor libre."
+    },
+    {
+      "id": 8,
+      "nombre": "CÍRCULO VIII · FRAUDE",
+      "desde": 78,
+      "hasta": 88,
+      "color": "#22d3ee",
+      "foco": "CLUB DE LOS ESPEJOS · mira la barra, no el reflejo."
+    },
+    {
+      "id": 9,
+      "nombre": "CÍRCULO IX · TRAICIÓN",
+      "desde": 89,
+      "hasta": 99,
+      "color": "#7dd3fc",
+      "foco": "LA ÚLTIMA SALA · escucha el silencio, lee el barrido."
+    },
+    {
+      "id": 10,
+      "nombre": "NÚCLEO FINAL · LA ÚLTIMA CANCIÓN",
+      "desde": 100,
+      "hasta": 100,
+      "color": "#fde047",
+      "foco": "LA ÚLTIMA CANCIÓN · tres fases anunciadas."
+    }
+  ],
+  "floorThemes": [
+    {
+      "key": "limbo",
+      "name": "LIMBO",
+      "bpm": 118,
+      "ident": "Vestíbulo de los que nunca llegaron a entrar. El DJ recibe al jugador como si todavía pudiera irse.",
+      "genre": "electrónica ambiental · breaks apagados y ecos",
+      "degrade": 0.05
+    },
+    {
+      "key": "lujuria",
+      "name": "LUJURIA",
+      "bpm": 126,
+      "ident": "Enemigos veloces que persiguen y obligan a moverse. Las salas juegan con la atracción.",
+      "genre": "electroclash · synthwave oscuro y bajos sensuales",
+      "degrade": 0.16
+    },
+    {
+      "key": "gula",
+      "name": "GULA",
+      "bpm": 132,
+      "ident": "El exceso ocupa la pista. En una sala ancla, el modificador pegajoso altera la velocidad de ambos bandos.",
+      "genre": "techno pesado · percusión contundente y bajos saturados",
+      "degrade": 0.28
+    },
+    {
+      "key": "avaricia",
+      "name": "AVARICIA",
+      "bpm": 122,
+      "ident": "Laberinto de cajas fuertes y salones privados. Gastar ahora, guardar créditos o arriesgar.",
+      "genre": "house oscuro · electro y ritmos mecánicos",
+      "degrade": 0.34
+    },
+    {
+      "key": "ira",
+      "name": "IRA",
+      "bpm": 148,
+      "ident": "Mosh pit: los enemigos embisten, flanquean y fuerzan esquivas. El escenario cambia, pero siempre deja respuesta.",
+      "genre": "industrial techno · EBM y percusión agresiva",
+      "degrade": 0.44
+    },
+    {
+      "key": "herejia",
+      "name": "HEREJÍA",
+      "bpm": 138,
+      "ident": "Antiguo templo reconvertido en discoteca. Hay que identificar la amenaza principal antes de disparar.",
+      "genre": "darkwave · órganos distorsionados y techno ritual",
+      "degrade": 0.54
+    },
+    {
+      "key": "violencia",
+      "name": "VIOLENCIA",
+      "bpm": 160,
+      "ident": "Máxima agresividad: área, perforación, rebotes y sinergias deciden. Geometría peligrosa, nunca injusta.",
+      "genre": "hardcore techno · gabber y percusión industrial",
+      "degrade": 0.64
+    },
+    {
+      "key": "fraude",
+      "name": "FRAUDE",
+      "bpm": 168,
+      "ident": "Señales falsas solo en el decorado; puertas y telegráficos siguen siendo honestos. Lee la barra del jefe.",
+      "genre": "glitch · IDM y breakbeat fragmentado",
+      "degrade": 0.76
+    },
+    {
+      "key": "traicion",
+      "name": "TRAICIÓN",
+      "bpm": 118,
+      "ident": "El ruido desaparece y el hielo es ornamental. Barridos y zonas castigan el movimiento previsible.",
+      "genre": "ambient glacial · subgraves y pulsos aislados",
+      "degrade": 0.88
+    },
+    {
+      "key": "nucleo",
+      "name": "NÚCLEO FINAL",
+      "bpm": 146,
+      "ident": "El fondo del club. Aquí se decide quién controla la última canción.",
+      "genre": "subgraves a plena carga · la melodía sin disfraz",
+      "degrade": 1
+    }
+  ],
+  "passives": {
+    "needle": {
+      "name": "AGUJA DE VINILO",
+      "icon": "↠",
+      "rarity": 0,
+      "desc": "Un blanco adicional por proyectil primario. Se calcula al disparar; no se acumula por frame.",
+      "effect": "pierce",
+      "limit": 1
+    },
+    "lowpass": {
+      "name": "FILTRO DE BAJOS",
+      "icon": "◌",
+      "rarity": 0,
+      "desc": "Al rodar, ralentiza enemigos a 115 px durante 0,85 s. No afecta a la vida del jefe.",
+      "effect": "rollSlow",
+      "cooldown": 1.5
+    },
+    "magnet": {
+      "name": "IMÁN DE CABINA",
+      "icon": "⊙",
+      "rarity": 0,
+      "desc": "Atrae pickups ordinarios a 150 px. Nunca abre cofres ni decide por ti.",
+      "effect": "magnet",
+      "limit": 150
+    },
+    "pact": {
+      "name": "SELLO DEL DJ",
+      "icon": "◆",
+      "rarity": 0,
+      "desc": "Sala sin daño: +1 escudo (tope 2). Si está lleno: +35 CR. Una vez por sala.",
+      "effect": "clear",
+      "limit": 1
+    },
+    "echo": {
+      "name": "VINILO RETROVISOR",
+      "icon": "↶",
+      "rarity": 1,
+      "desc": "Al terminar una esquiva, un tiro eco sale de su inicio hacia la mira fijada. 55% daño; CD 1,4 s; no encadena.",
+      "effect": "rollEcho",
+      "cooldown": 1.4
+    },
+    "coil": {
+      "name": "BOBINA INFERNAL",
+      "icon": "ϟ",
+      "rarity": 1,
+      "desc": "Un impacto sobre frío o suelo ELECTRO salta a un vecino a 115 px (35% daño). Un salto/bala; CD 0,35 s; sin recursión.",
+      "effect": "chain",
+      "cooldown": 0.35
+    },
+    "prism": {
+      "name": "PRISMA DE HUMO",
+      "icon": "◇",
+      "rarity": 1,
+      "desc": "El primer rebote de una bala primaria crea 2 fragmentos al 25% de daño. CD 0,55 s; 1 activación/bala.",
+      "effect": "fork",
+      "cooldown": 0.55
+    },
+    "tempo": {
+      "name": "METRÓNOMO NEGRO",
+      "icon": "⌁",
+      "rarity": 1,
+      "desc": "Una esquiva precisa reconocida por DODGE arma 3 s de pulsos: hasta 6 ecos al disparar; CD 0,45 s. No se autoencadena.",
+      "effect": "precise",
+      "cooldown": 0.45
+    }
+  },
+  "synergies": {
+    "coldEcho": {
+      "name": "ECO FRÍO",
+      "items": [
+        "echo",
+        "lowpass"
+      ],
+      "condition": "Terminar una esquiva táctica",
+      "effect": "El eco de salida enfría su primer blanco 1,2 s",
+      "cooldown": 1.4,
+      "limit": "1 eco/esquiva; no jefe ni recursión"
+    },
+    "prismCircuit": {
+      "name": "CIRCUITO PRISMÁTICO",
+      "items": [
+        "prism",
+        "coil"
+      ],
+      "condition": "Bala primaria que ha rebotado impacta",
+      "effect": "Puede realizar su único salto fuera del suelo ELECTRO",
+      "cooldown": 0.35,
+      "limit": "1 salto/bala; fragmentos secundarios no encadenan"
+    },
+    "voltNeedle": {
+      "name": "AGUJA VOLTAICA",
+      "items": [
+        "needle",
+        "coil"
+      ],
+      "condition": "Impacto perforante posterior al primero que activa la bobina",
+      "effect": "Enfría el vecino alcanzado durante 0,65 s",
+      "cooldown": 0.35,
+      "limit": "1 vecino/bala; no jefe"
+    },
+    "crystalTempo": {
+      "name": "RITMO DE CRISTAL",
+      "items": [
+        "tempo",
+        "prism"
+      ],
+      "condition": "Esquiva precisa y siguiente rebote en 3 s",
+      "effect": "Los 2 fragmentos de ese rebote corrigen su rumbo",
+      "cooldown": 0.55,
+      "limit": "Consume una carga; nunca recursivo"
+    }
+  },
+  "pickups": {
+    "damageUp": [
+      "#fb7185",
+      "P",
+      12
+    ],
+    "fireUp": [
+      "#fbbf24",
+      "R",
+      12
+    ],
+    "speedUp": [
+      "#38bdf8",
+      "V",
+      12
+    ],
+    "heart": [
+      "#ef4444",
+      "♥",
+      11
+    ],
+    "turret": [
+      "#94a3b8",
+      "D",
+      11
+    ],
+    "companion": [
+      "#67e8f9",
+      "N",
+      11
+    ],
+    "mutation": [
+      "#facc15",
+      "C",
+      13
+    ],
+    "credits": [
+      "#fde68a",
+      "C",
+      13
+    ],
+    "bomb": [
+      "#f97316",
+      "B",
+      11
+    ],
+    "boost": [
+      "#22c55e",
+      "»",
+      12
+    ],
+    "shield": [
+      "#60a5fa",
+      "◈",
+      12
+    ]
+  },
+  "bossPatterns": {
+    "fan": {
+      "name": "ABANICO DE BAJOS",
+      "warn": 0.8,
+      "shots": 5,
+      "speed": 245,
+      "spread": 0.64,
+      "recover": 0.8,
+      "color": "#fb923c"
+    },
+    "ring": {
+      "name": "ANILLO · BUSCA EL HUECO",
+      "warn": 1.05,
+      "shots": 18,
+      "speed": 185,
+      "gap": 1.1,
+      "recover": 1.05,
+      "color": "#67e8f9"
+    },
+    "spiral": {
+      "name": "ESPIRAL DOBLE",
+      "warn": 1.1,
+      "shots": 20,
+      "speed": 180,
+      "step": 0.115,
+      "recover": 1.15,
+      "color": "#c084fc"
+    },
+    "burst": {
+      "name": "RÁFAGA · PASO LATERAL",
+      "warn": 0.82,
+      "shots": 9,
+      "speed": 265,
+      "step": 0.18,
+      "recover": 0.95,
+      "color": "#fde68a"
+    },
+    "summon": {
+      "name": "INVOCACIÓN · ROMPE EL BLINDAJE",
+      "warn": 1.2,
+      "shots": 2,
+      "recover": 1.2,
+      "color": "#fb7185"
+    }
+  },
+  "bossVariants": [
+    {
+      "id": "hunter",
+      "label": "CAZADOR",
+      "speed": 1.18,
+      "hp": 0.96,
+      "attack": 0.92,
+      "addCount": 2,
+      "addInterval": 5.2,
+      "reward": 1.18
+    },
+    {
+      "id": "pulse",
+      "label": "PULSO",
+      "speed": 0.88,
+      "hp": 1.04,
+      "attack": 1.08,
+      "addCount": 3,
+      "addInterval": 4.5,
+      "reward": 1.28
+    },
+    {
+      "id": "sweeper",
+      "label": "BARRIDO",
+      "speed": 1.02,
+      "hp": 1,
+      "attack": 1,
+      "addCount": 4,
+      "addInterval": 3.8,
+      "reward": 1.22
+    }
+  ],
+  "bossRules": {
+    "hunter": "REGLA · mientras vivan sus esbirros, el jefe se blinda. Rompe primero su escolta.",
+    "pulse": "REGLA · sus anillos dejan minas de sonido y mientras vivan sus esbirros, se blinda. No te encierres.",
+    "sweeper": "REGLA · barre la pista con un foco giratorio y se blinda con sus esbirros. Muévete o cállate."
   }
 }
