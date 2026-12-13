@@ -25,7 +25,7 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
  const summon=(_boss,index)=>{const ok=queueResidentMinion(boss,index,player,{pending:boss.pendingAdds,enemyCount:enemies.length-1,enemyLimit:limits.enemyLimit??36,inGap:(x,y,r)=>room.inGap(x,y,r),findOpen:(x,y,r)=>freePoint(room,x,y,r)});if(ok)boss.pendingAdds.at(-1).serial=boss.addsSpawned;return ok};
  updateBossPhase(boss,onEvent);
  if(boss.final&&boss.finalStage>=2){boss.finalPatternTimer-=dt;if(boss.finalPatternTimer<=0){boss.zonePattern={type:boss.finalStage===2?'elec':'fire'};const placed=placeResidentZones(boss,player,room);boss.finalPatternTimer=placed?(boss.finalStage===2?6.6:5.35):.55}}else if(!boss.final&&boss.zonePattern&&boss.waveT>boss.zoneNext72){const placed=placeResidentZones(boss,player,room);boss.zoneNext72=boss.waveT+(placed?boss.zonePattern.every:.9)}
- updateResidentZones(boss.zones,player,dt,onHazard,enemies);
+ updateResidentZones(boss.zones,player,dt,onHazard,enemies,enemy=>{if(enemy.bossAdd&&enemy.bossId===boss.id&&!enemy._bossCounted){boss.addsAlive=Math.max(0,boss.addsAlive-1);enemy._bossCounted=true}});
  updateAnden(boss,player,dt,room,definitions,p=>projectiles.push(p),projectiles.length,{...limits,summon,onSweep:()=>onHazard({type:'sweep'}),onEvent,beforeAction:()=>{boss.addTimer-=dt;if(boss.addsSpawned<boss.addsMax&&boss.addTimer<=0){boss.addTimer=boss.addInterval;summon(boss,boss.addsSpawned)}}});
 }
 
@@ -49,8 +49,8 @@ export function zoneEnemyMultiplier(enemy,type,enemies){
  const guarded=!enemy.mini&&!enemy.guardian&&enemies.some(g=>g!==enemy&&g.guardian&&Math.hypot(g.x-enemy.x,g.y-enemy.y)<=(g.guardRadius||180));
  return (type==='elec'&&machine?.6:1)*(guarded?.62:1);
 }
-export function updateResidentZones(zones,player,dt,onHazard,enemies=[]){
+export function updateResidentZones(zones,player,dt,onHazard,enemies=[],onEnemyDefeat=()=>{}){
  for(let i=zones.length-1;i>=0;i--){const z=zones[i];z.t+=dt;if(z.state==='warn'){if(z.t>=z.warn){z.state='on';z.t=0;z.enT=0;z.dmgT=0;z.pulseT=0;z.zapHit=false}continue}if(z.state==='out'){z.outT-=dt;if(z.outT<=0)zones.splice(i,1);continue}if(z.t>=z.life){z.state='out';z.outT=.4;continue}const inside=Math.hypot(player.x-z.x,player.y-z.y)<=z.r;if(z.type==='elec'){z.pulseT+=dt;if(z.pulseT>=1.6){z.pulseT-=1.6;z.zapHit=false}if(inside&&z.pulseT>=.9&&!z.zapHit){z.zapHit=true;onHazard(z)}}else if(inside){z.dmgT+=dt;if(z.dmgT>=.8){z.dmgT=0;onHazard(z)}}else z.dmgT=Math.max(0,z.dmgT-dt);
-  if(z.type==='fire'||z.type==='elec'&&z.pulseT>=.9){z.enT=(z.enT||0)+dt;const cadence=z.type==='elec'?1.6:.5;if(z.enT>=cadence){z.enT=0;for(const enemy of enemies){if(enemy.type==='resident'||enemy.hp<=0||Math.hypot(enemy.x-z.x,enemy.y-z.y)>z.r+enemy.r)continue;enemy.hp-=(z.type==='elec'?2:1)*23*zoneEnemyMultiplier(enemy,z.type,enemies)}}}
+  if(z.type==='fire'||z.type==='elec'&&z.pulseT>=.9){z.enT=(z.enT||0)+dt;const cadence=z.type==='elec'?1.6:.5;if(z.enT>=cadence){z.enT=0;for(const enemy of enemies){if(enemy.type==='resident'||enemy.hp<=0||Math.hypot(enemy.x-z.x,enemy.y-z.y)>z.r+enemy.r)continue;enemy.hp-=(z.type==='elec'?2:1)*23*zoneEnemyMultiplier(enemy,z.type,enemies);if(enemy.hp<=0)onEnemyDefeat(enemy)}}}
  }
 }
