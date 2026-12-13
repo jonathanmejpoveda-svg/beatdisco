@@ -1,3 +1,4 @@
+import {paintSourceMaterial} from './source-material82.js';
 import {walkSprite} from './player-animation.js';
 import {drawBossTelegraph} from './boss-telegraph.js';
 import {HUB_STATIONS,nearestHubStation} from './hub.js';
@@ -18,9 +19,9 @@ export class Renderer {
   const floorIndex=game.floor??(room.config.floor==='floor_01_lust_dancefloor'?1:0);
   const material=typeof document!=='undefined'?materialTile(floorIndex):null;
   const tile=96;ctx.fillStyle='#241b2c';ctx.fillRect(0,0,room.width,room.height);
-  for(let y=0;y<room.height;y+=tile)for(let x=0;x<room.width;x+=tile){if(x+tile<camera.x||x>camera.x+camera.width||y+tile<camera.y||y>camera.y+camera.height)continue;if(material)ctx.drawImage(material,x,y,tile,tile);else{ctx.fillStyle=(Math.floor(x/tile)+Math.floor(y/tile))%2?'#352436':'#241b2c';ctx.fillRect(x,y,tile,tile)}}
+  if(game.location==='hub')paintSourceMaterial(ctx,1,290,265,1920,1320);else for(let y=0;y<room.height;y+=tile)for(let x=0;x<room.width;x+=tile){if(x+tile<camera.x||x>camera.x+camera.width||y+tile<camera.y||y>camera.y+camera.height)continue;if(material)ctx.drawImage(material,x,y,tile,tile);else{ctx.fillStyle=(Math.floor(x/tile)+Math.floor(y/tile))%2?'#352436':'#241b2c';ctx.fillRect(x,y,tile,tile)}}
   // The complete v24 floor textures can now be decoded after joining every chunk.
-  const originalFloor=assets.get(room.config.floor);if(originalFloor){ctx.save();ctx.globalAlpha=.38;for(let y=0;y<room.height;y+=256)for(let x=0;x<room.width;x+=256)if(x+256>=camera.x&&x<=camera.x+camera.width&&y+256>=camera.y&&y<=camera.y+camera.height)ctx.drawImage(originalFloor,x,y,256,256);ctx.restore()}
+  const originalFloor=assets.get(room.config.floor);if(originalFloor&&game.location!=='hub'){ctx.save();ctx.globalAlpha=.38;for(let y=0;y<room.height;y+=256)for(let x=0;x<room.width;x+=256)if(x+256>=camera.x&&x<=camera.x+camera.width&&y+256>=camera.y&&y<=camera.y+camera.height)ctx.drawImage(originalFloor,x,y,256,256);ctx.restore()}
   ctx.fillStyle='rgba(10,4,20,.16)';ctx.fillRect(0,0,room.width,room.height);
   if(room.boundary){ctx.lineWidth=32;ctx.strokeStyle='#120b18';ctx.beginPath();room.boundary.points.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();ctx.stroke();ctx.lineWidth=4;ctx.strokeStyle=room.config.accent;ctx.globalAlpha=.6;ctx.stroke();ctx.globalAlpha=1;
    for(const d of room.doors){ctx.strokeStyle=room.config.accent;ctx.shadowColor=room.config.accent;ctx.shadowBlur=18;ctx.lineWidth=12;ctx.beginPath();ctx.moveTo(d.wallX-d.tx*55,d.wallY-d.ty*55);ctx.lineTo(d.wallX+d.tx*55,d.wallY+d.ty*55);ctx.stroke();ctx.shadowBlur=0}
