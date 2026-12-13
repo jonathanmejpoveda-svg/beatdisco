@@ -31,3 +31,5 @@ test('NÚCLEO FINAL: entrada, tres fases, electro, fuego y recompensa (simulaci�
 test('NÚCLEO FINAL: Th invoca esbirros en patrón final cuando corresponde (simulación controlada)',()=>{
  const g=new CampaignState(c,{floor:9});const b=g.enemies[0];b.entrance=0;b.finalStage=2;b.enteredVolley=true;b.hp=b.maxHp*.8;b.phase='ranged';b.phaseTimer=99;b.patternIndex71=4;b.attackTimer=0;b.addTimer=999;g.player.x=100;g.player.y=100;g.world.room.resolve(g.player);g.update(.01,{});assert.equal(b.pattern71,'summon');for(let i=0;i<20&&!b.pendingAdds.length&&!b.addsAlive;i++)g.update(.1,{});assert.ok(b.pendingAdds.length||b.addsAlive);assert.ok(b.addsSpawned>0);
 });
+
+test('sr: temporizador de esbirros se congela durante entrada y freezeTimer (controlado)',()=>{const g=new CampaignState(c,{floor:1});g.world.room=g.world.rooms.get('r21');g.enterRoom();const b=g.enemies[0];b.addTimer=.5;b.entrance=1;g.update(.1,{});assert.equal(b.addTimer,.5);b.entrance=0;b.freezeTimer=.2;g.update(.1,{});assert.equal(b.addTimer,.5);g.update(.1,{});assert.equal(b.addTimer,.5);g.update(.1,{});assert.ok(b.addTimer<.5)});
