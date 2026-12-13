@@ -1,5 +1,5 @@
-// dd-engine-v88: Eh / kh / dc / rc. The room adapter has no source gap
-// entities yet; a caller can supply inGap. Solid props are tested continuously.
+// dd-engine-v88: Eh / kh / dc / rc. Room gaps are checked if present;
+// their source stage director and lifecycle are not yet implemented.
 import {Circle,Rect} from './geometry.js';
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 function pointSegmentDistance(x,y,ax,ay,bx,by){const dx=bx-ax,dy=by-ay,d=dx*dx+dy*dy,t=d?clamp(((x-ax)*dx+(y-ay)*dy)/d,0,1):0;return Math.hypot(x-ax-t*dx,y-ay-t*dy)}
@@ -14,11 +14,11 @@ export function segmentBlocked(room,ax,ay,bx,by,r=0){
  const rect=new Rect(Math.min(ax,bx)-r,Math.min(ay,by)-r,Math.abs(bx-ax)+2*r,Math.abs(by-ay)+2*r);
  return room.hash.query(rect).some(s=>s instanceof Circle?pointSegmentDistance(s.x,s.y,ax,ay,bx,by)<=s.r+r:hitRect(ax,ay,bx,by,r,s));
 }
-export function isBossGapSafe(room,boss,angle,player,inGap=()=>false){
+export function isBossGapSafe(room,boss,angle,player,inGap=(x,y,r)=>room.inGap?.(x,y,r)){
  const x=boss.x+220*Math.cos(angle),y=boss.y+220*Math.sin(angle),radius=player.r;
  if(room.boundary?!room.boundary.contains(x,y,radius+10):x<radius+10||y<radius+10||x>room.width-radius-10||y>room.height-radius-10)return false;
  if(segmentBlocked(room,boss.x,boss.y,x,y,radius+4))return false;
  const active=(boss.zones||[]).filter(z=>z.state==='on'&&['fire','elec','pressure'].includes(z.type));
  for(let i=1;i<=16;i++){const px=boss.x+(x-boss.x)*i/16,py=boss.y+(y-boss.y)*i/16;if(inGap(px,py,radius+4)||active.some(z=>Math.hypot(px-z.x,py-z.y)<z.r+radius+6))return false}return true;
 }
-export function chooseBossGap(room,boss,player,inGap=()=>false){let best=null,score=-Infinity;for(let i=0;i<32;i++){const a=i*Math.PI/16;if(!isBossGapSafe(room,boss,a,player,inGap))continue;const x=boss.x+220*Math.cos(a),y=boss.y+220*Math.sin(a);let free=0;for(let n=0;n<24;n++){const t=n*Math.PI/12+.13;if(!segmentBlocked(room,x,y,x+130*Math.cos(t),y+130*Math.sin(t)))free++}const value=15*free-.08*Math.hypot(x-player.x,y-player.y);if(value>score){score=value;best=a}}return best}
+export function chooseBossGap(room,boss,player,inGap=(x,y,r)=>room.inGap?.(x,y,r)){let best=null,score=-Infinity;for(let i=0;i<32;i++){const a=i*Math.PI/16;if(!isBossGapSafe(room,boss,a,player,inGap))continue;const x=boss.x+220*Math.cos(a),y=boss.y+220*Math.sin(a);let free=0;for(let n=0;n<24;n++){const t=n*Math.PI/12+.13;if(!segmentBlocked(room,x,y,x+130*Math.cos(t),y+130*Math.sin(t)))free++}const value=15*free-.08*Math.hypot(x-player.x,y-player.y);if(value>score){score=value;best=a}}return best}

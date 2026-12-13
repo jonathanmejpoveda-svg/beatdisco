@@ -23,7 +23,7 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
  const entering=boss.entrance>0;
  // Kr warnings disappear if the boss dies; pending state belongs to the boss.
  for(let i=boss.pendingAdds.length-1;i>=0;i--){const p=boss.pendingAdds[i];p.t-=dt;if(p.t<=0){boss.pendingAdds.splice(i,1);enemies.push(makeAdd(boss,p));boss.addsAlive++}}
- const summon=(_boss,index)=>{const ok=queueResidentMinion(boss,index,player,{pending:boss.pendingAdds,enemyCount:enemies.length-1,enemyLimit:limits.enemyLimit??36,findOpen:(x,y,r)=>freePoint(room,x,y,r)});if(ok)boss.pendingAdds.at(-1).serial=boss.addsSpawned;return ok};
+ const summon=(_boss,index)=>{const ok=queueResidentMinion(boss,index,player,{pending:boss.pendingAdds,enemyCount:enemies.length-1,enemyLimit:limits.enemyLimit??36,inGap:(x,y,r)=>room.inGap(x,y,r),findOpen:(x,y,r)=>freePoint(room,x,y,r)});if(ok)boss.pendingAdds.at(-1).serial=boss.addsSpawned;return ok};
  updateBossPhase(boss,onEvent);
  if(boss.final&&boss.finalStage>=2){boss.finalPatternTimer-=dt;if(boss.finalPatternTimer<=0){boss.zonePattern={type:boss.finalStage===2?'elec':'fire'};const placed=placeResidentZones(boss,player,room);boss.finalPatternTimer=placed?(boss.finalStage===2?6.6:5.35):.55}}else if(!boss.final&&boss.zonePattern&&boss.waveT>boss.zoneNext72){const placed=placeResidentZones(boss,player,room);boss.zoneNext72=boss.waveT+(placed?boss.zonePattern.every:.9)}
  updateResidentZones(boss.zones,player,dt,onHazard,enemies);
