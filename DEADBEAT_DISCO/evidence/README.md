@@ -49,3 +49,12 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `smoke-controlado-590e449.log`: salida 1 por aserción obsoleta de 37 recursos, cuando el manifiesto ya contiene 77.
 - `smoke-controlado-1229002.log`: salida 0 en 1280×800 y 390×844 después de comparar con el manifiesto. El script modifica posiciones, vida, créditos y enemigos explícitamente; no es campaña real ni prueba táctil.
 - `campana-director-repeticion-1229002.log`: repetición de escritorio sin escribir estado, salida 0, diez residentes, barridos y victoria modular conservada al recargar. Se esperó para observar barridos; 59,9–60 FPS rAF en Chromium headless en los encuentros registrados, máximo observado 19 proyectiles, dos acompañantes y tres zonas. Heap redondeado e incapaz de demostrar ausencia de fugas; no prueba audio físico, tacto ni paridad.
+
+## Cierre del director: trazas y audio
+
+- `analisis-traidor-db90b59.md` compara los dos registros iniciales y las dos nuevas trazas. El primer fallo histórico conserva causa no determinada.
+- `campana-traza-9c3db88.log`: salida 1 y derrota real en TRAIDOR; la traza es compatible con impacto de barrido. `campana-traza-8c172e7.log`: salida 0, diez residentes y victoria persistente, sin escritura de estado. La primera compilación de la fase tenía huella de código distinta de la segunda; no son réplicas deterministas.
+- `audio-controlado-provisional.log` falló por omitir el tiempo mínimo antes de saltar la introducción; `audio-controlado-repeticion.log` y `audio-controlado-diagnostico.log` no avanzaron la música; `audio-controlado-diagnostico2.log` identificó `Illegal invocation` al llamar un timer con receptor incorrecto. Se corrigió el enlace y `audio-controlado-reparado.log` pasó: secuenciador en HUB, pausa, reanudación y desconexión al menú. No es escucha física ni validación de mezcla completa. Otro Chromium de campaña corría al mismo tiempo.
+
+- `audio-controlado-senales.log`: prueba controlada adicional de señales `bossIn`/`bossPhase`, generadas por el test; no es un encuentro ni una escucha física. `smoke-actual-de2bed8.log` contiene smoke en dos viewports con estado simulado donde indica.
+- `campana-audio-bffef17.log`: salida 0 y victoria persistente sin escritura de estado; audio activado tras recarga, sin error de secuenciador registrado. Arrancó en `bffef17`, pero los archivos servidos cambiaron durante el recorrido: no representa una build fija. Hubo otras pruebas Chromium en paralelo.

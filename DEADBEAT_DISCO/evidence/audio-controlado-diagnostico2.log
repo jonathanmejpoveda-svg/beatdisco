@@ -1,0 +1,18 @@
+errores [ 'Illegal invocation' ]
+diagnóstico {
+  flow: 'playing',
+  enabled: true,
+  context: 'running',
+  music: { step: 0, timer: null, error: '', mode: 'EXPLORATION' }
+}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 12000ms exceeded.
+    at /home/user/beatdisco/DEADBEAT_DISCO/tools/audio-smoke.mjs:4:762 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v22.22.3
