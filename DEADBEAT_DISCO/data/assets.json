@@ -762,6 +762,62 @@
       "availability": "embedded-image",
       "sha256": "94a08ccf80035a623fe1f6bc1ed2c007afcd7ddb13251f78d0447d1fbd175eca"
     },
+    "hub_arcade_shrine": {
+      "path": "assets/extracted/hub_arcade_shrine.webp",
+      "index": 588,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_arcade_shrine",
+      "availability": "embedded-image",
+      "sha256": "37233d2d9a5cb959a445e0554e1c16558557cd6828b19fdc230e44f1a9c91f9a"
+    },
+    "hub_arsenal_shrine": {
+      "path": "assets/extracted/hub_arsenal_shrine.webp",
+      "index": 589,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_arsenal_shrine",
+      "availability": "embedded-image",
+      "sha256": "21f41c13209ac9f0f8093f667158fe629931f20a36768e00ad1ef033269cbbd6"
+    },
+    "hub_bar_shrine": {
+      "path": "assets/extracted/hub_bar_shrine.webp",
+      "index": 590,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_bar_shrine",
+      "availability": "embedded-image",
+      "sha256": "22b8b8007d7a49136c96c72e06494766abc6e420ec581a129d1f4a6a845531c0"
+    },
+    "hub_disco_chandelier": {
+      "path": "assets/extracted/hub_disco_chandelier.webp",
+      "index": 592,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_disco_chandelier",
+      "availability": "embedded-image",
+      "sha256": "ca36fba67b3ca8e6afacae7d8ef56ca62039f526072160d89656ef764eabecea"
+    },
+    "hub_abyss_stair_crack": {
+      "path": "assets/extracted/hub_abyss_stair_crack.webp",
+      "index": 594,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_abyss_stair_crack",
+      "availability": "embedded-image",
+      "sha256": "7bcee54c25257883b7bcc56f34576d2e9c75d4b2c22f78881cca4db0a00c7f7b"
+    },
+    "hub_seals_shrine": {
+      "path": "assets/extracted/hub_seals_shrine.webp",
+      "index": 597,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_seals_shrine",
+      "availability": "embedded-image",
+      "sha256": "4af7838f94c59c8332c767615a93fddf71d9bf356f302f49e9d1573c19234cd1"
+    },
+    "hub_vip_booth_ne": {
+      "path": "assets/extracted/hub_vip_booth_ne.webp",
+      "index": 599,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_vip_booth_ne",
+      "availability": "embedded-image",
+      "sha256": "f2edb8923f6f2941243fc45da6bd687490b2d8a9a04a1fc7258b4408c079ebfc"
+    },
+    "hub_vip_booth_nw": {
+      "path": "assets/extracted/hub_vip_booth_nw.webp",
+      "index": 600,
+      "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_vip_booth_nw",
+      "availability": "embedded-image",
+      "sha256": "4aa8a47f8601390848aaef124851546c902bcf92a711077d4d28058c38a1f5b1"
+    },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",
       "index": 619,

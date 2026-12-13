@@ -4,11 +4,11 @@
   "method": "referencias estáticas y selectores identificados; candidatos no demuestran uso en ejecución",
   "counts": {
     "records": 654,
-    "originalFunctionIdentified": 63,
+    "originalFunctionIdentified": 72,
     "withSourceAlias": 636,
     "withRuntimeMentionCandidates": 285,
-    "unresolved": 591,
-    "integrated": 74
+    "unresolved": 582,
+    "integrated": 83
   },
   "records": [
     {
@@ -21788,9 +21788,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_arcade_shrine",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -21818,12 +21818,17 @@
           "offset": 24660017
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_arcade_shrine"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[589]",
@@ -21842,9 +21847,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_arsenal_shrine",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -21852,12 +21857,17 @@
           "offset": 24587485
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_arsenal_shrine"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[590]",
@@ -21876,9 +21886,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_bar_shrine",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -21886,12 +21896,17 @@
           "offset": 24587533
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_bar_shrine"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[591]",
@@ -21949,9 +21964,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: drawHubAerialLayer / hub_disco_chandelier",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -21974,12 +21989,17 @@
           "offset": 24587785
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_disco_chandelier"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[593]",
@@ -22047,9 +22067,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_abyss_stair_crack",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22072,12 +22092,17 @@
           "offset": 24659973
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_abyss_stair_crack"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[595]",
@@ -22174,9 +22199,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_seals_shrine",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22194,12 +22219,17 @@
           "offset": 24660037
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_seals_shrine"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[598]",
@@ -22257,9 +22287,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_vip_booth_ne",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22277,12 +22307,17 @@
           "offset": 24660075
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_vip_booth_ne"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[600]",
@@ -22301,9 +22336,9 @@
       "classification": [
         "HUB (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / hub_vip_booth_nw",
+      "condition": "HUB, sujeto a disponibilidad y selección del recurso",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22321,12 +22356,17 @@
           "offset": 24660056
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "hub_vip_booth_nw"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[601]",
@@ -24210,16 +24250,18 @@
       "classification": [
         "documento/CSS o recurso condicional"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "CSS: Barlow Condensed, tipografía de rotulación",
+      "condition": "texto con font-family Barlow Condensed en interfaz",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [],
       "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "style.css"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "font:1",

@@ -9,10 +9,10 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 106,
-    "integrated": 74,
+    "loaded": 115,
+    "integrated": 83,
     "comparedPixels": 60,
-    "pendingIntegration": 580,
+    "pendingIntegration": 571,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -20867,11 +20867,18 @@
       ],
       "visiblePixels": 41727,
       "extractedPath": "assets/extracted/all/588.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_arcade_shrine"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_arcade_shrine.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20897,11 +20904,18 @@
       ],
       "visiblePixels": 56338,
       "extractedPath": "assets/extracted/all/589.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_arsenal_shrine"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_arsenal_shrine.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20927,11 +20941,18 @@
       ],
       "visiblePixels": 83737,
       "extractedPath": "assets/extracted/all/590.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_bar_shrine"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_bar_shrine.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20987,11 +21008,18 @@
       ],
       "visiblePixels": 4672,
       "extractedPath": "assets/extracted/all/592.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_disco_chandelier"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_disco_chandelier.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21054,11 +21082,18 @@
       ],
       "visiblePixels": 46835,
       "extractedPath": "assets/extracted/all/594.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_abyss_stair_crack"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_abyss_stair_crack.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21151,11 +21186,18 @@
       ],
       "visiblePixels": 29992,
       "extractedPath": "assets/extracted/all/597.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_seals_shrine"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_seals_shrine.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21211,11 +21253,18 @@
       ],
       "visiblePixels": 23053,
       "extractedPath": "assets/extracted/all/599.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_vip_booth_ne"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_vip_booth_ne.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21241,11 +21290,18 @@
       ],
       "visiblePixels": 24828,
       "extractedPath": "assets/extracted/all/600.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "hub_vip_booth_nw"
+      ],
+      "modularPaths": [
+        "assets/extracted/hub_vip_booth_nw.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -22612,10 +22668,14 @@
       "extracted": true,
       "integrity": "bytes-source+chromium-fontface",
       "extractedPath": "assets/extracted/all/font-0.woff2",
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularPaths": [
+        "assets/extracted/menu-barlow-condensed.woff2"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "style.css"
+      ],
       "visualPixelComparison": false,
       "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
