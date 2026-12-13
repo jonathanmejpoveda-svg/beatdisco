@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+import {CampaignState} from '../src/campaign.js';import {createHunter,updateHunter} from '../src/resident-hunters.js';import {residentDamageMultiplier} from '../src/resident-minions.js';import {World} from '../src/room.js';
+const c=JSON.parse(readFileSync(new URL('../data/source-catalog.json',import.meta.url)));
+const open=()=>new World({start:'one',rooms:[{id:'one',width:1600,height:1200,props:[],doors:[]}]}).room;
+for(const [id,floor,roomId] of [['magneta',1,'r21'],['bufe',2,'r32'],['cajero',3,'r43'],['pogo',4,'r54'],['oficiante',5,'r65'],['matarife',6,'r76'],['imitador',7,'r87'],['traidor',8,'r98'],['nucleo',9,'r99']])test(`${id}: encuentro específico, desplazamiento, contacto y protección (simulación controlada)`,()=>{
+ const g=new CampaignState(c,{floor});g.world.room=g.world.rooms.get(roomId);g.enterRoom();const boss=g.enemies[0],src=c.bosses.find(b=>b.id===id);assert.equal(boss.type,'resident');assert.equal(boss.resident,id);assert.deepEqual(boss.patterns72,src.patterns);
+ const room=open(),actor=createHunter(src,floor===9?100:(floor+1)*11,'test',800,600),player={x:1200,y:600,r:18};actor.entrance=0;actor.phase='chase';actor.phaseTimer=99;actor.attackTimer=99;actor.addTimer=99;actor.zoneNext72=999;const before=actor.x;updateHunter(actor,player,.1,room,c.bossPatterns,[],[actor]);assert.ok(actor.x>before,'el residente no persigue en fase chase');
+ boss.entrance=0;boss.attackTimer=99;boss.addTimer=99;boss.zoneNext72=999;boss.exposedT=5;g.player.x=boss.x;g.player.y=boss.y;g.update(.01,{});assert.equal(g.health,2,'contacto no dañó al jugador');assert.equal(residentDamageMultiplier({exposedT:0,addsAlive:1}),.65);assert.equal(residentDamageMultiplier({exposedT:1,addsAlive:1}),.9750000000000001);
+});
