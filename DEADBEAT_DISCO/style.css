@@ -38,3 +38,9 @@ body.scene-active .stage-label{top:12px;left:14px;max-width:calc(100vw - 28px)}
 body.scene-active .touch{position:fixed;z-index:20;bottom:8px;left:8px;right:8px;pointer-events:none}
 body.scene-active .touch button{pointer-events:auto}
 .game-status{position:absolute;bottom:10px;left:14px;z-index:2;max-width:min(620px,75vw);margin:0;padding:7px 10px;background:#100b19dc;border-left:3px solid #ec4387;color:#f2d9e5;font-size:12px;line-height:1.4;pointer-events:none}
+@media(max-width:760px) and (min-height:601px){
+ .main-menu{align-items:flex-start}.main-menu .overlay-content{padding-top:4vh;padding-bottom:50px;width:min(82vw,340px)}
+ .main-menu .menu-logo{width:min(150px,46vw);margin:0 0 1vh}
+ .main-menu .subtitle{text-align:left;max-width:240px;font-size:12px;letter-spacing:.16em}.main-menu .subtitle span{font-size:13px}
+ .main-menu .menu-buttons{margin-top:1.2vh}.main-menu .menu-buttons button{font-size:23px;min-height:clamp(42px,6vh,50px)}
+}
