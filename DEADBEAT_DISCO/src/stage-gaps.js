@@ -10,9 +10,8 @@ export function ejectFromStageGaps(gaps,entity,radius){for(const g of gaps){if(g
 // The source ic/lc/Fc routines are represented here by Room.resolve.
 export function resolvePlayerStageGaps(room,player){if(!room.inGap(player.x,player.y,player.r+1))return false;ejectFromStageGaps(room.gaps,player,player.r+3);room.resolve(player);if(room.inGap(player.x,player.y,player.r+1)){const origin={x:player.x,y:player.y};for(let i=0;i<64;i++){const angle=i*Math.PI/8,distance=24+20*Math.floor(i/16),p={x:origin.x+Math.cos(angle)*distance,y:origin.y+Math.sin(angle)*distance,r:player.r+5};room.resolve(p);if(!room.inGap(p.x,p.y,player.r+1)&&(!room.boundary||room.boundary.contains(p.x,p.y,p.r))){player.x=p.x;player.y=p.y;break}}}return true}
 
-// Partial adapter for jc/L2 -> te2 -> ne2. It only proposes a candidate;
-// the source Gr scheduler and its announce/revalidation/commit are not ported.
-// Room's polygon and spatial hash replace the original Ps/tc/ec geometry.
+// Partial adapter for jc/L2 -> te2 -> ne2. The room polygon/hash and the
+// combined-gap safety check are conservative modular adaptations.
 export function validateStageGap(room,player,gap,{pickups=[],turrets=[],revalidate=false}={}){
  const {x,y,hw,hh}=gap,w=2*hw,h=2*hh;
  if(!revalidate&&(x-hw<70||x+hw>room.width-70||y-hh<70||y+hh>room.height-70))return {ok:false,reason:'margen'};
@@ -21,11 +20,15 @@ export function validateStageGap(room,player,gap,{pickups=[],turrets=[],revalida
  if(!revalidate&&pickups.some(a=>overlaps(a,26)))return {ok:false,reason:'pickup'};
  if(!revalidate&&turrets.some(a=>overlaps(a,30)))return {ok:false,reason:'torreta'};
  if(!revalidate&&w*h>room.width*room.height*.22)return {ok:false,reason:'área'};
+ // ne2 in the HTML rasterizes the candidate against source solids. In the
+ // modular room multiple gaps can coexist: also block the existing active or
+ // imminent rectangles so their union cannot disconnect the accessible floor.
+ const hazards=[gap,...room.gaps.filter(g=>g!==gap&&g.state!=='out')];
  const cell=28,cols=Math.ceil(room.width/cell),rows=Math.ceil(room.height/cell),total=cols*rows,blocked=new Uint8Array(total);
  for(let row=0;row<rows;row++)for(let col=0;col<cols;col++){
   const px=(col+.5)*cell,py=(row+.5)*cell,p={x:px,y:py,r:14};let hit=px<22||px>room.width-22||py<22||py>room.height-22||(room.boundary&&!room.boundary.contains(px,py,14));
   if(!hit)hit=room.hash.query({x:px-14,y:py-14,w:28,h:28}).some(shape=>shape.r!==undefined?Math.hypot(px-shape.x,py-shape.y)<shape.r+14:(Math.hypot(px-Math.max(shape.x,Math.min(px,shape.x+shape.w)),py-Math.max(shape.y,Math.min(py,shape.y+shape.h)))<14));
-  if(!hit&&px>x-hw-14&&px<x+hw+14&&py>y-hh-14&&py<y+hh+14)hit=true;blocked[row*cols+col]=hit?1:0;
+  if(!hit&&hazards.some(g=>px>g.x-g.hw-14&&px<g.x+g.hw+14&&py>g.y-g.hh-14&&py<g.y+g.hh+14))hit=true;blocked[row*cols+col]=hit?1:0;
  }
  const index=(px,py)=>Math.max(0,Math.min(rows-1,Math.floor(py/cell)))*cols+Math.max(0,Math.min(cols-1,Math.floor(px/cell)));
  const visited=new Uint8Array(total),start=index(room.width/2,room.height/2),queue=[start];visited[start]=1;
