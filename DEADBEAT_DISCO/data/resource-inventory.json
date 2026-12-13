@@ -10,9 +10,9 @@
     "extracted": 651,
     "integrity": 651,
     "loaded": 100,
-    "integrated": 65,
+    "integrated": 69,
     "comparedPixels": 60,
-    "pendingIntegration": 586,
+    "pendingIntegration": 582,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -13733,8 +13733,11 @@
         "assets/extracted/boss_00_anden_attack.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/boss-art.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
       "observedInGame": false,
@@ -13912,8 +13915,11 @@
         "assets/extracted/boss_01_magneta_attack.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/boss-art.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
       "observedInGame": false,
@@ -14091,8 +14097,11 @@
         "assets/extracted/boss_02_bufe_attack.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/boss-art.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
       "observedInGame": false,
@@ -14449,8 +14458,11 @@
         "assets/extracted/boss_04_pogo_attack.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/boss-art.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
       "observedInGame": false,
