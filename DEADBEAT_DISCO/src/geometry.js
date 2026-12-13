@@ -30,3 +30,7 @@ export class SpatialHash {
  query(rect){const result=new Set();for(const key of this.keys(rect))for(const item of this.cells.get(key)||[])result.add(item);return [...result]}
  clear(){this.cells.clear()}
 }
+
+// Ih in dd-engine-v88: first contact of the segment prevX71/prevY71→x/y
+// with the combined projectile/target circle. Infinity denotes no contact.
+export function projectileContact(p,target){const x=Number.isFinite(p.prevX71)?p.prevX71:p.x,y=Number.isFinite(p.prevY71)?p.prevY71:p.y,dx=p.x-x,dy=p.y-y,lx=x-target.x,ly=y-target.y,r=(target.r||0)+(p.r||0),c=lx*lx+ly*ly-r*r;if(c<=0)return 0;const a=dx*dx+dy*dy;if(a<1e-9)return Infinity;const b=2*(lx*dx+ly*dy),disc=b*b-4*a*c;if(disc<0)return Infinity;const t=(-b-Math.sqrt(disc))/(2*a);return t>=0&&t<=1?t:Infinity}
