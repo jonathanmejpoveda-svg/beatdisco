@@ -1,0 +1,21 @@
+HEAD de código: ef769a549d079cdcaf3a9e14d8e1ed3ec7af654d
+HTML: 4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993  ../index.html
+
+Suite:
+1..248
+# tests 248
+# suites 0
+# pass 248
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4993.000568
+
+check:
+> deadbeat-disco-reconstruction@0.1.0 check
+> node tools/check.js
+
+Sintaxis, JSON y recursos comprobados
+
+git diff --check: OK
