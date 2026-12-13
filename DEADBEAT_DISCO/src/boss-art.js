@@ -23,15 +23,17 @@ export function sourceBossPose({state,dedicated,frozen,entrance,speed,berserk,ti
 function motionSpeed(boss,time){const m=bossMotion.get(boss);let speed=0;if(m&&time>m.time){const instantaneous=Math.hypot(boss.x-m.x,boss.y-m.y)/Math.max(.001,time-m.time);speed=m.speed+(Math.min(600,instantaneous)-m.speed)*.35}else if(m&&time===m.time)speed=m.speed;bossMotion.set(boss,{x:boss.x,y:boss.y,time,speed});return speed}
 export function drawBossArt(ctx,assets,boss,player,time){
  const state=bossArtState(boss),frame=resolveBossArt(assets,boss,state);if(!frame)return false;const r=Math.max(16,boss.r||34),height=frame.height*Math.pow(Math.max(.6,Math.min(2,r/34)),.75),iw=frame.im.naturalWidth||frame.im.width,ih=frame.im.naturalHeight||frame.im.height;if(!iw||!ih)return false;
+ // DD_WORLD.setSmooth: isolate the setting so other renderer layers retain theirs.
+ ctx.save();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
  const entrance=Math.max(0,Math.min(1,1-(boss.entrance||0)/1.3)),grow=.78+.22*entrance,alpha=.25+.75*entrance,footY=boss.y+.8*r,berserk=!!boss.berserk||boss.phase==='berserk';
  drawBossRings(ctx,boss,time,false);
  if(state==='death'){
   const a=Math.max(0,Math.min(1,(boss.age||0)/(boss.duration||1))),fade=a<.6?1:Math.max(0,1-(a-.6)/.4),fall=Math.max(0,(a-.04)/.96),ease=1-(1-fall)**2,flip=!!boss.flip,back=(flip?1:-1)*10*(1-(1-a)**2)*(height/190),flash=(a<.06?a/.06:Math.max(0,1-(a-.06)/.24))*.62;
   drawBossGlow(ctx,boss.x,footY-height*.42,height*(.66+.5*a),boss.color||'#ff2d7a',.2*fade);drawBossShadow(ctx,boss.x+back,footY,Math.max(r*1.5,height*.25),Math.max(8,r*.5),.62*fade);
-  ctx.save();ctx.globalAlpha*=fade;ctx.translate(boss.x+back,footY);if(flip)ctx.scale(-1,1);if(!frame.dedicated){ctx.rotate(-.09*ease);ctx.scale(1+.16*ease,Math.max(.24,1-.62*ease))}blitBossFrame(ctx,frame,height,boss.resident,flash,.62,false,time);ctx.restore();return true;
+  ctx.save();ctx.globalAlpha*=fade;ctx.translate(boss.x+back,footY);if(flip)ctx.scale(-1,1);if(!frame.dedicated){ctx.rotate(-.09*ease);ctx.scale(1+.16*ease,Math.max(.24,1-.62*ease))}blitBossFrame(ctx,frame,height,boss.resident,flash,.62,false,time);ctx.restore();ctx.restore();return true;
  }
  const pose=sourceBossPose({state,dedicated:frame.dedicated,frozen:boss.freezeTimer>0,entrance,speed:motionSpeed(boss,time),berserk,time,x:boss.x,height,flash:boss.hitFlash||0}),flash=Math.min(1,Math.max(0,boss.hitFlash||0)/.12);
  drawBossGlow(ctx,boss.x,footY-height*.42,height*.66,berserk?'#ff3b2f':boss.color||'#ff2d7a',(berserk?.2+.08*Math.sin(time*9):.13)*alpha);drawBossShadow(ctx,boss.x,footY,Math.max(r*1.5,height*.25)*grow,Math.max(8,r*.5)*grow,.62*alpha);
  ctx.save();ctx.globalAlpha*=alpha;ctx.translate(boss.x,footY+pose.bob);ctx.scale(player.x<boss.x?-grow:grow,grow);if(pose.tilt)ctx.rotate(pose.tilt);if(pose.sx!==1||pose.sy!==1)ctx.scale(pose.sx,pose.sy);blitBossFrame(ctx,frame,height,boss.resident,.36*flash*flash,.36,berserk,time);ctx.restore();
- if(boss.freezeTimer>0)drawBossFreeze(ctx,boss.x,footY,height);const lift=Math.max(0,(frame.foot[1]-bossContentTop(frame.im))*height/frame.unit-height);drawBossHealth(ctx,boss,footY-(height+lift)*grow,alpha);drawBossRings(ctx,boss,time,true);return true;
+ if(boss.freezeTimer>0)drawBossFreeze(ctx,boss.x,footY,height);const lift=Math.max(0,(frame.foot[1]-bossContentTop(frame.im))*height/frame.unit-height);drawBossHealth(ctx,boss,footY-(height+lift)*grow,alpha);drawBossRings(ctx,boss,time,true);ctx.restore();return true;
 }
