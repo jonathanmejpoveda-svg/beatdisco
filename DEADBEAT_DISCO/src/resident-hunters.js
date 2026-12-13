@@ -1,4 +1,4 @@
-import {createAnden,updateAnden} from './anden.js';
+import {createAnden,updateAnden,updateBossPhase} from './anden.js';
 import {queueResidentMinion} from './resident-minions.js';
 import {sourceBaseEnemy} from './enemy-ai.js';
 import {Circle,Rect,circleCircle,circleRect} from './geometry.js';
@@ -19,16 +19,17 @@ function freePoint(room,x,y,r){
  return {x:p.x,y:p.y};
 }
 function makeAdd(b,p){const base=sourceBaseEnemy(p.type,b.round);return {id:`${b.id}:add:${p.serial}`,kind:'enemy',type:p.type,x:p.x,y:p.y,r:base.r,hp:base.hp*23,maxHp:base.hp*23,speed:base.speed*p.bossMul72.speed,attackCooldown:0,bossAdd:true,bossId:b.id,credit72:p.bossMul72.credit,st:p.type==='speaker'?'kite':'dance',stT:0,aimX:0,aimY:1,aimLocked:false,strafeDir:p.serial%2?1:-1,shotCd:1.9,feintCd:.85,slotT:0}}
-export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies,onHazard=()=>{},onEvent=()=>{}){
+export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies,onHazard=()=>{},onEvent=()=>{},limits={}){
  const entering=boss.entrance>0;
  // Kr warnings disappear if the boss dies; pending state belongs to the boss.
  for(let i=boss.pendingAdds.length-1;i>=0;i--){const p=boss.pendingAdds[i];p.t-=dt;if(p.t<=0){boss.pendingAdds.splice(i,1);enemies.push(makeAdd(boss,p));boss.addsAlive++}}
- const summon=(_boss,index)=>{const ok=queueResidentMinion(boss,index,player,{pending:boss.pendingAdds,enemyCount:enemies.length-1,enemyLimit:36,findOpen:(x,y,r)=>freePoint(room,x,y,r)});if(ok)boss.pendingAdds.at(-1).serial=boss.addsSpawned;return ok};
- updateAnden(boss,player,dt,room,definitions,p=>projectiles.push(p),projectiles.length,{summon,onSweep:()=>onHazard({type:'sweep'}),onEvent});
- if(entering)return;
- boss.addTimer-=dt;if(boss.addsSpawned<boss.addsMax&&boss.addTimer<=0){boss.addTimer=boss.addInterval;summon(boss,boss.addsSpawned)}
+ const summon=(_boss,index)=>{const ok=queueResidentMinion(boss,index,player,{pending:boss.pendingAdds,enemyCount:enemies.length-1,enemyLimit:limits.enemyLimit??36,findOpen:(x,y,r)=>freePoint(room,x,y,r)});if(ok)boss.pendingAdds.at(-1).serial=boss.addsSpawned;return ok};
+ updateBossPhase(boss,onEvent);
  if(boss.final&&boss.finalStage>=2){boss.finalPatternTimer-=dt;if(boss.finalPatternTimer<=0){boss.zonePattern={type:boss.finalStage===2?'elec':'fire'};const placed=placeResidentZones(boss,player,room);boss.finalPatternTimer=placed?(boss.finalStage===2?6.6:5.35):.55}}else if(!boss.final&&boss.zonePattern&&boss.waveT>boss.zoneNext72){const placed=placeResidentZones(boss,player,room);boss.zoneNext72=boss.waveT+(placed?boss.zonePattern.every:.9)}
  updateResidentZones(boss.zones,player,dt,onHazard,enemies);
+ updateAnden(boss,player,dt,room,definitions,p=>projectiles.push(p),projectiles.length,{...limits,summon,onSweep:()=>onHazard({type:'sweep'}),onEvent});
+ if(entering)return;
+ boss.addTimer-=dt;if(boss.addsSpawned<boss.addsMax&&boss.addTimer<=0){boss.addTimer=boss.addInterval;summon(boss,boss.addsSpawned)}
 }
 
 // du / jc zone timings and damage cadence. Safe positions are approximated
