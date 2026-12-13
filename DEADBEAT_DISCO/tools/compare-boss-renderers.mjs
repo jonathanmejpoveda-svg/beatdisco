@@ -32,5 +32,5 @@ try{
  });
  for(const r of all){for(const name of ['original','modular'])if(r[name]){await writeFile(`${out}/${r.resident}-dano-${name}.png`,Buffer.from(r[name].split(',')[1],'base64'));delete r[name]}}
  await writeFile(`${out}/resultados.json`,JSON.stringify({method:'Controlled isolated canvas fixture; not game state or campaign; no scenery, actual combat timing, or engine-driven transitions. Rings are a direct transcription of the legacy wrapper; destination smoothing starts disabled as in the modular renderer.',resolution:[512,512],errors,results:all},null,2)+'\n');
- if(errors.length)throw Error(errors.join('; '));console.log(`Comparadas ${all.length} composiciones aisladas; imágenes de daño: ${out}`);
+ if(errors.length)throw Error(errors.join('; '));if(process.env.COMPARE_ASSERT_EXACT==='1'&&all.some(r=>r.changedPixels!==0))throw Error('Diferencias de píxel en fixture aislado: '+all.filter(r=>r.changedPixels).map(r=>r.resident+':'+r.scenario).join(', '));console.log(`Comparadas ${all.length} composiciones aisladas; diferencias=${all.filter(r=>r.changedPixels).length}; imágenes de daño: ${out}`);
 }finally{await browser.close()}
