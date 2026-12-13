@@ -14,8 +14,9 @@ const Xi=section('function xi(','function Mi('),Bi=section('function Bi(','funct
 const prefix=`// Generated from dd-engine-v88 by tools/recover-campaign-music.js.\n// Bi, Fi, Qi and Ti are copied verbatim; ui/di and game state are adapters.\nimport {vi,wi,Di,si} from './source-music-data.js';\nexport function scheduleSourceStep(env,time,index){\nconst {jl,Fl,Zl,Vl,Oi,De,we,Wo,_p,Gr,ir,rn,Ar,ri}=env;const Xl={music:Fl};const zl=Fl;const ie=false;let ni=env.ni||0;const Bp=()=>!!env.lowHealth;const ti=()=>Zl[Oi.floorIndex()]||Zl[0];\nfunction di(freq,duration,type,level,delay,node){const at=jl.currentTime+(delay||0),osc=jl.createOscillator(),gain=jl.createGain();osc.type=type||'sine';osc.frequency.setValueAtTime(freq,at);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(level,at+.01);gain.gain.exponentialRampToValueAtTime(.0001,at+duration);osc.connect(gain);gain.connect(node||Fl);osc.start(at);osc.stop(at+duration+.02)}\nfunction ui(...args){di(...args);return true}\n`;
 writeFileSync(resolve(root,'src/source-music-step.js'),prefix+Ti+'\n'+Fi+'\n'+Qi+'\n'+Bi+'\nBi(time,index);env.ni=ni;\n}\n');
 const cuePrefix=`// Generated from dd-engine-v88; xi/Fi/Qi/Ti are source code.
+import {Ue,wi,si} from './source-music-data.js';
 export function scheduleSourceBossCue(env,event){
-if(event!=='bossIn'&&event!=='bossPhase')return;const {jl,Fl,chord,duck}=env;const ie=false;const Xl={music:Fl,duck};const gi=()=>chord;
+if(!['bossIn','bossPhase','roomClear','floor'].includes(event))return;const {jl,Fl,chord,duck}=env;const ie=false;const Xl={music:Fl,duck};const gi=()=>chord;const Pi=Ue.map(e=>({key:e.id,oct:e.oct}));const Oi={floorIndex:()=>env.floorIndex||0};
 function di(freq,duration,type,level,delay,node){const at=jl.currentTime+(delay||0),osc=jl.createOscillator(),gain=jl.createGain();osc.type=type||'sine';osc.frequency.setValueAtTime(freq,at);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(level,at+.01);gain.gain.exponentialRampToValueAtTime(.0001,at+duration);osc.connect(gain);gain.connect(node||Fl);osc.start(at);osc.stop(at+duration+.02)}
 function ui(...args){di(...args);return true}
 `;

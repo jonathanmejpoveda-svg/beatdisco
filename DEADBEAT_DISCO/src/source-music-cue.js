@@ -1,6 +1,7 @@
 // Generated from dd-engine-v88; xi/Fi/Qi/Ti are source code.
+import {Ue,wi,si} from './source-music-data.js';
 export function scheduleSourceBossCue(env,event){
-if(event!=='bossIn'&&event!=='bossPhase')return;const {jl,Fl,chord,duck}=env;const ie=false;const Xl={music:Fl,duck};const gi=()=>chord;
+if(!['bossIn','bossPhase','roomClear','floor'].includes(event))return;const {jl,Fl,chord,duck}=env;const ie=false;const Xl={music:Fl,duck};const gi=()=>chord;const Pi=Ue.map(e=>({key:e.id,oct:e.oct}));const Oi={floorIndex:()=>env.floorIndex||0};
 function di(freq,duration,type,level,delay,node){const at=jl.currentTime+(delay||0),osc=jl.createOscillator(),gain=jl.createGain();osc.type=type||'sine';osc.frequency.setValueAtTime(freq,at);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(level,at+.01);gain.gain.exponentialRampToValueAtTime(.0001,at+duration);osc.connect(gain);gain.connect(node||Fl);osc.start(at);osc.stop(at+duration+.02)}
 function ui(...args){di(...args);return true}
 function Ti(e2,a2,t2,o2,r2,n2){jl&&!ie&&ui(e2,a2,t2,o2,Math.max(0,(Number.isFinite(r2)?r2:jl.currentTime)-jl.currentTime),n2||Xl.music||Fl,2)}

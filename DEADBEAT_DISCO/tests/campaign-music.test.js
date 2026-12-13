@@ -9,3 +9,4 @@ for(let floor=0;floor<10;floor++)test(`Bi: secuenciación de ${Ue[floor].id} sin
 test('xi bossIn y bossPhase: sonido y ducking del bus musical',()=>{const c=fakeContext(),m=new CampaignMusic(c,{}),before=c.nodes.length;m.cue('bossIn');assert.ok(c.nodes.length>before);const after=c.nodes.length;m.cue('bossPhase');assert.ok(c.nodes.length>after);assert.equal(m.bus.gain.value,.85);m.stop()});
 
 test('inicio directo en núcleo usa su armonía antes del primer aviso',()=>{const c=fakeContext(),m=new CampaignMusic(c,{});m.update({...game(9),enemies:[{type:'resident'}]},.01);assert.equal(m.floor,9);m.cue('bossIn');assert.equal(m.error,null);m.stop()});
+test('xi roomClear y floor generan voces una vez usando el tema de destino',()=>{const c=fakeContext(),m=new CampaignMusic(c,{}),before=c.nodes.length;m.cue('roomClear');assert.ok(c.nodes.length>before);const after=c.nodes.length;m.cue('floor',{floor:9});assert.ok(c.nodes.length>after);assert.equal(m.error,null);m.stop()});
