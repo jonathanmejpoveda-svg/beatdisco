@@ -11,7 +11,8 @@
     "pretest": "npm run assets",
     "precheck": "npm run assets",
     "recover": "node tools/recover-catalog.js",
-    "recover:audio": "node tools/recover-audio.js"
+    "recover:audio": "node tools/recover-audio.js",
+    "recover:opening": "node tools/recover-opening.js"
   },
   "engines": {
     "node": ">=18"
