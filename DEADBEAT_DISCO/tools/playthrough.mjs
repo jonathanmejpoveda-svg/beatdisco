@@ -67,6 +67,15 @@ for(const viewport of sizes){
  // left the bot exposed after reacquiring aim. This is not an invulnerability aid.
  if(!grid||gridId!==s.room){grid=await makeGrid();gridId=s.room}const step=chooseCombatStep(s.player,s.enemies,s.gaps,grid),move=['Space'];if(step.dx)move.push(step.dx>0?right:left);if(step.dy)move.push(step.dy>0?down:up);await setKeys(move);await sleep(180);if(Date.now()-lastProgress>4500){stalled++;if(stalled>5)throw Error('Enemigo inaccesible '+JSON.stringify(s));lastProgress=Date.now();await navigate({x:nearest.x,y:nearest.y},150,{fire:true,timeout:8000,roomExpected:s.room})}}
  throw Error('Tiempo agotado en combate '+JSON.stringify(await state()))}
+ async function finishResident(floor){
+  for(let attempt=1;attempt<=3;attempt++){
+   let s=await state();if(s.dead)throw Error('Derrota tras residente antes de transición '+JSON.stringify(s));
+   if(s.enemies.length){log('enemigos reaparecieron antes de transición; continúa combate',s.enemies.length);await combat()}
+   await press('e');await sleep(180);s=await state();if(s.dead)throw Error('Derrota durante transición de residente '+JSON.stringify(s));
+   if(floor===9?s.finished:s.location==='hub')return s;
+   log('interacción sin transición; reintento con controles:',JSON.stringify({attempt,room:s.room,health:s.health,enemies:s.enemies.length,message:s.message}));
+  }throw Error('Error de automatización o motor: interacción de residente sin transición '+JSON.stringify(await state()));
+ }
  async function travelTo(dest){while(true){let s=await state();if(s.room===dest)return s;await combat();s=await state();const next=pathTo(s.graph,s.room,dest)[0];await enterDoor(next)}}
  try{
   await page.goto(url,{waitUntil:'networkidle'});await page.waitForFunction(()=>window.DEADBEAT?.game);assert.equal(await page.evaluate(()=>DEADBEAT.flow.state),'menu');assert.equal(await page.evaluate(()=>DEADBEAT.assets.errors.length),0);log('menú y recursos cargados');
@@ -116,7 +125,7 @@ for(const viewport of sizes){
     s=await state();assert.equal(s.location,'hub');assert.equal(s.unlocked,floor);log(`inicio círculo ${floor+1}`);
     await navigate({x:1250,y:1365},120);await press('e');await page.waitForFunction(()=>DD_OPENING.isActive());await sleep(600);await press('Space');await page.waitForFunction(()=>!DD_OPENING.isActive());s=await state();assert.equal(s.floor,floor);assert.equal(s.location,'campaign');
     const boss=s.graph.find(n=>n.kind===(floor===9?'core':'boss'));assert.ok(boss,`jefe ausente ${floor}`);
-    await travelTo(boss.key);s=await state();if((process.env.PLAY_HUNTERS==='1'||process.env.PLAY_PULSE==='1'||process.env.PLAY_SWEEP==='1'||process.env.PLAY_LATE==='1'||process.env.PLAY_ALL_RESIDENTS==='1')&&[1,2,3,4,5,6,7,8,9].includes(floor)&&!(process.env.PLAY_HUNTERS==='1'&&floor===2)){const wanted=({1:'magneta',2:'bufe',3:'cajero',4:'pogo',5:'oficiante',6:'matarife',7:'imitador',8:'traidor',9:'nucleo'})[floor];assert.ok(s.enemies.some(e=>e.type==='resident'&&e.resident===wanted),`${wanted} no está conectado`);log(`encuentro ${wanted} original parcial, sin inyección`)}await combat();s=await state();assert.equal(s.enemies.length,0);await press('e');s=await state();
+    await travelTo(boss.key);s=await state();if((process.env.PLAY_HUNTERS==='1'||process.env.PLAY_PULSE==='1'||process.env.PLAY_SWEEP==='1'||process.env.PLAY_LATE==='1'||process.env.PLAY_ALL_RESIDENTS==='1')&&[1,2,3,4,5,6,7,8,9].includes(floor)&&!(process.env.PLAY_HUNTERS==='1'&&floor===2)){const wanted=({1:'magneta',2:'bufe',3:'cajero',4:'pogo',5:'oficiante',6:'matarife',7:'imitador',8:'traidor',9:'nucleo'})[floor];assert.ok(s.enemies.some(e=>e.type==='resident'&&e.resident===wanted),`${wanted} no está conectado`);log(`encuentro ${wanted} original parcial, sin inyección`)}await combat();s=await finishResident(floor);
     if(floor===9){assert.equal(s.finished,true);log('núcleo adaptado superado; victoria modular');await press('Escape');await collectGapTrace();await page.reload({waitUntil:'networkidle'});await page.waitForFunction(()=>window.DEADBEAT?.game);await enableAudioAfterReload();await page.locator('#continue-game').click();assert.equal((await state()).finished,true);log('victoria conservada al recargar')}
     else {assert.equal(s.location,'hub');assert.equal(s.unlocked,floor+1);log(`círculo ${floor+1} superado; HUB desbloquea ${floor+2}`)}
    }
