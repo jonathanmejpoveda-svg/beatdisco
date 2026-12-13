@@ -9,7 +9,7 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 121,
+    "loaded": 131,
     "integrated": 89,
     "comparedPixels": 60,
     "pendingIntegration": 565,
@@ -3677,9 +3677,13 @@
       ],
       "visiblePixels": 262144,
       "extractedPath": "assets/extracted/all/106.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "floor_11_vip_velvet"
+      ],
+      "modularPaths": [
+        "assets/extracted/floor_11_vip_velvet.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -20129,9 +20133,13 @@
       ],
       "visiblePixels": 202640,
       "extractedPath": "assets/extracted/all/562.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "avaricia_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/avaricia_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -20639,9 +20647,13 @@
       ],
       "visiblePixels": 228562,
       "extractedPath": "assets/extracted/all/579.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "fraude_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/fraude_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -20759,9 +20771,13 @@
       ],
       "visiblePixels": 198299,
       "extractedPath": "assets/extracted/all/583.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "gula_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/gula_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -20819,9 +20835,13 @@
       ],
       "visiblePixels": 202006,
       "extractedPath": "assets/extracted/all/585.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "herejia_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/herejia_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -21399,9 +21419,13 @@
       ],
       "visiblePixels": 206463,
       "extractedPath": "assets/extracted/all/602.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "ira_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/ira_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -21489,9 +21513,13 @@
       ],
       "visiblePixels": 208974,
       "extractedPath": "assets/extracted/all/605.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "limbo_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/limbo_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -21669,9 +21697,13 @@
       ],
       "visiblePixels": 266494,
       "extractedPath": "assets/extracted/all/611.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "nucleo_floor_mandala"
+      ],
+      "modularPaths": [
+        "assets/extracted/nucleo_floor_mandala.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -22035,9 +22067,13 @@
       ],
       "visiblePixels": 243263,
       "extractedPath": "assets/extracted/all/623.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "traicion_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/traicion_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],
@@ -22155,9 +22191,13 @@
       ],
       "visiblePixels": 203570,
       "extractedPath": "assets/extracted/all/627.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
+      "modularIds": [
+        "violencia_floor_medallion"
+      ],
+      "modularPaths": [
+        "assets/extracted/violencia_floor_medallion.webp"
+      ],
+      "loaded": true,
       "integrated": false,
       "usage": [],
       "sourceOpeningReferences": [],

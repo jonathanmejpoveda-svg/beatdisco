@@ -71,6 +71,13 @@
       "availability": "embedded-image",
       "sha256": "cd36e9ae3b3a282012cca923df9c01267c72c0611561df3bdcf17c5a0801995d"
     },
+    "floor_11_vip_velvet": {
+      "path": "assets/extracted/floor_11_vip_velvet.webp",
+      "index": 106,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_11_vip_velvet.png\"]",
+      "availability": "embedded-image",
+      "sha256": "213fe01ab36dda28dafa3f3d17dbbc20f752c25d38af2357f3ceb7ce17b4e136"
+    },
     "wall_panel_gothic_niche": {
       "path": "assets/extracted/wall_panel_gothic_niche.webp",
       "index": 330,
@@ -859,6 +866,69 @@
       "sourceReference": "dd-ui-24: __DDM_GET_V5.hub_vip_booth_nw",
       "availability": "embedded-image",
       "sha256": "4aa8a47f8601390848aaef124851546c902bcf92a711077d4d28058c38a1f5b1"
+    },
+    "limbo_floor_medallion": {
+      "path": "assets/extracted/limbo_floor_medallion.webp",
+      "index": 605,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.limbo_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "4d92f6cc827cc645f40cb522e3fdf57ca2ccc72569ab551cbba7c4cac94da8cc"
+    },
+    "gula_floor_medallion": {
+      "path": "assets/extracted/gula_floor_medallion.webp",
+      "index": 583,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.gula_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "547ca7250db0bbaa2875602b8f31743aeabe232db111df28b04958fbbd586ba9"
+    },
+    "avaricia_floor_medallion": {
+      "path": "assets/extracted/avaricia_floor_medallion.webp",
+      "index": 562,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.avaricia_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "e6b9cdc8672c2682d3dd6d313755f214202ffe3facf834b68b3ce12de966d254"
+    },
+    "ira_floor_medallion": {
+      "path": "assets/extracted/ira_floor_medallion.webp",
+      "index": 602,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.ira_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "1aa2facb309233de2d79dfd05714644b598bebd79ec2b50a653ad866b0ba8afd"
+    },
+    "herejia_floor_medallion": {
+      "path": "assets/extracted/herejia_floor_medallion.webp",
+      "index": 585,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.herejia_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "a2bbd60d2cdf46b124d00abe415b8e8618e4b4f1cedfbacc9ce917e0fa8620cf"
+    },
+    "violencia_floor_medallion": {
+      "path": "assets/extracted/violencia_floor_medallion.webp",
+      "index": 627,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.violencia_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "fa015dad9ca0c0ef956ab340fb09932935aa62b3c42105b744567d27cbe35c81"
+    },
+    "fraude_floor_medallion": {
+      "path": "assets/extracted/fraude_floor_medallion.webp",
+      "index": 579,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.fraude_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "97d93e8134ff67769208435a88d5cc525702b2c540c7e4c4406e9f7c0f8f9f02"
+    },
+    "traicion_floor_medallion": {
+      "path": "assets/extracted/traicion_floor_medallion.webp",
+      "index": 623,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.traicion_floor_medallion",
+      "availability": "embedded-image",
+      "sha256": "48c10865a6c54f6efee23880bf7154fb2a9d17b14921ee974d89f46fa1d4f5fb"
+    },
+    "nucleo_floor_mandala": {
+      "path": "assets/extracted/nucleo_floor_mandala.webp",
+      "index": 611,
+      "sourceReference": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.nucleo_floor_mandala",
+      "availability": "embedded-image",
+      "sha256": "d3ff4af35d71bda388dfd8b5cba2b8828cb78f27d175a9bfd945e680afacb478"
     },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",

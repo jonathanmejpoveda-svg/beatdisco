@@ -4,10 +4,10 @@
   "method": "referencias estáticas y selectores identificados; candidatos no demuestran uso en ejecución",
   "counts": {
     "records": 654,
-    "originalFunctionIdentified": 78,
+    "originalFunctionIdentified": 88,
     "withSourceAlias": 636,
     "withRuntimeMentionCandidates": 286,
-    "unresolved": 576,
+    "unresolved": 566,
     "integrated": 89
   },
   "records": [
@@ -3818,9 +3818,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "DD_STAGE24: inlay / carpet",
+      "condition": "terciopelo en áreas e incrustaciones seleccionadas; condicionado por círculo y dimensiones",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-world-24",
@@ -3838,12 +3838,14 @@
           "offset": 24809528
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "floor_11_vip_velvet"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[107]",
@@ -21359,9 +21361,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -21374,12 +21376,14 @@
           "offset": 24597175
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "avaricia_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[563]",
@@ -22082,9 +22086,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22097,12 +22101,14 @@
           "offset": 24597278
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "fraude_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[580]",
@@ -22248,9 +22254,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22263,12 +22269,14 @@
           "offset": 24597152
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "gula_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[584]",
@@ -22326,9 +22334,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -22341,12 +22349,14 @@
           "offset": 24597224
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "herejia_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[586]",
@@ -23090,9 +23100,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -23105,12 +23115,14 @@
           "offset": 24597202
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "ira_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[603]",
@@ -23227,9 +23239,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -23242,12 +23254,14 @@
           "offset": 24597112
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "limbo_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[606]",
@@ -23496,9 +23510,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -23511,12 +23525,14 @@
           "offset": 24597330
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "nucleo_floor_mandala"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[612]",
@@ -24028,9 +24044,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -24043,12 +24059,14 @@
           "offset": 24597303
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "traicion_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[624]",
@@ -24209,9 +24227,9 @@
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition",
+      "condition": "medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -24224,12 +24242,14 @@
           "offset": 24597250
         }
       ],
-      "modularIds": [],
+      "modularIds": [
+        "violencia_floor_medallion"
+      ],
       "modularUsage": [],
       "integrated": false,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[628]",

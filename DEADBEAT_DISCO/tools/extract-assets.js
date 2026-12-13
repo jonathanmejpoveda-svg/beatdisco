@@ -15,7 +15,7 @@ const lookupSource=source.replace(/\\\r?\n/g,'');
 const block=lookupSource.match(/window\.__DD_PORTABLE_MAP=\{([\s\S]*?)\};/);
 if(!block) throw Error('Mapa de recursos portable no encontrado');
 for(const m of block[1].matchAll(/"([^"]+)":window\.__DD_IMAGES_R1\[(\d+)\]/g)){if(portable.has(m[1]))throw Error(`Alias duplicado ${m[1]}`);if(!images.has(+m[2]))throw Error(`Alias sin imagen ${m[1]}`);portable.set(m[1],+m[2])}
-const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','player_walk_02','player_walk_03','prop_potted_plant','prop_bench_neon','prop_speaker_tower','prop_cooler_neon','prop_vending_machine','enemy_dancer_windup','npc_bartender_hub','menu_main_backdrop','logo_deadbeat_graffiti','enemy_dancer_walk','enemy_dancer_attack','enemy_dancer_death','enemy_fanatic_walk','enemy_fanatic_windup','enemy_fanatic_attack','floor_10_hub_checker','npc_dj_booth_world','hub_portal_frame','enemy_chef_walk','enemy_chef_windup','enemy_chef_attack','enemy_drone_walk','enemy_drone_windup','enemy_drone_attack','pickup_credits_00','pickup_heart_00','proj_slug','proj_pellet','vfx_impact_spark','vfx_impact_plasma','vfx_explosion_inferno'];
+const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein','floor_11_vip_velvet','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','player_walk_02','player_walk_03','prop_potted_plant','prop_bench_neon','prop_speaker_tower','prop_cooler_neon','prop_vending_machine','enemy_dancer_windup','npc_bartender_hub','menu_main_backdrop','logo_deadbeat_graffiti','enemy_dancer_walk','enemy_dancer_attack','enemy_dancer_death','enemy_fanatic_walk','enemy_fanatic_windup','enemy_fanatic_attack','floor_10_hub_checker','npc_dj_booth_world','hub_portal_frame','enemy_chef_walk','enemy_chef_windup','enemy_chef_attack','enemy_drone_walk','enemy_drone_windup','enemy_drone_attack','pickup_credits_00','pickup_heart_00','proj_slug','proj_pellet','vfx_impact_spark','vfx_impact_plasma','vfx_explosion_inferno'];
 // dd-world-24: all 40 resident records, including legacy states that its
 // resolveBossFrame intentionally rejects when anchors/revisions do not match.
 const bossSlugs=['boss_00_anden','boss_01_magneta','boss_02_bufe','boss_03_cajero','boss_04_pogo','boss_05_oficiante','boss_06_matarife','boss_07_imitador','boss_08_traidor','boss_09_nucleo'];
@@ -49,6 +49,12 @@ for(const [id,index] of [['hub_fox_crest_emblem',557],['hub_dj_shrine',593],['hu
  if(!lookupSource.includes(`"${id}":window.__DD_IMAGES_R1[${index}]`))throw Error(`Referencia HUB ausente: ${id}`);
  const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:`dd-ui-24: __DDM_GET_V5.${id}`,availability:'embedded-image',sha256};
 }
+// dd-engine-v88 CIRCLE_FLOOR_MEDALLIONS -> drawCircleFloorComposition.
+// Lujuria uses a distinct cropped source image and is deliberately omitted.
+for(const [id,index] of [['limbo_floor_medallion',605],['gula_floor_medallion',583],['avaricia_floor_medallion',562],['ira_floor_medallion',602],['herejia_floor_medallion',585],['violencia_floor_medallion',627],['fraude_floor_medallion',579],['traicion_floor_medallion',623],['nucleo_floor_mandala',611]]){
+ if(!lookupSource.includes(`"${id}":window.__DD_IMAGES_R1[${index}]`)||!lookupSource.includes(`"${id}"`))throw Error(`Referencia de medallón ausente: ${id}`);
+ const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:`dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.${id}`,availability:'embedded-image',sha256};
+}
 // dd-ui-24 __DDM_GET_V5 maps the source stage pit to image 619.
 {
  const id='stage_abyssal_pit_trap',index=619;
@@ -75,7 +81,7 @@ const openingPaths=['assets/cinematics/restart/opening/mc_01_station.jpg','asset
 const opening={};mkdirSync(resolve(root,'assets/extracted/opening'),{recursive:true});for(const original of openingPaths){const index=portable.get(original);if(index===undefined||!images.has(index))throw Error(`Recurso de apertura ausente: ${original}`);const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/opening/${index}.${type}`;writeFileSync(resolve(root,path),bytes);opening[original]={index,path,sha256}}
 writeFileSync(resolve(root,'data/opening-assets.json'),JSON.stringify(opening,null,2)+'\n');
 writeFileSync(resolve(root,'data/assets.json'),JSON.stringify(manifest,null,2)+'\n');
-console.log(`Extraídos ${Object.keys(manifest.assets).length}/${ids.length+16} recursos identificados; ${images.size} entradas indexadas disponibles.`);
+console.log(`Extraídos ${Object.keys(manifest.assets).length}/${ids.length+25} recursos identificados; ${images.size} entradas indexadas disponibles.`);
 if(process.argv.includes('--all')){
  const out=resolve(root,'assets/extracted/all');mkdirSync(out,{recursive:true});const index={};
  for(const [i,uri] of images){const {type,bytes,sha256}=decode(uri);const filename=`${i}.${type}`;writeFileSync(resolve(out,filename),bytes);index[i]={file:filename,sha256,portableAliases:[...portable].filter(([,v])=>v===i).map(([k])=>k)}}
