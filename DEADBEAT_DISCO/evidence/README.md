@@ -109,3 +109,5 @@ Consultar `escenas/FASE_COMBATE.md` y `escenas/fase-combate/`: comparación ante
 `escenas/FASE_VALIDACION.md` distingue tiempos y observaciones de huecos, fixtures, campañas, estado de comparaciones y capturas. Los PNG de encuentro son completos; estados opcionales convertidos a JPEG calidad 94 con antes/después en logs, no aptos para diferencia exacta de píxeles. La victoria `fe4063a-2` no observó huecos; los errores y derrotas se conservan.
 
 - `escenas/fase-validacion/campana-776f8db-2.log`: ciclo generado naturalmente, sondeo dirigido mediante controles y campaña completa persistente en la misma ejecución. `campana-776f8db-3.log`: campaña completa persistente sin ciclos observados. Detalles y límites en `escenas/FASE_VALIDACION.md`.
+
+- `escenas/fase-validacion/campana-776f8db-{4,5}.log`: dos campañas adicionales con generación natural de hueco, sondeo dirigido y victoria persistente; ambas salida 0.

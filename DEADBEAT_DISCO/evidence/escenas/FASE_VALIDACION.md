@@ -65,4 +65,15 @@ Los estados no estables pueden tener captura con otro estado al finalizar y no s
 - `campana-776f8db-2.log`, salida 0: la generación de GAP-1 fue natural en r2; el bot dirigió entradas reales para comprobar el contacto y disparar, sin escribir estado. Anuncio a 191,964 s de juego / 194,397 s de reloj; aviso 193,130 / 195,563; activación 195,330 / 197,763; retirada 202,580 / 205,013; desaparición 203,080 / 205,513. Se observó choque sin sólido delante y contactos muestreados de enemigos y proyectiles, no causalidad física de estos últimos. La entrada posterior a la huella se registró a 256,994 / 259,427, sin otro hueco activo: no demuestra cruce completo. En **esa misma ejecución** se superaron los diez residentes y se conservó la victoria tras recarga. La navegación se dirigió para la prueba, por lo que no representa un recorrido exclusivamente espontáneo.
 - `campana-776f8db-3.log`, salida 0: diez residentes y victoria conservada tras recarga, sin sondeo dirigido, pero sin ciclos observados. No satisface la condición de otra campaña completa con huecos.
 
-La build ejecutable es `776f8db`; los commits posteriores solo conservan evidencia y documentación. Se dispone de **una**, no varias, campañas completas de esta build con ciclo natural observado; persisten los límites de comparaciones originales y fidelidad descritos arriba. Las salidas, derrotas anteriores y telemetría se conservan íntegramente. Las listas vacías tras recargar reflejan el reinicio del observador, no invalidan el ciclo registrado antes de la recarga.
+La build ejecutable es `776f8db`; los commits posteriores solo conservan evidencia y documentación. En ese momento se disponía de una campaña completa de esta build con ciclo natural observado; las repeticiones posteriores figuran a continuación. Persisten los límites de comparaciones originales y fidelidad descritos arriba. Las salidas, derrotas anteriores y telemetría se conservan íntegramente. Las listas vacías tras recargar reflejan el reinicio del observador, no invalidan el ciclo registrado antes de la recarga.
+
+### Repeticiones adicionales `776f8db-4` y `776f8db-5`
+
+Ambas ejecutaron Chromium en paralelo, con generación natural y sondeo dirigido por teclado/ratón, sin escribir estado. Las dos terminaron con diez residentes derrotados, victoria persistente tras recarga y **salida 0**.
+
+| Ejecución | Centro | Anuncio juego/reloj (s) | Aviso | Activo | Retirada | Desaparición |
+|---|---|---|---|---|---|---|
+| `776f8db-4` | (1070,230) | 43,765 / 46,705 | 44,932 / 47,872 | 47,132 / 50,072 | 58,631 / 61,571 | 59,148 / 62,088 |
+| `776f8db-5` | (1010,710) | 118,079 / 120,993 | 119,245 / 122,177 | 121,445 / 124,377 | 130,061 / 132,993 | 130,561 / 133,493 |
+
+Ambas registraron contacto dirigido sin sólido delante y ciclo completo. La retirada y desaparición no prueban por sí solas un cruce posterior; estas dos no solicitaron navegación de recuperación. Con `776f8db-2` son tres campañas completas de esta build con ciclos observados, aunque el bot prolongó deliberadamente r2 y orientó el sondeo: no equivalen a campañas sin intervención de prueba ni acreditan fidelidad completa. Los logs completos conservan eventos y límites del muestreo.
