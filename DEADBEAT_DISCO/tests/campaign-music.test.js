@@ -7,3 +7,5 @@ test('pausa y liberación limpian timer sin solapamientos ni reactivar instancia
 for(let floor=0;floor<10;floor++)test(`Bi: secuenciación de ${Ue[floor].id} sin error (simulación)`,()=>{const c=fakeContext(),m=new CampaignMusic(c,{});m.floor=floor;m.pendingFloor=floor;const g={...game(floor),enemies:[{type:'resident'}]};for(let i=0;i<90;i++){c.currentTime+=.04;m.update(g,.04);m.tick();assert.equal(m.error,null)}assert.ok(m.step>16);m.stop()});
 
 test('xi bossIn y bossPhase: sonido y ducking del bus musical',()=>{const c=fakeContext(),m=new CampaignMusic(c,{}),before=c.nodes.length;m.cue('bossIn');assert.ok(c.nodes.length>before);const after=c.nodes.length;m.cue('bossPhase');assert.ok(c.nodes.length>after);assert.equal(m.bus.gain.value,.85);m.stop()});
+
+test('inicio directo en núcleo usa su armonía antes del primer aviso',()=>{const c=fakeContext(),m=new CampaignMusic(c,{});m.update({...game(9),enemies:[{type:'resident'}]},.01);assert.equal(m.floor,9);m.cue('bossIn');assert.equal(m.error,null);m.stop()});
