@@ -31,3 +31,9 @@ a{color:#ff9ebf;text-underline-offset:3px}a:hover{color:white}
 @media(max-width:760px){.main-menu{background-position:78% center}.main-menu .overlay-content{width:min(76vw,340px);margin-left:5vw}.main-menu .menu-logo{width:min(250px,80%)}.menu-footer span:last-child{display:none}}
 @media(max-height:600px){.main-menu{align-items:flex-start}.main-menu .overlay-content{padding-top:8px;padding-bottom:40px}.main-menu .menu-logo{width:min(160px,65%)}.main-menu .subtitle{line-height:1.2;margin:2px}.main-menu .menu-buttons button{min-height:29px;font-size:22px}.menu-footer{position:fixed}}
 @media(prefers-reduced-motion:no-preference){.menu-logo{animation:dd-menu-appear .55s ease-out}@keyframes dd-menu-appear{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}}
+/* Full viewport gameplay, as in the source; HUD remains an adaptation. */
+body.scene-active .stage{position:fixed;inset:0;z-index:10;border:0;box-shadow:none}
+body.scene-active .stage canvas{width:100%;height:100%;aspect-ratio:auto}
+body.scene-active .stage-label{top:12px;left:14px;max-width:calc(100vw - 28px)}
+body.scene-active .touch{position:fixed;z-index:20;bottom:8px;left:8px;right:8px;pointer-events:none}
+body.scene-active .touch button{pointer-events:auto}
