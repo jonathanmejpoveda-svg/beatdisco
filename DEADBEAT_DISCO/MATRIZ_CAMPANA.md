@@ -359,3 +359,9 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 | Comparaciones | `tools/compare-scenes.mjs`, `tools/compare-entry.mjs` y `tools/menu-regression.mjs`, con capturas y logs de `fase-mundo/`; smoke escritorio/móvil `smoke-31dfd7d.log`. | Menú y entrada Refugio se obtienen por rutas distintas y sin sincronización temporal; entrada de campaña tampoco es una situación equivalente. El smoke utiliza simulación donde señala. No hay comparaciones completas de combate/huecos, especiales, derrota, victoria o transiciones. |
 
 En `campana-31dfd7d.log`, GAP-1 apareció en (290,770), con aviso configurado de 2,2 s y vida de 11,49 s; la traza registra aviso, activo, salida y desaparición. El choque medido sin sólido delante fue contra GAP-2, no GAP-1. El bot terminó el sondeo con dos vidas y venció después; no se escribió estado. Se ejecutaron campañas solapadas. La prueba fallida anterior terminó en derrota durante el sondeo y salida 1; no se reinterpretó como victoria.
+
+## Fase combate, escenario y escenas
+
+La matriz de escenas, auditoría individual de diez residentes, fuentes y límites se mantienen en [`evidence/escenas/FASE_COMBATE.md`](evidence/escenas/FASE_COMBATE.md). Las dos campañas fijadas `982b560` terminaron sin campaña completa: una por ciclo no observado y otra por derrota posterior al ciclo. Campañas históricas completas con huecos y persistencia siguen siendo evidencia de sus builds, no de la build nueva. Ataque de jefe con hueco activo se comprobó solo mediante prueba controlada. Las comparaciones de combate y ataque no están sincronizadas ni tienen semilla o sala idéntica. No hay paridad.
+
+Las dos campañas de trabajo `f69b99a` terminaron también en derrota en r2 después de observar ciclo y choque. No hay victoria completa validada para esta revisión.

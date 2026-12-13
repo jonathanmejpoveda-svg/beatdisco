@@ -276,3 +276,11 @@ La campaña automatizada completa del código `2127aed` finalizó después: diez
 - Chromium: `smoke-31dfd7d.log` pasa a 1280×800 y 390×844, **con estado simulado donde indica**. Las comparaciones existentes no sincronizan completamente ambas versiones, no cubren combate equivalente, especiales, fases, derrota, victoria ni transiciones. Las pruebas headless no validan tacto físico ni escucha.
 
 Quedan pendientes la clasificación de los 576 registros, integración selectiva y verificación en ejecución, menú y Refugio completos, composición y estados de protagonista y residentes, reglas originales restantes y comparaciones equivalentes de todas las escenas solicitadas. Véanse `MATRIZ_CAMPANA.md` y `evidence/README.md`; no se extrapola fidelidad completa de las pruebas aprobadas.
+
+## Avance posterior: combate y escenas
+
+Se corrigió limpieza de huecos al morir, se integró barrido modular de proyectiles y geometría compartida de navegación/corredores, con límites y pruebas controladas descritos en [`evidence/escenas/FASE_COMBATE.md`](evidence/escenas/FASE_COMBATE.md). Una repetición fijada observó ciclo completo, choque y disparos con controles reales, pero terminó en derrota antes de completar la campaña; se conserva. Otra no observó el ciclo completo. Los medallones y terciopelo son integración parcial; Limbo se observó en combate, los demás aún no se han validado visualmente. La comparación confirma diferencias importantes de escenario, HUD y cámara; no se declara paridad. Las campañas completas históricas no deben atribuirse a la build nueva.
+
+La campaña de trabajo `f69b99a` también observó ciclo, choque y contactos muestreados, pero terminó en derrota en r2; no se atribuye causa sin diagnóstico. Las 274 pruebas y `npm run check` pasaron; el HTML original conserva SHA-256 `4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993`.
+
+La repetición adicional de `f69b99a` conservó igualmente ciclo y choque, pero perdió la última vida navegando en r2; salida 1.

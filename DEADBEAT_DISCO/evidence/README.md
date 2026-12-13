@@ -99,3 +99,7 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `fase-mundo/campana-31dfd7d.log` y `residentes-31dfd7d/`: build fijada `31dfd7d`, campaña completa natural, choque y ciclo de hueco, victoria persistente, diez capturas de residentes. GAP-1 completa ciclo y el choque ocurre contra GAP-2; el conteo de enemigos/proyectiles es por centros en rectángulo envolvente, no una demostración de interacción física. La imagen de TRAIDOR se inspeccionó completa.
 - `fase-mundo/campana-2996f9f.log`: derrota legítima durante sondeo, salida 1; `campana-2996f9f-2.log`, `campana-ce0af20.log`, `campana-b0eba4a.log` y `campana-huecos.log`: victorias completas posteriores o anteriores, salida 0, con ciclo y choque observados. Se conserva la traza y no se manipularon salud, posiciones ni resultados. Algunas campañas se solaparon.
 - Ninguna de estas capturas proporciona por sí sola comparaciones equivalentes de todas las fases, ataques, derrota, victoria y transiciones del original; véase la matriz para pendientes y límites.
+
+## Fase de combate y escenario
+
+Consultar `escenas/FASE_COMBATE.md` y `escenas/fase-combate/`: comparación antes/después no sincronizada, dos campañas fijadas incompletas (una derrota), prueba controlada de ataque ante hueco, límites y auditoría individual. `smoke-f69b99a.log` usa simulación parcial. No implica paridad.
