@@ -10,9 +10,9 @@
     "extracted": 654,
     "integrity": 654,
     "loaded": 131,
-    "integrated": 89,
+    "integrated": 99,
     "comparedPixels": 60,
-    "pendingIntegration": 565,
+    "pendingIntegration": 555,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -3684,8 +3684,11 @@
         "assets/extracted/floor_11_vip_velvet.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20140,8 +20143,11 @@
         "assets/extracted/avaricia_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20654,8 +20660,11 @@
         "assets/extracted/fraude_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20778,8 +20787,11 @@
         "assets/extracted/gula_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20842,8 +20854,11 @@
         "assets/extracted/herejia_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21426,8 +21441,11 @@
         "assets/extracted/ira_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21520,8 +21538,11 @@
         "assets/extracted/limbo_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21704,8 +21725,11 @@
         "assets/extracted/nucleo_floor_mandala.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -22074,8 +22098,11 @@
         "assets/extracted/traicion_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -22198,8 +22225,11 @@
         "assets/extracted/violencia_floor_medallion.webp"
       ],
       "loaded": true,
-      "integrated": false,
-      "usage": [],
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,

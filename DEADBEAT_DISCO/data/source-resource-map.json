@@ -8,7 +8,7 @@
     "withSourceAlias": 636,
     "withRuntimeMentionCandidates": 286,
     "unresolved": 566,
-    "integrated": 89
+    "integrated": 99
   },
   "records": [
     {
@@ -3841,8 +3841,11 @@
       "modularIds": [
         "floor_11_vip_velvet"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -21379,8 +21382,11 @@
       "modularIds": [
         "avaricia_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -22104,8 +22110,11 @@
       "modularIds": [
         "fraude_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -22272,8 +22281,11 @@
       "modularIds": [
         "gula_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -22352,8 +22364,11 @@
       "modularIds": [
         "herejia_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -23118,8 +23133,11 @@
       "modularIds": [
         "ira_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -23257,8 +23275,11 @@
       "modularIds": [
         "limbo_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -23528,8 +23549,11 @@
       "modularIds": [
         "nucleo_floor_mandala"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -24062,8 +24086,11 @@
       "modularIds": [
         "traicion_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
@@ -24245,8 +24272,11 @@
       "modularIds": [
         "violencia_floor_medallion"
       ],
-      "modularUsage": [],
-      "integrated": false,
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false
