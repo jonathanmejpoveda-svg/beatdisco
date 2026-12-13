@@ -9,10 +9,10 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 131,
-    "integrated": 99,
+    "loaded": 132,
+    "integrated": 100,
     "comparedPixels": 60,
-    "pendingIntegration": 555,
+    "pendingIntegration": 554,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -19889,11 +19889,18 @@
       ],
       "visiblePixels": 610171,
       "extractedPath": "assets/extracted/all/554.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "lujuria_reference_floor"
+      ],
+      "modularPaths": [
+        "assets/extracted/lujuria_reference_floor.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,

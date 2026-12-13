@@ -4,11 +4,11 @@
   "method": "referencias estáticas y selectores identificados; candidatos no demuestran uso en ejecución",
   "counts": {
     "records": 654,
-    "originalFunctionIdentified": 88,
+    "originalFunctionIdentified": 89,
     "withSourceAlias": 636,
     "withRuntimeMentionCandidates": 286,
-    "unresolved": 566,
-    "integrated": 99
+    "unresolved": 565,
+    "integrated": 100
   },
   "records": [
     {
@@ -21043,9 +21043,9 @@
       "classification": [
         "sin clasificación funcional confirmada"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: DDM_LUJURIA_ASSET_DATA.floor / lustFloorInlay82 / drawCircleFloorComposition",
+      "condition": "recorte de Lujuria si la imagen está disponible y bay.w>=520 y bay.h>=340",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-engine-v88",
@@ -21078,12 +21078,17 @@
           "offset": 24028556
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "lujuria_reference_floor"
+      ],
+      "modularUsage": [
+        "src/circle-floor.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[555]",

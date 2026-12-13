@@ -24,6 +24,7 @@ const records=inventory.resources.map(r=>{const index=/^__DD_IMAGES_R1\[(\d+)\]$
  else if([557,593,596].includes(i)){exact=i===593?'dd-engine-v88: buildHubSpace / hub_dj_shrine':'dd-engine-v88: drawHubFloorLayer / '+(i===557?'hub_fox_crest_emblem':'hub_pista_medallion');condition='decoración del HUB cuando el recurso está disponible'}
  else if(i===550){exact='dd-engine-v88: d.atlas / Yb';condition='atlas de píxeles, también usado como alternativa'}
  else if([562,579,583,585,602,605,611,623,627].includes(i)){exact='dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition';condition='medallón central del círculo correspondiente si la imagen está disponible y cabe en la zona transitable'}
+ else if(i===554){exact='dd-engine-v88: DDM_LUJURIA_ASSET_DATA.floor / lustFloorInlay82 / drawCircleFloorComposition';condition='recorte de Lujuria si la imagen está disponible y bay.w>=520 y bay.h>=340'}
  else if(i===106){exact='DD_STAGE24: inlay / carpet';condition='terciopelo en áreas e incrustaciones seleccionadas; condicionado por círculo y dimensiones'}
  else if(i===619){exact='dd-ui-24: __DDM_GET_V5 / jc.drawZones';condition='hueco de escenario, según ciclo de aviso/activación'}
  else if(entries.some(x=>knownPlayer.has(x.id))){exact='dd-world-24: resolvePlayerPose / drawProtagonist';condition='pose elegida por estado, movimiento, arma y ángulo; algunas requieren separación cintura'}

@@ -930,6 +930,13 @@
       "availability": "embedded-image",
       "sha256": "d3ff4af35d71bda388dfd8b5cba2b8828cb78f27d175a9bfd945e680afacb478"
     },
+    "lujuria_reference_floor": {
+      "path": "assets/extracted/lujuria_reference_floor.webp",
+      "index": 554,
+      "sourceReference": "dd-engine-v88: DDM_LUJURIA_ASSET_DATA.floor / LUJURIA_CROPS.floor",
+      "availability": "embedded-image",
+      "sha256": "35a9372ecfef22b28153cdf68f729b1aa40e97258edf484986f6e3ac75e2b014"
+    },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",
       "index": 619,

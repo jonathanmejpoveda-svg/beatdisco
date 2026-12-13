@@ -50,10 +50,16 @@ for(const [id,index] of [['hub_fox_crest_emblem',557],['hub_dj_shrine',593],['hu
  const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:`dd-ui-24: __DDM_GET_V5.${id}`,availability:'embedded-image',sha256};
 }
 // dd-engine-v88 CIRCLE_FLOOR_MEDALLIONS -> drawCircleFloorComposition.
-// Lujuria uses a distinct cropped source image and is deliberately omitted.
+// Lujuria uses a separate crop, recovered below.
 for(const [id,index] of [['limbo_floor_medallion',605],['gula_floor_medallion',583],['avaricia_floor_medallion',562],['ira_floor_medallion',602],['herejia_floor_medallion',585],['violencia_floor_medallion',627],['fraude_floor_medallion',579],['traicion_floor_medallion',623],['nucleo_floor_mandala',611]]){
  if(!lookupSource.includes(`"${id}":window.__DD_IMAGES_R1[${index}]`)||!lookupSource.includes(`"${id}"`))throw Error(`Referencia de medallón ausente: ${id}`);
  const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:`dd-engine-v88: CIRCLE_FLOOR_MEDALLIONS / drawCircleFloorComposition.${id}`,availability:'embedded-image',sha256};
+}
+// DDM_LUJURIA_ASSET_DATA.floor is distinct from the portable floor texture.
+{
+ const id='lujuria_reference_floor',index=554;
+ if(!lookupSource.includes('floor:window.__DD_IMAGES_R1[554]'))throw Error('Pista de Lujuria ausente');
+ const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:'dd-engine-v88: DDM_LUJURIA_ASSET_DATA.floor / LUJURIA_CROPS.floor',availability:'embedded-image',sha256};
 }
 // dd-ui-24 __DDM_GET_V5 maps the source stage pit to image 619.
 {
@@ -81,7 +87,7 @@ const openingPaths=['assets/cinematics/restart/opening/mc_01_station.jpg','asset
 const opening={};mkdirSync(resolve(root,'assets/extracted/opening'),{recursive:true});for(const original of openingPaths){const index=portable.get(original);if(index===undefined||!images.has(index))throw Error(`Recurso de apertura ausente: ${original}`);const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/opening/${index}.${type}`;writeFileSync(resolve(root,path),bytes);opening[original]={index,path,sha256}}
 writeFileSync(resolve(root,'data/opening-assets.json'),JSON.stringify(opening,null,2)+'\n');
 writeFileSync(resolve(root,'data/assets.json'),JSON.stringify(manifest,null,2)+'\n');
-console.log(`Extraídos ${Object.keys(manifest.assets).length}/${ids.length+25} recursos identificados; ${images.size} entradas indexadas disponibles.`);
+console.log(`Extraídos ${Object.keys(manifest.assets).length}/${ids.length+26} recursos identificados; ${images.size} entradas indexadas disponibles.`);
 if(process.argv.includes('--all')){
  const out=resolve(root,'assets/extracted/all');mkdirSync(out,{recursive:true});const index={};
  for(const [i,uri] of images){const {type,bytes,sha256}=decode(uri);const filename=`${i}.${type}`;writeFileSync(resolve(out,filename),bytes);index[i]={file:filename,sha256,portableAliases:[...portable].filter(([,v])=>v===i).map(([k])=>k)}}
