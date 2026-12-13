@@ -89,3 +89,5 @@ CHROME_PATH=/ruta/a/chromium node tools/touch-smoke.mjs
 ```
 
 `SMOKE_URL` permite cambiar el servidor (predeterminado `http://127.0.0.1:3000/`). En el recorrido móvil se usan teclado y ratón con viewport de 390×844; la prueba independiente `touch-smoke` emula pantalla táctil y cubre menú, salto de secuencias, desplazamiento e interacción hasta el descenso, no la partida completa en táctil. `browser-smoke.mjs` sigue siendo otra prueba útil pero prepara algunos estados artificialmente.
+
+Para intentar **todos los círculos adaptados** con entradas reales, usar `PLAY_FULL=1 CHROME_PATH=/ruta/a/chromium node tools/playthrough.mjs` (añadir `PLAY_VIEWPORT=mobile` para viewport móvil). Para comprobar derrota y reinicio por entradas reales: `PLAY_DEFEAT=1 CHROME_PATH=/ruta/a/chromium node tools/playthrough.mjs`. Ambos parten de un contexto nuevo; no importan guardados ni inyectan estado. Completar el recorrido modular no demuestra paridad con los jefes ni demás sistemas originales: consultar [MATRIZ_CAMPANA.md](MATRIZ_CAMPANA.md).
