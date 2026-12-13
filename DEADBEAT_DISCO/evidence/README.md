@@ -42,3 +42,10 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 ## Paridad final del motor
 
 - `paridad-motor-d4017c4.log`: salida 0, Chromium headless 1280×800, diez encuentros despejados con teclado/ratón sin escritura de estado, observación de barridos y victoria modular tras recarga. El bot espera sin disparar hasta observar barrido en los sweeper. Incluye muestreo rAF por jefe (aprox. 59,9–60 FPS en este sandbox) y máximos observados de proyectiles, acompañantes y zonas; no es un benchmark físico. `performance.memory` devolvió siempre 10.000.000 bytes, valor redondeado/no útil para concluir estabilidad de memoria. Las partículas de derrota nacen tras retirar al jefe y no quedan cubiertas por ese contador. No demuestra paridad ni ausencia de fugas.
+
+## Auditoría del director y huecos posterior a `4e64a23`
+
+- `campana-director-90f2ff4.log`: partida Chromium de escritorio sin escritura de estado: ocho residentes derrotados y derrota natural ante TRAIDOR; salida 1. El audio estaba desactivado en el estado final. Otro navegador de smoke se ejecutó en paralelo durante parte de la partida; no atribuir causalidad ni extraer conclusiones de rendimiento aislado.
+- `smoke-controlado-590e449.log`: salida 1 por aserción obsoleta de 37 recursos, cuando el manifiesto ya contiene 77.
+- `smoke-controlado-1229002.log`: salida 0 en 1280×800 y 390×844 después de comparar con el manifiesto. El script modifica posiciones, vida, créditos y enemigos explícitamente; no es campaña real ni prueba táctil.
+- `campana-director-repeticion-1229002.log`: repetición de escritorio sin escribir estado, salida 0, diez residentes, barridos y victoria modular conservada al recargar. Se esperó para observar barridos; 59,9–60 FPS rAF en Chromium headless en los encuentros registrados, máximo observado 19 proyectiles, dos acompañantes y tres zonas. Heap redondeado e incapaz de demostrar ausencia de fugas; no prueba audio físico, tacto ni paridad.

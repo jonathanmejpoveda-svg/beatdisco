@@ -88,200 +88,211 @@ Los diez comparten los tonos discretos fuente `Ai` (entrada) y `Mi` (transición
 | Rendimiento | Límites y caducidad de partículas y proyectiles originales localizados en código. | Caducidad de partículas probada en simulación. Telemetría de Chromium descrita por registro, no por promesa de paridad. | Falta perfil prolongado, memoria tras GC, listeners, hardware físico y fugas de todos los subsistemas. |
 
 
+## Auditoría comparativa actual: cambios y límites
+
+| Sistema | Clasificación | Fuente / diferencia pendiente | Evidencia |
+|---|---|---|---|
+| Director de combate | Parcial | `Lp`/`Th`/`Mh`/`Os`: presupuesto 22/30, umbral por plataforma, cupo de proyectiles y límite de enemigos por área conectados. Durante jefe, `Up` fuerza BUILD y suspende respuestas generales; `Zr`, `df` y `Da` no están implementados. `Gr` y fases, aparición, reacciones y finalización generales siguen pendientes. | `90f2ff4`; `tests/encounter-director.test.js`, `tests/boss-patterns.test.js`, simulaciones controladas. |
+| Fases y zonas | Parcial | En la fuente `cu` ajusta 1,25 s pero el llamador lo sobrescribe con 1 s para ataques; temporizador de zonas 1,25 s. La evaluación de zonas precede a `sr` incluso en entrada. | `90f2ff4`; prueba controlada de núcleo y `tests/resident-hunters.test.js`. |
+| Huecos | Parcial | `jc/K2` comprueba rectángulos activos; corredor `Eh` y colocación `Sh` consultan huecos disponibles. El director de escenario no crea huecos ni implementa su duración, expulsión o visualización. | `a9ca47d`; `tests/stage-gaps.test.js`, casos controlados, no recorrido con huecos reales. |
+| Audio musical | Pendiente | `xi`, `vi`, `Ei`, `Bi`, `Li`, mezclador `Xl`, percusión/noise y secuenciador de campaña presentes en `dd-engine-v88`; portada y tonos discretos conectados, sin música de campaña ni mezcla. | `src/audio.js`, `src/cover-audio.js`, `tests/audio.test.js`; sin escucha física. |
+| Efectos y ciclo de vida | Parcial | Imágenes HD/caída/colapso conectados parcialmente; faltan otros efectos, ciclo de escenario, gestión integral de recursos y prueba de memoria tras GC. | `tests/boss-art.test.js`, `tests/visual-effects.test.js`; telemetría headless histórica no demuestra ausencia de fugas. |
+
+
 <!-- ENTIDADES_GENERADAS -->
 ## Matriz por entidad y sistema
 
 Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **Pendiente**, **Integrado y funcional**, **Recuperado del HTML** (solo código íntegro efectivamente conectado) o **Irrecuperable** si se demuestra. Los literales extraídos pero no conectados se marcan **Pendiente**, aunque se indique su fuente. La existencia de la fuente monolítica no demuestra que su integración sea trivial ni irrecuperable. Generado con `node tools/parity-matrix.js`.
 
-| Entidad | Estado | Referencia original | Límites / implementación |
-|---|---|---|---|
-| Residente ANDÉN | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/anden.js`: entrada, fases, patrones y arte HD compatible; faltan sistemas de entorno |
-| Residente MAGNETA | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente BUFÉ | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, pulse | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente EL CAJERO | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente EL POGO | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente EL OFICIANTE | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, pulse | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente EL MATARIFE | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente EL IMITADOR | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente EL TRAIDOR | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Residente NÚCLEO FINAL | Parcial | dd-engine-v88: Ye/We, su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales |
-| Enemigo dancer | Parcial | dd-engine-v88: iu, ou, eu, lu | Persecución y finta adaptadas; sin sectores ni turnos |
-| Enemigo sprinter | Parcial | dd-engine-v88: iu, ou, eu, lu | Stalk/windup/dash/recover y navegación adaptada |
-| Enemigo tank | Parcial | dd-engine-v88: iu, ou, eu, lu | Advance/windup/charge/recover, mitigación frontal y navegación adaptada |
-| Enemigo speaker | Parcial | dd-engine-v88: iu, ou, eu, lu | Kite, predicción, aviso y ráfaga de tres; faltan sectores y director dinámico |
-| Enemigo elite | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin multiplicadores ni variantes |
-| Enemigo mini | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin lógica específica |
-| Enemigo guardian | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin aura original |
-| Patrón fan | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
-| Patrón ring | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
-| Patrón spiral | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
-| Patrón burst | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
-| Patrón summon | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a OFICIANTE y NÚCLEO; aparición y navegación adaptadas |
-| Arma M1911 (m1911) | Parcial | dd-engine-v88: ja.m1911, wd; daño 46, cadencia 3.5, coste 0 | Disparo modular y compra parcial; faltan rasgos y normalización completos |
-| Arma MP-40 (mp40) | Parcial | dd-engine-v88: ja.mp40, wd; daño 29, cadencia 9, coste 260 | Disparo modular y compra parcial; faltan rasgos y normalización completos |
-| Arma OLYMPIA (olympia) | Parcial | dd-engine-v88: ja.olympia, wd; daño 23, cadencia 1.35, coste 360 | Disparo modular y compra parcial; faltan rasgos y normalización completos |
-| Arma MAGNUM .357 (magnum) | Pendiente | dd-engine-v88: ja.magnum, wd; daño 82, cadencia 2.4, coste 310 | Literal extraído; arma no jugable |
-| Arma THOMPSON (thompson) | Pendiente | dd-engine-v88: ja.thompson, wd; daño 34, cadencia 7.6, coste 420 | Literal extraído; arma no jugable |
-| Arma UZI NEÓN (uzi) | Pendiente | dd-engine-v88: ja.uzi, wd; daño 23, cadencia 12.5, coste 390 | Literal extraído; arma no jugable |
-| Arma AK-47 (ak47) | Pendiente | dd-engine-v88: ja.ak47, wd; daño 48, cadencia 5.8, coste 500 | Literal extraído; arma no jugable |
-| Arma M16 PULSE (m16) | Pendiente | dd-engine-v88: ja.m16, wd; daño 36, cadencia 8, coste 490 | Literal extraído; arma no jugable |
-| Arma WINCHESTER (winchester) | Pendiente | dd-engine-v88: ja.winchester, wd; daño 92, cadencia 2.2, coste 460 | Literal extraído; arma no jugable |
-| Arma SPAS-12 (spas12) | Pendiente | dd-engine-v88: ja.spas12, wd; daño 20, cadencia 1.8, coste 570 | Literal extraído; arma no jugable |
-| Arma M60 DISCO (m60) | Pendiente | dd-engine-v88: ja.m60, wd; daño 39, cadencia 6.8, coste 640 | Literal extraído; arma no jugable |
-| Arma LANZA CRYO (cryo) | Pendiente | dd-engine-v88: ja.cryo, wd; daño 62, cadencia 3.7, coste 650 | Literal extraído; arma no jugable |
-| Arma CARABINA PLASMA (plasma) | Pendiente | dd-engine-v88: ja.plasma, wd; daño 34, cadencia 2.7, coste 700 | Literal extraído; arma no jugable |
-| Arma RICOCHET-9 (ricochet) | Pendiente | dd-engine-v88: ja.ricochet, wd; daño 52, cadencia 4.4, coste 620 | Literal extraído; arma no jugable |
-| Arma TRIDENT MK-II (trident) | Pendiente | dd-engine-v88: ja.trident, wd; daño 31, cadencia 3.2, coste 690 | Literal extraído; arma no jugable |
-| Arma INFERNO-5 (flamer) | Pendiente | dd-engine-v88: ja.flamer, wd; daño 6, cadencia 11, coste 560 | Literal extraído; arma no jugable |
-| Arma RAILGUN (railgun) | Pendiente | dd-engine-v88: ja.railgun, wd; daño 175, cadencia 1.05, coste 790 | Literal extraído; arma no jugable |
-| Arma RAY GUN (raygun) | Pendiente | dd-engine-v88: ja.raygun, wd; daño 128, cadencia 1.75, coste 740 | Literal extraído; arma no jugable |
-| Arma PISTOLA LÁSER (c003_laser) | Pendiente | dd-engine-v88: ja.c003_laser, wd; daño 47, cadencia 3.37, coste 350 | Literal extraído; arma no jugable |
-| Arma NEEDLER ROSA (c005_needler) | Pendiente | dd-engine-v88: ja.c005_needler, wd; daño 47, cadencia 3.33, coste 350 | Literal extraído; arma no jugable |
-| Arma MAGNUM LARGA (c007_magnum) | Pendiente | dd-engine-v88: ja.c007_magnum, wd; daño 78, cadencia 2.28, coste 380 | Literal extraído; arma no jugable |
-| Arma SILENCIADA NOIR (c008_silenciada) | Pendiente | dd-engine-v88: ja.c008_silenciada, wd; daño 44, cadencia 3.48, coste 350 | Literal extraído; arma no jugable |
-| Arma DESERT EAGLE (c009_desert_eagle) | Pendiente | dd-engine-v88: ja.c009_desert_eagle, wd; daño 40, cadencia 3.55, coste 340 | Literal extraído; arma no jugable |
-| Arma EXPLOSIVA MK·X (c010_explosiva) | Pendiente | dd-engine-v88: ja.c010_explosiva, wd; daño 43, cadencia 3.18, coste 330 | Literal extraído; arma no jugable |
-| Arma VENENO V-11 (c011_de_veneno) | Pendiente | dd-engine-v88: ja.c011_de_veneno, wd; daño 42, cadencia 3.33, coste 330 | Literal extraído; arma no jugable |
-| Arma HIELO C-12 (c012_de_hielo) | Pendiente | dd-engine-v88: ja.c012_de_hielo, wd; daño 43, cadencia 3.46, coste 340 | Literal extraído; arma no jugable |
-| Arma ESCOPETA CLÁSICA (c013_escopeta) | Pendiente | dd-engine-v88: ja.c013_escopeta, wd; daño 18, cadencia 1.81, coste 530 | Literal extraído; arma no jugable |
-| Arma ESCOPETA AUTOMÁTICA (c015_escopeta_automatica) | Pendiente | dd-engine-v88: ja.c015_escopeta_automatica, wd; daño 16, cadencia 3.42, coste 600 | Literal extraído; arma no jugable |
-| Arma DE CAÑÓN RECORTADO (c016_de_canon) | Pendiente | dd-engine-v88: ja.c016_de_canon, wd; daño 22, cadencia 1.45, coste 520 | Literal extraído; arma no jugable |
-| Arma ESCOPETA DE FUEGO (c017_de_fuego) | Pendiente | dd-engine-v88: ja.c017_de_fuego, wd; daño 19, cadencia 1.69, coste 520 | Literal extraído; arma no jugable |
-| Arma ESCOPETA ELÉCTRICA (c019_electrica) | Pendiente | dd-engine-v88: ja.c019_electrica, wd; daño 16, cadencia 3.45, coste 600 | Literal extraído; arma no jugable |
-| Arma DOBLE DISCO (c021_doble) | Pendiente | dd-engine-v88: ja.c021_doble, wd; daño 23, cadencia 1.39, coste 520 | Literal extraído; arma no jugable |
-| Arma GANCHO DE PISTA (c022_de_gancho) | Pendiente | dd-engine-v88: ja.c022_de_gancho, wd; daño 20, cadencia 1.84, coste 560 | Literal extraído; arma no jugable |
-| Arma FLECHETES 23 (c023_flechetes) | Pendiente | dd-engine-v88: ja.c023_flechetes, wd; daño 17, cadencia 3.45, coste 630 | Literal extraído; arma no jugable |
-| Arma INCENDIARIA 24 (c024_incendiaria) | Pendiente | dd-engine-v88: ja.c024_incendiaria, wd; daño 19, cadencia 1.82, coste 540 | Literal extraído; arma no jugable |
-| Arma FAMAS NEÓN (c028_famas) | Pendiente | dd-engine-v88: ja.c028_famas, wd; daño 36, cadencia 7.14, coste 580 | Literal extraído; arma no jugable |
-| Arma SCAR TANGO (c029_scar) | Pendiente | dd-engine-v88: ja.c029_scar, wd; daño 44, cadencia 6.09, coste 590 | Literal extraído; arma no jugable |
-| Arma G36 ESPECTRO (c030_g36) | Pendiente | dd-engine-v88: ja.c030_g36, wd; daño 40, cadencia 6.1, coste 570 | Literal extraído; arma no jugable |
-| Arma AUG MILONGA (c031_aug) | Pendiente | dd-engine-v88: ja.c031_aug, wd; daño 38, cadencia 7.65, coste 620 | Literal extraído; arma no jugable |
-| Arma PULSOS P-33 (c033_pulsos) | Pendiente | dd-engine-v88: ja.c033_pulsos, wd; daño 34, cadencia 7.28, coste 570 | Literal extraído; arma no jugable |
-| Arma FUSIL LÁSER (c034_laser) | Pendiente | dd-engine-v88: ja.c034_laser, wd; daño 32, cadencia 7.24, coste 550 | Literal extraído; arma no jugable |
-| Arma BULLPUP B-36 (c036_bullpup) | Pendiente | dd-engine-v88: ja.c036_bullpup, wd; daño 36, cadencia 7.27, coste 590 | Literal extraído; arma no jugable |
-| Arma MINIGUN GIRADISCOS (c038_minigun) | Pendiente | dd-engine-v88: ja.c038_minigun, wd; daño 20, cadencia 11.46, coste 670 | Literal extraído; arma no jugable |
-| Arma LMG NEÓN (c039_lmg_neon) | Pendiente | dd-engine-v88: ja.c039_lmg_neon, wd; daño 34, cadencia 7.89, coste 720 | Literal extraído; arma no jugable |
-| Arma PESADO INDUSTRIAL (c040_pesado) | Pendiente | dd-engine-v88: ja.c040_pesado, wd; daño 34, cadencia 7.57, coste 700 | Literal extraído; arma no jugable |
-| Arma LANZACOHETES FIESTA (c041_lanzacohetes) | Pendiente | dd-engine-v88: ja.c041_lanzacohetes, wd; daño 137, cadencia 0.95, coste 560 | Literal extraído; arma no jugable |
-| Arma LANZAGRANADAS 42 (c042_lanzagranadas) | Pendiente | dd-engine-v88: ja.c042_lanzagranadas, wd; daño 98, cadencia 1.68, coste 600 | Literal extraído; arma no jugable |
-| Arma BFG · BOLA FINAL GIGANTE (c044_bfg) | Pendiente | dd-engine-v88: ja.c044_bfg, wd; daño 195, cadencia 0.77, coste 590 | Literal extraído; arma no jugable |
-| Arma MORTERO DE CABINA (c045_mortero) | Pendiente | dd-engine-v88: ja.c045_mortero, wd; daño 134, cadencia 1.1, coste 580 | Literal extraído; arma no jugable |
-| Arma ROTATORIO R-46 (c046_rotatorio) | Pendiente | dd-engine-v88: ja.c046_rotatorio, wd; daño 20, cadencia 10.92, coste 660 | Literal extraído; arma no jugable |
-| Arma ARTILLERÍA PORTÁTIL (c048_artilleria) | Pendiente | dd-engine-v88: ja.c048_artilleria, wd; daño 173, cadencia 0.94, coste 600 | Literal extraído; arma no jugable |
-| Arma PLASMA CUTTER (c049_plasma_cutter) | Pendiente | dd-engine-v88: ja.c049_plasma_cutter, wd; daño 31, cadencia 3.55, coste 740 | Literal extraído; arma no jugable |
-| Arma RAYO CONTINUO (c050_rayo_continuo) | Pendiente | dd-engine-v88: ja.c050_rayo_continuo, wd; daño 15, cadencia 10.39, coste 550 | Literal extraído; arma no jugable |
-| Arma RAYO Tesla (c051_rayo_tesla) | Pendiente | dd-engine-v88: ja.c051_rayo_tesla, wd; daño 42, cadencia 4.76, coste 600 | Literal extraído; arma no jugable |
-| Arma CAÑÓN PLASMA (c052_canon_plasma) | Pendiente | dd-engine-v88: ja.c052_canon_plasma, wd; daño 62, cadencia 2.71, coste 560 | Literal extraído; arma no jugable |
-| Arma PARTÍCULAS LOCAS (c053_particulas) | Pendiente | dd-engine-v88: ja.c053_particulas, wd; daño 15, cadencia 9.83, coste 540 | Literal extraído; arma no jugable |
-| Arma HAZ DE ENERGÍA (c054_haz_de_energia) | Pendiente | dd-engine-v88: ja.c054_haz_de_energia, wd; daño 15, cadencia 9.89, coste 540 | Literal extraído; arma no jugable |
-| Arma RAYO EN CADENA (c055_rayo_cadenas) | Pendiente | dd-engine-v88: ja.c055_rayo_cadenas, wd; daño 43, cadencia 4.56, coste 600 | Literal extraído; arma no jugable |
-| Arma ORBE DE ENERGÍA (c056_orbe_energia) | Pendiente | dd-engine-v88: ja.c056_orbe_energia, wd; daño 57, cadencia 2.49, coste 540 | Literal extraído; arma no jugable |
-| Arma CAÑÓN SÓNICO (c058_canon_sonico) | Pendiente | dd-engine-v88: ja.c058_canon_sonico, wd; daño 22, cadencia 2.9, coste 660 | Literal extraído; arma no jugable |
-| Arma PISTOLA TÓXICA (c059_pistola_toxica) | Pendiente | dd-engine-v88: ja.c059_pistola_toxica, wd; daño 48, cadencia 3.32, coste 560 | Literal extraído; arma no jugable |
-| Arma LANZA ÁCIDO (c060_lanza_acido) | Pendiente | dd-engine-v88: ja.c060_lanza_acido, wd; daño 7, cadencia 11.18, coste 720 | Literal extraído; arma no jugable |
-| Arma FUEGO PRIMIGENIO (c061_fuego) | Pendiente | dd-engine-v88: ja.c061_fuego, wd; daño 43, cadencia 3.77, coste 560 | Literal extraído; arma no jugable |
-| Arma HIELO ETERNO (c062_hielo) | Pendiente | dd-engine-v88: ja.c062_hielo, wd; daño 45, cadencia 3.63, coste 560 | Literal extraído; arma no jugable |
-| Arma ELÉCTRICA PURA (c063_electrica) | Pendiente | dd-engine-v88: ja.c063_electrica, wd; daño 45, cadencia 3.64, coste 560 | Literal extraído; arma no jugable |
-| Arma VENENO REAL (c064_veneno) | Pendiente | dd-engine-v88: ja.c064_veneno, wd; daño 46, cadencia 3.84, coste 570 | Literal extraído; arma no jugable |
-| Arma NUBE TÓXICA (c065_nube_toxica) | Pendiente | dd-engine-v88: ja.c065_nube_toxica, wd; daño 7, cadencia 10.95, coste 720 | Literal extraído; arma no jugable |
-| Arma METEORITOS (c066_meteoritos) | Pendiente | dd-engine-v88: ja.c066_meteoritos, wd; daño 46, cadencia 3.67, coste 570 | Literal extraído; arma no jugable |
-| Arma CONGELACIÓN TOTAL (c067_congelacios) | Pendiente | dd-engine-v88: ja.c067_congelacios, wd; daño 46, cadencia 3.79, coste 570 | Literal extraído; arma no jugable |
-| Arma RELÁMPAGOS (c068_relampagos) | Pendiente | dd-engine-v88: ja.c068_relampagos, wd; daño 43, cadencia 3.9, coste 560 | Literal extraído; arma no jugable |
-| Arma TORMENTA DISCO (c069_tormenta) | Pendiente | dd-engine-v88: ja.c069_tormenta, wd; daño 46, cadencia 3.63, coste 560 | Literal extraído; arma no jugable |
-| Arma ARENA DEL TIEMPO (c070_arena) | Pendiente | dd-engine-v88: ja.c070_arena, wd; daño 44, cadencia 3.93, coste 570 | Literal extraído; arma no jugable |
-| Arma GRAVEDAD CERO (c071_gravedad) | Pendiente | dd-engine-v88: ja.c071_gravedad, wd; daño 43, cadencia 3.73, coste 560 | Literal extraído; arma no jugable |
-| Arma VACÍO ABSOLUTO (c072_vacio) | Pendiente | dd-engine-v88: ja.c072_vacio, wd; daño 42, cadencia 3.96, coste 560 | Literal extraído; arma no jugable |
-| Arma GRAVITY GUN (c073_gravity_gun) | Pendiente | dd-engine-v88: ja.c073_gravity_gun, wd; daño 50, cadencia 2.75, coste 570 | Literal extraído; arma no jugable |
-| Arma PORTAL GUN (c074_portal_gun) | Pendiente | dd-engine-v88: ja.c074_portal_gun, wd; daño 48, cadencia 3.33, coste 600 | Literal extraído; arma no jugable |
-| Arma DRON DE COMBATE (c075_dron) | Pendiente | dd-engine-v88: ja.c075_dron, wd; daño 32, cadencia 5.03, coste 600 | Literal extraído; arma no jugable |
-| Arma TORRETA DE MANO (c076_torreta) | Pendiente | dd-engine-v88: ja.c076_torreta, wd; daño 29, cadencia 7.19, coste 650 | Literal extraído; arma no jugable |
-| Arma SATÉLITES BPM (c077_satelites) | Pendiente | dd-engine-v88: ja.c077_satelites, wd; daño 27, cadencia 4.47, coste 690 | Literal extraído; arma no jugable |
-| Arma MINA BAILARINA (c078_mina) | Pendiente | dd-engine-v88: ja.c078_mina, wd; daño 86, cadencia 1.69, coste 580 | Literal extraído; arma no jugable |
-| Arma TRAMPA LÁSER (c079_trampa_laser) | Pendiente | dd-engine-v88: ja.c079_trampa_laser, wd; daño 33, cadencia 5.52, coste 620 | Literal extraído; arma no jugable |
-| Arma ANCLA ESPECTRAL DEV (c080_ancla) | Pendiente | dd-engine-v88: ja.c080_ancla, wd; daño 69, cadencia 2.65, coste 620 | Literal extraído; arma no jugable |
-| Arma TELETRANSPORTADOR (c081_teletransportador) | Pendiente | dd-engine-v88: ja.c081_teletransportador, wd; daño 49, cadencia 3.36, coste 600 | Literal extraído; arma no jugable |
-| Arma GENERADOR DE PAREDES (c082_generador_de_paredes) | Pendiente | dd-engine-v88: ja.c082_generador_de_paredes, wd; daño 30, cadencia 4.27, coste 700 | Literal extraído; arma no jugable |
-| Arma CLONADOR DUAL (c083_clonador) | Pendiente | dd-engine-v88: ja.c083_clonador, wd; daño 23, cadencia 4.81, coste 660 | Literal extraído; arma no jugable |
-| Arma ORBES ORBITALES (c084_orbes_orbitales) | Pendiente | dd-engine-v88: ja.c084_orbes_orbitales, wd; daño 25, cadencia 4.21, coste 650 | Literal extraído; arma no jugable |
-| Arma ESPADA LÁSER (c085_espada_laser) | Pendiente | dd-engine-v88: ja.c085_espada_laser, wd; daño 101, cadencia 2.45, coste 490 | Literal extraído; arma no jugable |
-| Arma KATANA DEL AMANECER (c086_katana) | Pendiente | dd-engine-v88: ja.c086_katana, wd; daño 77, cadencia 3.12, coste 480 | Literal extraído; arma no jugable |
-| Arma HACHA DE CONCIERTO (c087_hacha) | Pendiente | dd-engine-v88: ja.c087_hacha, wd; daño 120, cadencia 1.86, coste 470 | Literal extraído; arma no jugable |
-| Arma MARTILLO DEL BAJO (c088_martillo) | Pendiente | dd-engine-v88: ja.c088_martillo, wd; daño 156, cadencia 1.53, coste 480 | Literal extraído; arma no jugable |
-| Arma GUADAÑA VIOLETA (c089_guadana) | Pendiente | dd-engine-v88: ja.c089_guadana, wd; daño 117, cadencia 1.91, coste 470 | Literal extraído; arma no jugable |
-| Arma MANOPLAS DE NEÓN (c090_manoplas) | Pendiente | dd-engine-v88: ja.c090_manoplas, wd; daño 51, cadencia 4.12, coste 450 | Literal extraído; arma no jugable |
-| Arma BATE CON CLAVOS (c091_bate) | Pendiente | dd-engine-v88: ja.c091_bate, wd; daño 83, cadencia 2.59, coste 460 | Literal extraído; arma no jugable |
-| Arma SIERRA CIRCULAR (c092_sierra_circular) | Pendiente | dd-engine-v88: ja.c092_sierra_circular, wd; daño 36, cadencia 5.4, coste 430 | Literal extraído; arma no jugable |
-| Arma CADENA DEL OLVIDO (c093_cadena) | Pendiente | dd-engine-v88: ja.c093_cadena, wd; daño 70, cadencia 2.73, coste 430 | Literal extraído; arma no jugable |
-| Arma LANZA DEL DJ (c094_lanza) | Pendiente | dd-engine-v88: ja.c094_lanza, wd; daño 111, cadencia 2.22, coste 490 | Literal extraído; arma no jugable |
-| Arma CUCHILLO SOMBRÍO (c095_cuchillo) | Pendiente | dd-engine-v88: ja.c095_cuchillo, wd; daño 56, cadencia 3.72, coste 450 | Literal extraído; arma no jugable |
-| Arma ALABARDA REAL (c096_alabarda) | Pendiente | dd-engine-v88: ja.c096_alabarda, wd; daño 118, cadencia 1.74, coste 450 | Literal extraído; arma no jugable |
-| Arma THUNDERGUN (c098_thundergun) | Pendiente | dd-engine-v88: ja.c098_thundergun, wd; daño 194, cadencia 0.84, coste 700 | Literal extraído; arma no jugable |
-| Arma WUNDERWAFFE DG·DISCO (c099_wunderwaffe) | Pendiente | dd-engine-v88: ja.c099_wunderwaffe, wd; daño 40, cadencia 4.57, coste 720 | Literal extraído; arma no jugable |
-| Arma WINTER'S HOWL (c100_winter_u2019s_howl) | Pendiente | dd-engine-v88: ja.c100_winter_u2019s_howl, wd; daño 57, cadencia 2.57, coste 680 | Literal extraído; arma no jugable |
-| Arma WAVE GUN (c101_wave_gun) | Pendiente | dd-engine-v88: ja.c101_wave_gun, wd; daño 22, cadencia 2.98, coste 810 | Literal extraído; arma no jugable |
-| Arma BASTÓN DE FUEGO (c102_baston_de_fuego) | Pendiente | dd-engine-v88: ja.c102_baston_de_fuego, wd; daño 66, cadencia 2.65, coste 710 | Literal extraído; arma no jugable |
-| Arma BASTÓN DE HIELO (c103_baston_de_hielo) | Pendiente | dd-engine-v88: ja.c103_baston_de_hielo, wd; daño 63, cadencia 2.71, coste 710 | Literal extraído; arma no jugable |
-| Arma BASTÓN DE RAYO (c104_baston_de_rayo) | Pendiente | dd-engine-v88: ja.c104_baston_de_rayo, wd; daño 68, cadencia 2.72, coste 720 | Literal extraído; arma no jugable |
-| Arma BASTÓN DE VIENTO (c105_baston_de_viento) | Pendiente | dd-engine-v88: ja.c105_baston_de_viento, wd; daño 65, cadencia 2.68, coste 710 | Literal extraído; arma no jugable |
-| Arma ARCO ANCESTRAL (c106_arco_ancestral) | Pendiente | dd-engine-v88: ja.c106_arco_ancestral, wd; daño 85, cadencia 1.68, coste 680 | Literal extraído; arma no jugable |
-| Arma ARCO DEL LOBO (c107_arco_del_lobo) | Pendiente | dd-engine-v88: ja.c107_arco_del_lobo, wd; daño 91, cadencia 1.73, coste 690 | Literal extraído; arma no jugable |
-| Arma ARCO DE FUEGO (c108_arco_de_fuego) | Pendiente | dd-engine-v88: ja.c108_arco_de_fuego, wd; daño 85, cadencia 1.78, coste 690 | Literal extraído; arma no jugable |
-| Arma ARCO DEL VACÍO (c109_arco_del_vacio) | Pendiente | dd-engine-v88: ja.c109_arco_del_vacio, wd; daño 94, cadencia 1.74, coste 700 | Literal extraído; arma no jugable |
-| Arma ARCO DE TORMENTA (c110_arco_de_tormenta) | Pendiente | dd-engine-v88: ja.c110_arco_de_tormenta, wd; daño 94, cadencia 1.76, coste 700 | Literal extraído; arma no jugable |
-| Arma DEVORACAOS (c111_devoracaos) | Pendiente | dd-engine-v88: ja.c111_devoracaos, wd; daño 157, cadencia 1.49, coste 780 | Literal extraído; arma no jugable |
-| Arma HARVESTER (c112_harvester) | Pendiente | dd-engine-v88: ja.c112_harvester, wd; daño 106, cadencia 2.07, coste 760 | Literal extraído; arma no jugable |
-| Arma ESPADA DE ENERGÍA (c113_espada_de_energia) | Pendiente | dd-engine-v88: ja.c113_espada_de_energia, wd; daño 94, cadencia 2.35, coste 760 | Literal extraído; arma no jugable |
-| Arma ESPADA DEL CAOS (c114_espada_caos) | Pendiente | dd-engine-v88: ja.c114_espada_caos, wd; daño 175, cadencia 1.59, coste 830 | Literal extraído; arma no jugable |
-| Arma LANZA ESPECTRAL (c115_lanza_espectral) | Pendiente | dd-engine-v88: ja.c115_lanza_espectral, wd; daño 109, cadencia 2.25, coste 790 | Literal extraído; arma no jugable |
-| Arma ORBE DEL ABISMO (c116_orbe_del_abismo) | Pendiente | dd-engine-v88: ja.c116_orbe_del_abismo, wd; daño 68, cadencia 2.29, coste 690 | Literal extraído; arma no jugable |
-| Arma BOMBA FLOTANTE (c117_bomba_flotante) | Pendiente | dd-engine-v88: ja.c117_bomba_flotante, wd; daño 122, cadencia 1.17, coste 680 | Literal extraído; arma no jugable |
-| Arma SUMMON INFERNAL (c118_summon_infernal) | Pendiente | dd-engine-v88: ja.c118_summon_infernal, wd; daño 59, cadencia 2.78, coste 700 | Literal extraído; arma no jugable |
-| Arma DRAGÓN ESPIRITUAL (c119_dragon_espiritual) | Pendiente | dd-engine-v88: ja.c119_dragon_espiritual, wd; daño 160, cadencia 1.08, coste 710 | Literal extraído; arma no jugable |
-| Arma EL DIRECTOR (c120_director) | Pendiente | dd-engine-v88: ja.c120_director, wd; daño 92, cadencia 2.6, coste 780 | Literal extraído; arma no jugable |
-| Pasivo AGUJA DE VINILO (needle) | Pendiente | dd-engine-v88: ho.needle, mo | Datos extraídos, efecto no integrado |
-| Pasivo FILTRO DE BAJOS (lowpass) | Pendiente | dd-engine-v88: ho.lowpass, mo | Datos extraídos, efecto no integrado |
-| Pasivo IMÁN DE CABINA (magnet) | Pendiente | dd-engine-v88: ho.magnet, mo | Datos extraídos, efecto no integrado |
-| Pasivo SELLO DEL DJ (pact) | Pendiente | dd-engine-v88: ho.pact, mo | Datos extraídos, efecto no integrado |
-| Pasivo VINILO RETROVISOR (echo) | Pendiente | dd-engine-v88: ho.echo, mo | Datos extraídos, efecto no integrado |
-| Pasivo BOBINA INFERNAL (coil) | Pendiente | dd-engine-v88: ho.coil, mo | Datos extraídos, efecto no integrado |
-| Pasivo PRISMA DE HUMO (prism) | Pendiente | dd-engine-v88: ho.prism, mo | Datos extraídos, efecto no integrado |
-| Pasivo METRÓNOMO NEGRO (tempo) | Pendiente | dd-engine-v88: ho.tempo, mo | Datos extraídos, efecto no integrado |
-| Sinergia ECO FRÍO (coldEcho) | Pendiente | dd-engine-v88: go.coldEcho, mo | Datos extraídos, efecto no integrado |
-| Sinergia CIRCUITO PRISMÁTICO (prismCircuit) | Pendiente | dd-engine-v88: go.prismCircuit, mo | Datos extraídos, efecto no integrado |
-| Sinergia AGUJA VOLTAICA (voltNeedle) | Pendiente | dd-engine-v88: go.voltNeedle, mo | Datos extraídos, efecto no integrado |
-| Sinergia RITMO DE CRISTAL (crystalTempo) | Pendiente | dd-engine-v88: go.crystalTempo, mo | Datos extraídos, efecto no integrado |
-| Logro Verdugo de la pista: primer jefe derrotado (first_boss) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
-| Logro Superviviente: ronda 10 alcanzada (round10) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
-| Logro Reggaetón infernal: combo x5 alcanzado (combo5) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
-| Logro Masacre disco: 50 kills en una partida (kills50) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
-| Logro Set impecable: ronda superada sin recibir daño (perfect) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
-| Logro Leyenda de la pista: ronda 20 alcanzada (round20) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
-| Modificador PISTA ACELERADA (accelerated) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Modificador SANGRE EN LA PISTA (blood) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Modificador FIESTA DE TANQUES (tank-party) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Modificador FRENESÍ (frenzy) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Modificador CAZA DE SPRINTERS (sprinters) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Modificador CLUB DE ÉLITE (elite-club) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Modificador PISTA CALIENTE (hot-floor) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Modificador PISTA PEGAJOSA (sticky-floor) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
-| Objeto damageUp | Pendiente | dd-engine-v88: mu.damageUp, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto fireUp | Pendiente | dd-engine-v88: mu.fireUp, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto speedUp | Pendiente | dd-engine-v88: mu.speedUp, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto heart | Parcial | dd-engine-v88: mu.heart, yu, xu | Recogida y persistencia adaptadas; faltan reglas de desbordamiento |
-| Objeto turret | Pendiente | dd-engine-v88: mu.turret, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto companion | Pendiente | dd-engine-v88: mu.companion, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto mutation | Pendiente | dd-engine-v88: mu.mutation, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto credits | Parcial | dd-engine-v88: mu.credits, yu, xu | Recogida y persistencia adaptadas; faltan reglas de desbordamiento |
-| Objeto bomb | Pendiente | dd-engine-v88: mu.bomb, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto boost | Pendiente | dd-engine-v88: mu.boost, yu, xu | Datos extraídos, efecto no integrado |
-| Objeto shield | Pendiente | dd-engine-v88: mu.shield, yu, xu | Datos extraídos, efecto no integrado |
-| Navegación enemiga | Adaptado | dd-engine-v88: qd, Gd, rc, nc, Fd | Waypoints parciales sobre colisiones modulares |
-| Sistema de daño | Parcial | dd-engine-v88: wp, wd, lu, wa/Ia | Escalas y reglas del motor incompletas |
-| Catálogo/tienda | Parcial | dd-engine-v88: ja, Dg, Jh, Xh | Dos ofertas fijas, stock y dos armas |
-| Escudo | Parcial | dd-engine-v88: wp, xu | Absorción parcial y guardado |
-| HUB y residentes | Parcial | dd-engine-v88: buildHubSpace, NARR_* | Grieta, dos líneas y retorno adaptado |
-| Eventos y secretos | Pendiente | dd-engine-v88: Xt, $o, NARR_*, Dl | Faltan condiciones y efectos |
-| Apertura y descenso | Parcial | dd-engine-v88: dd-opening-24 | Código conectado con puente de audio y flujo adaptado |
-| Cinemáticas narrativas | Pendiente | dd-engine-v88: dd-cine-24, CINE_SCENES | Sin conexión modular |
-| Audio | Parcial | dd-engine-v88: dd-cover-audio-24, di, wd, Ai, Mi, xi | Portada, tonos y señales discretas de entrada/fase; faltan xi, música y mezcla de campaña |
-| Victoria, derrota, guardado | Adaptado | dd-engine-v88: wp, Ep, na, returnToHubFromMilestone | Guardado modular independiente; paridad pendiente |
+| Entidad | Estado | Referencia original | Límites / diferencia | Evidencia independiente |
+|---|---|---|---|---|
+| Residente ANDÉN | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/anden.js`: entrada, fases, patrones y arte HD compatible; faltan sistemas de entorno | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente MAGNETA | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente BUFÉ | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, pulse | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente EL CAJERO | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente EL POGO | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente EL OFICIANTE | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, pulse | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente EL MATARIFE | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente EL IMITADOR | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente EL TRAIDOR | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Residente NÚCLEO FINAL | Parcial | dd-engine-v88: Ye/We, su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones, esbirros y zonas/barrido; arte HD compatible; faltan reglas y efectos originales | Tests controlados por residente; campaña real: `evidence/campana-director-repeticion-1229002.log` |
+| Enemigo dancer | Parcial | dd-engine-v88: iu, ou, eu, lu | Persecución y finta adaptadas; sin sectores ni turnos | Catálogo y/o código; no implica validación funcional |
+| Enemigo sprinter | Parcial | dd-engine-v88: iu, ou, eu, lu | Stalk/windup/dash/recover y navegación adaptada | Catálogo y/o código; no implica validación funcional |
+| Enemigo tank | Parcial | dd-engine-v88: iu, ou, eu, lu | Advance/windup/charge/recover, mitigación frontal y navegación adaptada | Catálogo y/o código; no implica validación funcional |
+| Enemigo speaker | Parcial | dd-engine-v88: iu, ou, eu, lu | Kite, predicción, aviso y ráfaga de tres; faltan sectores y director dinámico | Catálogo y/o código; no implica validación funcional |
+| Enemigo elite | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin multiplicadores ni variantes | Catálogo y/o código; no implica validación funcional |
+| Enemigo mini | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin lógica específica | Catálogo y/o código; no implica validación funcional |
+| Enemigo guardian | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin aura original | Catálogo y/o código; no implica validación funcional |
+| Patrón fan | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados | Tests controlados `tests/boss-patterns.test.js` |
+| Patrón ring | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados | Tests controlados `tests/boss-patterns.test.js` |
+| Patrón spiral | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados | Tests controlados `tests/boss-patterns.test.js` |
+| Patrón burst | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados | Tests controlados `tests/boss-patterns.test.js` |
+| Patrón summon | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a OFICIANTE y NÚCLEO; aparición y navegación adaptadas | Tests controlados `tests/boss-patterns.test.js` |
+| Arma M1911 (m1911) | Parcial | dd-engine-v88: ja.m1911, wd; daño 46, cadencia 3.5, coste 0 | Disparo modular y compra parcial; faltan rasgos y normalización completos | Catálogo; prueba jugable solo para armas parciales |
+| Arma MP-40 (mp40) | Parcial | dd-engine-v88: ja.mp40, wd; daño 29, cadencia 9, coste 260 | Disparo modular y compra parcial; faltan rasgos y normalización completos | Catálogo; prueba jugable solo para armas parciales |
+| Arma OLYMPIA (olympia) | Parcial | dd-engine-v88: ja.olympia, wd; daño 23, cadencia 1.35, coste 360 | Disparo modular y compra parcial; faltan rasgos y normalización completos | Catálogo; prueba jugable solo para armas parciales |
+| Arma MAGNUM .357 (magnum) | Pendiente | dd-engine-v88: ja.magnum, wd; daño 82, cadencia 2.4, coste 310 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma THOMPSON (thompson) | Pendiente | dd-engine-v88: ja.thompson, wd; daño 34, cadencia 7.6, coste 420 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma UZI NEÓN (uzi) | Pendiente | dd-engine-v88: ja.uzi, wd; daño 23, cadencia 12.5, coste 390 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma AK-47 (ak47) | Pendiente | dd-engine-v88: ja.ak47, wd; daño 48, cadencia 5.8, coste 500 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma M16 PULSE (m16) | Pendiente | dd-engine-v88: ja.m16, wd; daño 36, cadencia 8, coste 490 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma WINCHESTER (winchester) | Pendiente | dd-engine-v88: ja.winchester, wd; daño 92, cadencia 2.2, coste 460 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma SPAS-12 (spas12) | Pendiente | dd-engine-v88: ja.spas12, wd; daño 20, cadencia 1.8, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma M60 DISCO (m60) | Pendiente | dd-engine-v88: ja.m60, wd; daño 39, cadencia 6.8, coste 640 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma LANZA CRYO (cryo) | Pendiente | dd-engine-v88: ja.cryo, wd; daño 62, cadencia 3.7, coste 650 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma CARABINA PLASMA (plasma) | Pendiente | dd-engine-v88: ja.plasma, wd; daño 34, cadencia 2.7, coste 700 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma RICOCHET-9 (ricochet) | Pendiente | dd-engine-v88: ja.ricochet, wd; daño 52, cadencia 4.4, coste 620 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma TRIDENT MK-II (trident) | Pendiente | dd-engine-v88: ja.trident, wd; daño 31, cadencia 3.2, coste 690 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma INFERNO-5 (flamer) | Pendiente | dd-engine-v88: ja.flamer, wd; daño 6, cadencia 11, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma RAILGUN (railgun) | Pendiente | dd-engine-v88: ja.railgun, wd; daño 175, cadencia 1.05, coste 790 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma RAY GUN (raygun) | Pendiente | dd-engine-v88: ja.raygun, wd; daño 128, cadencia 1.75, coste 740 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma PISTOLA LÁSER (c003_laser) | Pendiente | dd-engine-v88: ja.c003_laser, wd; daño 47, cadencia 3.37, coste 350 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma NEEDLER ROSA (c005_needler) | Pendiente | dd-engine-v88: ja.c005_needler, wd; daño 47, cadencia 3.33, coste 350 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma MAGNUM LARGA (c007_magnum) | Pendiente | dd-engine-v88: ja.c007_magnum, wd; daño 78, cadencia 2.28, coste 380 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma SILENCIADA NOIR (c008_silenciada) | Pendiente | dd-engine-v88: ja.c008_silenciada, wd; daño 44, cadencia 3.48, coste 350 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma DESERT EAGLE (c009_desert_eagle) | Pendiente | dd-engine-v88: ja.c009_desert_eagle, wd; daño 40, cadencia 3.55, coste 340 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma EXPLOSIVA MK·X (c010_explosiva) | Pendiente | dd-engine-v88: ja.c010_explosiva, wd; daño 43, cadencia 3.18, coste 330 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma VENENO V-11 (c011_de_veneno) | Pendiente | dd-engine-v88: ja.c011_de_veneno, wd; daño 42, cadencia 3.33, coste 330 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma HIELO C-12 (c012_de_hielo) | Pendiente | dd-engine-v88: ja.c012_de_hielo, wd; daño 43, cadencia 3.46, coste 340 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ESCOPETA CLÁSICA (c013_escopeta) | Pendiente | dd-engine-v88: ja.c013_escopeta, wd; daño 18, cadencia 1.81, coste 530 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ESCOPETA AUTOMÁTICA (c015_escopeta_automatica) | Pendiente | dd-engine-v88: ja.c015_escopeta_automatica, wd; daño 16, cadencia 3.42, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma DE CAÑÓN RECORTADO (c016_de_canon) | Pendiente | dd-engine-v88: ja.c016_de_canon, wd; daño 22, cadencia 1.45, coste 520 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ESCOPETA DE FUEGO (c017_de_fuego) | Pendiente | dd-engine-v88: ja.c017_de_fuego, wd; daño 19, cadencia 1.69, coste 520 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ESCOPETA ELÉCTRICA (c019_electrica) | Pendiente | dd-engine-v88: ja.c019_electrica, wd; daño 16, cadencia 3.45, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma DOBLE DISCO (c021_doble) | Pendiente | dd-engine-v88: ja.c021_doble, wd; daño 23, cadencia 1.39, coste 520 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma GANCHO DE PISTA (c022_de_gancho) | Pendiente | dd-engine-v88: ja.c022_de_gancho, wd; daño 20, cadencia 1.84, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma FLECHETES 23 (c023_flechetes) | Pendiente | dd-engine-v88: ja.c023_flechetes, wd; daño 17, cadencia 3.45, coste 630 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma INCENDIARIA 24 (c024_incendiaria) | Pendiente | dd-engine-v88: ja.c024_incendiaria, wd; daño 19, cadencia 1.82, coste 540 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma FAMAS NEÓN (c028_famas) | Pendiente | dd-engine-v88: ja.c028_famas, wd; daño 36, cadencia 7.14, coste 580 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma SCAR TANGO (c029_scar) | Pendiente | dd-engine-v88: ja.c029_scar, wd; daño 44, cadencia 6.09, coste 590 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma G36 ESPECTRO (c030_g36) | Pendiente | dd-engine-v88: ja.c030_g36, wd; daño 40, cadencia 6.1, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma AUG MILONGA (c031_aug) | Pendiente | dd-engine-v88: ja.c031_aug, wd; daño 38, cadencia 7.65, coste 620 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma PULSOS P-33 (c033_pulsos) | Pendiente | dd-engine-v88: ja.c033_pulsos, wd; daño 34, cadencia 7.28, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma FUSIL LÁSER (c034_laser) | Pendiente | dd-engine-v88: ja.c034_laser, wd; daño 32, cadencia 7.24, coste 550 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BULLPUP B-36 (c036_bullpup) | Pendiente | dd-engine-v88: ja.c036_bullpup, wd; daño 36, cadencia 7.27, coste 590 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma MINIGUN GIRADISCOS (c038_minigun) | Pendiente | dd-engine-v88: ja.c038_minigun, wd; daño 20, cadencia 11.46, coste 670 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma LMG NEÓN (c039_lmg_neon) | Pendiente | dd-engine-v88: ja.c039_lmg_neon, wd; daño 34, cadencia 7.89, coste 720 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma PESADO INDUSTRIAL (c040_pesado) | Pendiente | dd-engine-v88: ja.c040_pesado, wd; daño 34, cadencia 7.57, coste 700 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma LANZACOHETES FIESTA (c041_lanzacohetes) | Pendiente | dd-engine-v88: ja.c041_lanzacohetes, wd; daño 137, cadencia 0.95, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma LANZAGRANADAS 42 (c042_lanzagranadas) | Pendiente | dd-engine-v88: ja.c042_lanzagranadas, wd; daño 98, cadencia 1.68, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BFG · BOLA FINAL GIGANTE (c044_bfg) | Pendiente | dd-engine-v88: ja.c044_bfg, wd; daño 195, cadencia 0.77, coste 590 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma MORTERO DE CABINA (c045_mortero) | Pendiente | dd-engine-v88: ja.c045_mortero, wd; daño 134, cadencia 1.1, coste 580 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ROTATORIO R-46 (c046_rotatorio) | Pendiente | dd-engine-v88: ja.c046_rotatorio, wd; daño 20, cadencia 10.92, coste 660 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ARTILLERÍA PORTÁTIL (c048_artilleria) | Pendiente | dd-engine-v88: ja.c048_artilleria, wd; daño 173, cadencia 0.94, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma PLASMA CUTTER (c049_plasma_cutter) | Pendiente | dd-engine-v88: ja.c049_plasma_cutter, wd; daño 31, cadencia 3.55, coste 740 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma RAYO CONTINUO (c050_rayo_continuo) | Pendiente | dd-engine-v88: ja.c050_rayo_continuo, wd; daño 15, cadencia 10.39, coste 550 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma RAYO Tesla (c051_rayo_tesla) | Pendiente | dd-engine-v88: ja.c051_rayo_tesla, wd; daño 42, cadencia 4.76, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma CAÑÓN PLASMA (c052_canon_plasma) | Pendiente | dd-engine-v88: ja.c052_canon_plasma, wd; daño 62, cadencia 2.71, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma PARTÍCULAS LOCAS (c053_particulas) | Pendiente | dd-engine-v88: ja.c053_particulas, wd; daño 15, cadencia 9.83, coste 540 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma HAZ DE ENERGÍA (c054_haz_de_energia) | Pendiente | dd-engine-v88: ja.c054_haz_de_energia, wd; daño 15, cadencia 9.89, coste 540 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma RAYO EN CADENA (c055_rayo_cadenas) | Pendiente | dd-engine-v88: ja.c055_rayo_cadenas, wd; daño 43, cadencia 4.56, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ORBE DE ENERGÍA (c056_orbe_energia) | Pendiente | dd-engine-v88: ja.c056_orbe_energia, wd; daño 57, cadencia 2.49, coste 540 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma CAÑÓN SÓNICO (c058_canon_sonico) | Pendiente | dd-engine-v88: ja.c058_canon_sonico, wd; daño 22, cadencia 2.9, coste 660 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma PISTOLA TÓXICA (c059_pistola_toxica) | Pendiente | dd-engine-v88: ja.c059_pistola_toxica, wd; daño 48, cadencia 3.32, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma LANZA ÁCIDO (c060_lanza_acido) | Pendiente | dd-engine-v88: ja.c060_lanza_acido, wd; daño 7, cadencia 11.18, coste 720 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma FUEGO PRIMIGENIO (c061_fuego) | Pendiente | dd-engine-v88: ja.c061_fuego, wd; daño 43, cadencia 3.77, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma HIELO ETERNO (c062_hielo) | Pendiente | dd-engine-v88: ja.c062_hielo, wd; daño 45, cadencia 3.63, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ELÉCTRICA PURA (c063_electrica) | Pendiente | dd-engine-v88: ja.c063_electrica, wd; daño 45, cadencia 3.64, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma VENENO REAL (c064_veneno) | Pendiente | dd-engine-v88: ja.c064_veneno, wd; daño 46, cadencia 3.84, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma NUBE TÓXICA (c065_nube_toxica) | Pendiente | dd-engine-v88: ja.c065_nube_toxica, wd; daño 7, cadencia 10.95, coste 720 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma METEORITOS (c066_meteoritos) | Pendiente | dd-engine-v88: ja.c066_meteoritos, wd; daño 46, cadencia 3.67, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma CONGELACIÓN TOTAL (c067_congelacios) | Pendiente | dd-engine-v88: ja.c067_congelacios, wd; daño 46, cadencia 3.79, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma RELÁMPAGOS (c068_relampagos) | Pendiente | dd-engine-v88: ja.c068_relampagos, wd; daño 43, cadencia 3.9, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma TORMENTA DISCO (c069_tormenta) | Pendiente | dd-engine-v88: ja.c069_tormenta, wd; daño 46, cadencia 3.63, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ARENA DEL TIEMPO (c070_arena) | Pendiente | dd-engine-v88: ja.c070_arena, wd; daño 44, cadencia 3.93, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma GRAVEDAD CERO (c071_gravedad) | Pendiente | dd-engine-v88: ja.c071_gravedad, wd; daño 43, cadencia 3.73, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma VACÍO ABSOLUTO (c072_vacio) | Pendiente | dd-engine-v88: ja.c072_vacio, wd; daño 42, cadencia 3.96, coste 560 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma GRAVITY GUN (c073_gravity_gun) | Pendiente | dd-engine-v88: ja.c073_gravity_gun, wd; daño 50, cadencia 2.75, coste 570 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma PORTAL GUN (c074_portal_gun) | Pendiente | dd-engine-v88: ja.c074_portal_gun, wd; daño 48, cadencia 3.33, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma DRON DE COMBATE (c075_dron) | Pendiente | dd-engine-v88: ja.c075_dron, wd; daño 32, cadencia 5.03, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma TORRETA DE MANO (c076_torreta) | Pendiente | dd-engine-v88: ja.c076_torreta, wd; daño 29, cadencia 7.19, coste 650 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma SATÉLITES BPM (c077_satelites) | Pendiente | dd-engine-v88: ja.c077_satelites, wd; daño 27, cadencia 4.47, coste 690 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma MINA BAILARINA (c078_mina) | Pendiente | dd-engine-v88: ja.c078_mina, wd; daño 86, cadencia 1.69, coste 580 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma TRAMPA LÁSER (c079_trampa_laser) | Pendiente | dd-engine-v88: ja.c079_trampa_laser, wd; daño 33, cadencia 5.52, coste 620 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ANCLA ESPECTRAL DEV (c080_ancla) | Pendiente | dd-engine-v88: ja.c080_ancla, wd; daño 69, cadencia 2.65, coste 620 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma TELETRANSPORTADOR (c081_teletransportador) | Pendiente | dd-engine-v88: ja.c081_teletransportador, wd; daño 49, cadencia 3.36, coste 600 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma GENERADOR DE PAREDES (c082_generador_de_paredes) | Pendiente | dd-engine-v88: ja.c082_generador_de_paredes, wd; daño 30, cadencia 4.27, coste 700 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma CLONADOR DUAL (c083_clonador) | Pendiente | dd-engine-v88: ja.c083_clonador, wd; daño 23, cadencia 4.81, coste 660 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ORBES ORBITALES (c084_orbes_orbitales) | Pendiente | dd-engine-v88: ja.c084_orbes_orbitales, wd; daño 25, cadencia 4.21, coste 650 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ESPADA LÁSER (c085_espada_laser) | Pendiente | dd-engine-v88: ja.c085_espada_laser, wd; daño 101, cadencia 2.45, coste 490 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma KATANA DEL AMANECER (c086_katana) | Pendiente | dd-engine-v88: ja.c086_katana, wd; daño 77, cadencia 3.12, coste 480 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma HACHA DE CONCIERTO (c087_hacha) | Pendiente | dd-engine-v88: ja.c087_hacha, wd; daño 120, cadencia 1.86, coste 470 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma MARTILLO DEL BAJO (c088_martillo) | Pendiente | dd-engine-v88: ja.c088_martillo, wd; daño 156, cadencia 1.53, coste 480 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma GUADAÑA VIOLETA (c089_guadana) | Pendiente | dd-engine-v88: ja.c089_guadana, wd; daño 117, cadencia 1.91, coste 470 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma MANOPLAS DE NEÓN (c090_manoplas) | Pendiente | dd-engine-v88: ja.c090_manoplas, wd; daño 51, cadencia 4.12, coste 450 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BATE CON CLAVOS (c091_bate) | Pendiente | dd-engine-v88: ja.c091_bate, wd; daño 83, cadencia 2.59, coste 460 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma SIERRA CIRCULAR (c092_sierra_circular) | Pendiente | dd-engine-v88: ja.c092_sierra_circular, wd; daño 36, cadencia 5.4, coste 430 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma CADENA DEL OLVIDO (c093_cadena) | Pendiente | dd-engine-v88: ja.c093_cadena, wd; daño 70, cadencia 2.73, coste 430 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma LANZA DEL DJ (c094_lanza) | Pendiente | dd-engine-v88: ja.c094_lanza, wd; daño 111, cadencia 2.22, coste 490 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma CUCHILLO SOMBRÍO (c095_cuchillo) | Pendiente | dd-engine-v88: ja.c095_cuchillo, wd; daño 56, cadencia 3.72, coste 450 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ALABARDA REAL (c096_alabarda) | Pendiente | dd-engine-v88: ja.c096_alabarda, wd; daño 118, cadencia 1.74, coste 450 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma THUNDERGUN (c098_thundergun) | Pendiente | dd-engine-v88: ja.c098_thundergun, wd; daño 194, cadencia 0.84, coste 700 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma WUNDERWAFFE DG·DISCO (c099_wunderwaffe) | Pendiente | dd-engine-v88: ja.c099_wunderwaffe, wd; daño 40, cadencia 4.57, coste 720 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma WINTER'S HOWL (c100_winter_u2019s_howl) | Pendiente | dd-engine-v88: ja.c100_winter_u2019s_howl, wd; daño 57, cadencia 2.57, coste 680 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma WAVE GUN (c101_wave_gun) | Pendiente | dd-engine-v88: ja.c101_wave_gun, wd; daño 22, cadencia 2.98, coste 810 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BASTÓN DE FUEGO (c102_baston_de_fuego) | Pendiente | dd-engine-v88: ja.c102_baston_de_fuego, wd; daño 66, cadencia 2.65, coste 710 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BASTÓN DE HIELO (c103_baston_de_hielo) | Pendiente | dd-engine-v88: ja.c103_baston_de_hielo, wd; daño 63, cadencia 2.71, coste 710 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BASTÓN DE RAYO (c104_baston_de_rayo) | Pendiente | dd-engine-v88: ja.c104_baston_de_rayo, wd; daño 68, cadencia 2.72, coste 720 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BASTÓN DE VIENTO (c105_baston_de_viento) | Pendiente | dd-engine-v88: ja.c105_baston_de_viento, wd; daño 65, cadencia 2.68, coste 710 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ARCO ANCESTRAL (c106_arco_ancestral) | Pendiente | dd-engine-v88: ja.c106_arco_ancestral, wd; daño 85, cadencia 1.68, coste 680 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ARCO DEL LOBO (c107_arco_del_lobo) | Pendiente | dd-engine-v88: ja.c107_arco_del_lobo, wd; daño 91, cadencia 1.73, coste 690 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ARCO DE FUEGO (c108_arco_de_fuego) | Pendiente | dd-engine-v88: ja.c108_arco_de_fuego, wd; daño 85, cadencia 1.78, coste 690 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ARCO DEL VACÍO (c109_arco_del_vacio) | Pendiente | dd-engine-v88: ja.c109_arco_del_vacio, wd; daño 94, cadencia 1.74, coste 700 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ARCO DE TORMENTA (c110_arco_de_tormenta) | Pendiente | dd-engine-v88: ja.c110_arco_de_tormenta, wd; daño 94, cadencia 1.76, coste 700 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma DEVORACAOS (c111_devoracaos) | Pendiente | dd-engine-v88: ja.c111_devoracaos, wd; daño 157, cadencia 1.49, coste 780 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma HARVESTER (c112_harvester) | Pendiente | dd-engine-v88: ja.c112_harvester, wd; daño 106, cadencia 2.07, coste 760 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ESPADA DE ENERGÍA (c113_espada_de_energia) | Pendiente | dd-engine-v88: ja.c113_espada_de_energia, wd; daño 94, cadencia 2.35, coste 760 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ESPADA DEL CAOS (c114_espada_caos) | Pendiente | dd-engine-v88: ja.c114_espada_caos, wd; daño 175, cadencia 1.59, coste 830 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma LANZA ESPECTRAL (c115_lanza_espectral) | Pendiente | dd-engine-v88: ja.c115_lanza_espectral, wd; daño 109, cadencia 2.25, coste 790 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma ORBE DEL ABISMO (c116_orbe_del_abismo) | Pendiente | dd-engine-v88: ja.c116_orbe_del_abismo, wd; daño 68, cadencia 2.29, coste 690 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma BOMBA FLOTANTE (c117_bomba_flotante) | Pendiente | dd-engine-v88: ja.c117_bomba_flotante, wd; daño 122, cadencia 1.17, coste 680 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma SUMMON INFERNAL (c118_summon_infernal) | Pendiente | dd-engine-v88: ja.c118_summon_infernal, wd; daño 59, cadencia 2.78, coste 700 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma DRAGÓN ESPIRITUAL (c119_dragon_espiritual) | Pendiente | dd-engine-v88: ja.c119_dragon_espiritual, wd; daño 160, cadencia 1.08, coste 710 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Arma EL DIRECTOR (c120_director) | Pendiente | dd-engine-v88: ja.c120_director, wd; daño 92, cadencia 2.6, coste 780 | Literal extraído; arma no jugable | Catálogo; prueba jugable solo para armas parciales |
+| Pasivo AGUJA DE VINILO (needle) | Pendiente | dd-engine-v88: ho.needle, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Pasivo FILTRO DE BAJOS (lowpass) | Pendiente | dd-engine-v88: ho.lowpass, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Pasivo IMÁN DE CABINA (magnet) | Pendiente | dd-engine-v88: ho.magnet, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Pasivo SELLO DEL DJ (pact) | Pendiente | dd-engine-v88: ho.pact, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Pasivo VINILO RETROVISOR (echo) | Pendiente | dd-engine-v88: ho.echo, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Pasivo BOBINA INFERNAL (coil) | Pendiente | dd-engine-v88: ho.coil, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Pasivo PRISMA DE HUMO (prism) | Pendiente | dd-engine-v88: ho.prism, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Pasivo METRÓNOMO NEGRO (tempo) | Pendiente | dd-engine-v88: ho.tempo, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Sinergia ECO FRÍO (coldEcho) | Pendiente | dd-engine-v88: go.coldEcho, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Sinergia CIRCUITO PRISMÁTICO (prismCircuit) | Pendiente | dd-engine-v88: go.prismCircuit, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Sinergia AGUJA VOLTAICA (voltNeedle) | Pendiente | dd-engine-v88: go.voltNeedle, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Sinergia RITMO DE CRISTAL (crystalTempo) | Pendiente | dd-engine-v88: go.crystalTempo, mo | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Logro Verdugo de la pista: primer jefe derrotado (first_boss) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado | Catálogo y/o código; no implica validación funcional |
+| Logro Superviviente: ronda 10 alcanzada (round10) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado | Catálogo y/o código; no implica validación funcional |
+| Logro Reggaetón infernal: combo x5 alcanzado (combo5) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado | Catálogo y/o código; no implica validación funcional |
+| Logro Masacre disco: 50 kills en una partida (kills50) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado | Catálogo y/o código; no implica validación funcional |
+| Logro Set impecable: ronda superada sin recibir daño (perfect) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado | Catálogo y/o código; no implica validación funcional |
+| Logro Leyenda de la pista: ronda 20 alcanzada (round20) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado | Catálogo y/o código; no implica validación funcional |
+| Modificador PISTA ACELERADA (accelerated) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Modificador SANGRE EN LA PISTA (blood) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Modificador FIESTA DE TANQUES (tank-party) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Modificador FRENESÍ (frenzy) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Modificador CAZA DE SPRINTERS (sprinters) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Modificador CLUB DE ÉLITE (elite-club) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Modificador PISTA CALIENTE (hot-floor) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Modificador PISTA PEGAJOSA (sticky-floor) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados | Catálogo y/o código; no implica validación funcional |
+| Objeto damageUp | Pendiente | dd-engine-v88: mu.damageUp, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto fireUp | Pendiente | dd-engine-v88: mu.fireUp, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto speedUp | Pendiente | dd-engine-v88: mu.speedUp, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto heart | Parcial | dd-engine-v88: mu.heart, yu, xu | Recogida y persistencia adaptadas; faltan reglas de desbordamiento | Catálogo y/o código; no implica validación funcional |
+| Objeto turret | Pendiente | dd-engine-v88: mu.turret, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto companion | Pendiente | dd-engine-v88: mu.companion, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto mutation | Pendiente | dd-engine-v88: mu.mutation, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto credits | Parcial | dd-engine-v88: mu.credits, yu, xu | Recogida y persistencia adaptadas; faltan reglas de desbordamiento | Catálogo y/o código; no implica validación funcional |
+| Objeto bomb | Pendiente | dd-engine-v88: mu.bomb, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto boost | Pendiente | dd-engine-v88: mu.boost, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Objeto shield | Pendiente | dd-engine-v88: mu.shield, yu, xu | Datos extraídos, efecto no integrado | Catálogo y/o código; no implica validación funcional |
+| Navegación enemiga | Adaptado | dd-engine-v88: qd, Gd, rc, nc, Fd | Waypoints parciales sobre colisiones modulares | Catálogo y/o código; no implica validación funcional |
+| Sistema de daño | Parcial | dd-engine-v88: wp, wd, lu, wa/Ia | Escalas y reglas del motor incompletas | Catálogo y/o código; no implica validación funcional |
+| Catálogo/tienda | Parcial | dd-engine-v88: ja, Dg, Jh, Xh | Dos ofertas fijas, stock y dos armas | Catálogo y/o código; no implica validación funcional |
+| Escudo | Parcial | dd-engine-v88: wp, xu | Absorción parcial y guardado | Catálogo y/o código; no implica validación funcional |
+| HUB y residentes | Parcial | dd-engine-v88: buildHubSpace, NARR_* | Grieta, dos líneas y retorno adaptado | Catálogo y/o código; no implica validación funcional |
+| Eventos y secretos | Pendiente | dd-engine-v88: Xt, $o, NARR_*, Dl | Faltan condiciones y efectos | Catálogo y/o código; no implica validación funcional |
+| Apertura y descenso | Parcial | dd-engine-v88: dd-opening-24 | Código conectado con puente de audio y flujo adaptado | Catálogo y/o código; no implica validación funcional |
+| Cinemáticas narrativas | Pendiente | dd-engine-v88: dd-cine-24, CINE_SCENES | Sin conexión modular | Catálogo y/o código; no implica validación funcional |
+| Audio | Parcial | dd-engine-v88: dd-cover-audio-24, di, wd, Ai, Mi, xi | Portada, tonos y señales discretas de entrada/fase; faltan xi, música y mezcla de campaña | Catálogo y/o código; no implica validación funcional |
+| Victoria, derrota, guardado | Adaptado | dd-engine-v88: wp, Ep, na, returnToHubFromMilestone | Guardado modular independiente; paridad pendiente | Catálogo y/o código; no implica validación funcional |
