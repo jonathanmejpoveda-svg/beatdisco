@@ -33,3 +33,7 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `magneta-cajero-desktop-ec7700c.log`: recorrido real exitoso hasta CAJERO; BUFÉ aún era genérico en esa versión intermedia.
 - `bufe-derrota-real-340ddc1.log`: primer intento real contra BUFÉ con derrota, salida 1. `bufe-oficiante-desktop-f0f5264.log`: repetición exitosa hasta OFICIANTE tras cambiar la evasión del bot, sin inyectar victoria; POGO aún era genérico en esa versión intermedia.
 - `pogo-matarife-desktop-4d2d78d.log`: recorrido exitoso hasta MATARIFE, con barridos observados en POGO y MATARIFE.
+
+## Corredores y audio posteriores a `1a99648`
+
+- `campana-corredor-intento-6f36f81.log`: extracto conservado del primer intento tras los cambios, salida 1. ANDÉN, MAGNETA, BUFÉ y CAJERO quedaron despejados; la prueba se detuvo al comprobar que no había observado un barrido de POGO. El script afirmaba esta cobertura antes de imprimir los estados, por lo que el registro no permite explicar por qué no se observó; no consta derrota del jugador. La repetición espera mediante movimiento real sin disparar hasta observar un barrido, e imprime el resumen antes de exigirlo, sin modificar el estado ni las reglas del juego.

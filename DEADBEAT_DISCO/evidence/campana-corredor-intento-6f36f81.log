@@ -1,0 +1,18 @@
+Ejecución PLAY_ALL_RESIDENTS=1 de 6f36f81; Chromium 1280×800, teclado/ratón, sin escribir estado. Salida 1. Extracto conservado del registro del proceso; no es la transcripción completa.
+[1280x800] sala r10 despejada; vida 2, créditos 304; proyectiles hostiles máximos observados: 9; zonas máximas observadas: 0; estados observados: resident:chase, resident:fan, resident:ranged, resident:volley, resident:burst, resident:berserk
+[1280x800] residente derrotado; regreso a HUB y círculo II desbloqueado
+[1280x800] recarga conserva progreso e inventario
+[1280x800] encuentro magneta original parcial, sin inyección
+[1280x800] sala r21 despejada; vida 3, créditos 949; proyectiles hostiles máximos observados: 22; zonas máximas observadas: 0; estados observados: resident:chase, resident:burst, resident:ranged, resident:volley, dancer:dance, resident:fan, resident:ring, speaker:kite, resident:berserk, resident:spiral
+[1280x800] encuentro bufe original parcial, sin inyección
+[1280x800] sala r32 despejada; vida 3, créditos 1529; proyectiles hostiles máximos observados: 15; zonas máximas observadas: 3; estados observados: resident:ranged, resident:chase, resident:burst, dancer:dance, resident:volley, resident:ring, speaker:kite, resident:berserk, resident:spiral
+[1280x800] encuentro cajero original parcial, sin inyección
+[1280x800] sala r43 despejada; vida 2, créditos 2264; proyectiles hostiles máximos observados: 17; zonas máximas observadas: 0; estados observados: resident:chase, resident:ring, resident:ranged, resident:volley, dancer:dance, resident:fan, resident:spiral, speaker:kite, resident:berserk, resident:burst
+[1280x800] encuentro pogo original parcial, sin inyección
+[1280x800] combate r54: resident
+AssertionError [ERR_ASSERTION]: no se observó barrido
+    at combat (file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:22:1165)
+    at async file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:65:581
+Node.js v22.22.3
+
+La aserción se ejecuta después de vaciar la sala; el registro no permite reconstruir los estados observados en POGO porque la aserción precede al resumen. No demuestra que no existiera barrido fuera de las muestras ni una derrota del jugador.
