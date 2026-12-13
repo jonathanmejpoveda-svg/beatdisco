@@ -5,27 +5,16 @@ import {dirname,resolve} from 'node:path';
 import {createHash} from 'node:crypto';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const source=readFileSync(resolve(root,'../index.html'),'utf8');
-const images=new Map();
-// Values are arrays of Base64 string chunks followed by .join(''), not single strings.
+// The indexed values are arrays of literal chunks joined in source order.
+import {parseIndexedImages,decodeImageUri} from './image-integrity.js';
+const records=parseIndexedImages(source),images=new Map([...records].map(([i,v])=>[i,v.uri]));
 const assignment=/window\.__DD_IMAGES_R1\[(\d+)\]\s*=\s*\[([\s\S]*?)\]\.join\(\s*['"]{2}\s*\)/g;
-for(const m of source.matchAll(assignment)){
- const chunks=[...m[2].matchAll(/"([^"\r\n]*)"/g)].map(x=>x[1]);
- const residue=m[2].replace(/"[^"\r\n]*"/g,'').replace(/[\s,]/g,'');
- if(!chunks.length||residue)throw Error(`Asignación de imagen ${m[1]} no admitida`);
- const uri=chunks.join('');if(!/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(uri))throw Error(`URI inválido en imagen ${m[1]}`);
- if(images.has(+m[1]))throw Error(`Índice de imagen duplicado ${m[1]}`);images.set(+m[1],uri);
-}
-if(images.size!==641)throw Error(`Índices esperados 641, encontrados ${images.size}`);
-function decode(uri){const [,type,data]=uri.match(/^data:image\/(png|jpeg|webp);base64,([A-Za-z0-9+/]+={0,2})$/)||[];if(!type)throw Error('URI de imagen inválido');const bytes=Buffer.from(data,'base64');if(bytes.toString('base64')!==data)throw Error('Base64 truncado o incorrecto');
- if(type==='webp'&&(bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WEBP'||bytes.readUInt32LE(4)+8!==bytes.length))throw Error('WebP truncado o inválido');
- if(type==='png'&&(!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||bytes.toString('ascii',bytes.length-8,bytes.length-4)!=='IEND'))throw Error('PNG truncado o inválido');
- if(type==='jpeg'&&(bytes[0]!==255||bytes[1]!==216||bytes.at(-2)!==255||bytes.at(-1)!==217))throw Error('JPEG truncado o inválido');
- return {type,bytes,sha256:createHash('sha256').update(bytes).digest('hex')};}
+const decode=decodeImageUri;
 const portable=new Map();
 const lookupSource=source.replace(/\\\r?\n/g,'');
 const block=lookupSource.match(/window\.__DD_PORTABLE_MAP=\{([\s\S]*?)\};/);
 if(!block) throw Error('Mapa de recursos portable no encontrado');
-for(const m of block[1].matchAll(/"([^"]+)":window\.__DD_IMAGES_R1\[(\d+)\]/g)) portable.set(m[1],+m[2]);
+for(const m of block[1].matchAll(/"([^"]+)":window\.__DD_IMAGES_R1\[(\d+)\]/g)){if(portable.has(m[1]))throw Error(`Alias duplicado ${m[1]}`);if(!images.has(+m[2]))throw Error(`Alias sin imagen ${m[1]}`);portable.set(m[1],+m[2])}
 const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','npc_bartender_hub','menu_main_backdrop','logo_deadbeat_graffiti','enemy_dancer_walk','enemy_dancer_attack','enemy_dancer_death','enemy_fanatic_walk','enemy_fanatic_windup','enemy_fanatic_attack','floor_10_hub_checker','npc_dj_booth_world','hub_portal_frame','enemy_chef_walk','enemy_chef_windup','enemy_chef_attack','enemy_drone_walk','enemy_drone_windup','enemy_drone_attack'];
 // dd-world-24: all 40 resident records, including legacy states that its
 // resolveBossFrame intentionally rejects when anchors/revisions do not match.
