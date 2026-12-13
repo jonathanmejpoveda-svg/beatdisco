@@ -239,6 +239,20 @@
       "availability": "embedded-image",
       "sha256": "ff7d042d13b022ec2e231a55c0103caba7a31e3c245ec10dcc9970292476bc3e"
     },
+    "boss_nucleo_attack_0": {
+      "path": "assets/extracted/boss_nucleo_attack_0.png",
+      "index": 277,
+      "sourceReference": "bosses/boss_09_nucleofinal_attack_00.png",
+      "availability": "embedded-image",
+      "sha256": "fcc3a4a9a47c105fb2ee040f2cfeb72f0efff27faa79712ccdac366408ea1eb0"
+    },
+    "boss_nucleo_attack_1": {
+      "path": "assets/extracted/boss_nucleo_attack_1.png",
+      "index": 278,
+      "sourceReference": "bosses/boss_09_nucleofinal_attack_01.png",
+      "availability": "embedded-image",
+      "sha256": "ad09d4489c26dcaca81478c1e0ff28ff02c7ce642cd9b59b2b33bee76a8640b3"
+    },
     "atlas_pixel_v5": {
       "path": "assets/extracted/atlas_pixel_v5.png",
       "index": 550,

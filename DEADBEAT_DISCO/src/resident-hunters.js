@@ -8,9 +8,9 @@ import {Circle,Rect,circleCircle,circleRect} from './geometry.js';
 // a partial port: director modifiers, enemy variants, effects and source ic/rc
 // are still approximated by modular collision handling.
 export function createHunter(resident,round,id,x,y){
- if(!['magneta','cajero','bufe','oficiante','pogo','matarife','imitador','traidor'].includes(resident.id))throw Error('Residente no implementado: '+resident.id);
+ if(!['magneta','cajero','bufe','oficiante','pogo','matarife','imitador','traidor','nucleo'].includes(resident.id))throw Error('Residente no implementado: '+resident.id);
  const b=createAnden(resident,round,id,x,y);
- Object.assign(b,{addsMax:resident.addCount,addsSpawned:0,addsAlive:0,addInterval:resident.addInterval,addTimer:resident.addInterval,noAdds:false,addSpeedMul:resident.addSpeed||1,addsDropCredits:resident.addsDropCredits||0,pendingAdds:[],round,zones:[],zonePattern:resident.zones||null,zoneNext72:0,finalPatternIndex:0});if(resident.variant==='pulse')b.phase='ranged';return b;
+ Object.assign(b,{addsMax:resident.addCount,addsSpawned:0,addsAlive:0,addInterval:resident.addInterval,addTimer:resident.addInterval,noAdds:false,addSpeedMul:resident.addSpeed||1,addsDropCredits:resident.addsDropCredits||0,pendingAdds:[],round,zones:[],zonePattern:resident.zones||null,zoneNext72:0,finalPatternIndex:0});if(resident.variant==='pulse')b.phase='ranged';if(resident.final){b.final=true;b.finalStage=1;b.finalAttackMult=1;b.finalPatternTimer=4}return b;
 }
 function freePoint(room,x,y,r){
  const p={x:Math.max(r,Math.min(room.width-r,x)),y:Math.max(r,Math.min(room.height-r,y)),r};room.resolve(p);
@@ -27,7 +27,7 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
  updateAnden(boss,player,dt,room,definitions,p=>projectiles.push(p),projectiles.length,{summon,onSweep:()=>onHazard({type:'sweep'})});
  if(entering)return;
  boss.addTimer-=dt;if(boss.addsSpawned<boss.addsMax&&boss.addTimer<=0){boss.addTimer=boss.addInterval;summon(boss,boss.addsSpawned)}
- if(boss.zonePattern&&boss.waveT>boss.zoneNext72){const placed=placeResidentZones(boss,player,room);boss.zoneNext72=boss.waveT+(placed?boss.zonePattern.every:.9)}
+ if(boss.final&&boss.finalStage>=2){boss.finalPatternTimer-=dt;if(boss.finalPatternTimer<=0){boss.zonePattern={type:boss.finalStage===2?'elec':'fire'};const placed=placeResidentZones(boss,player,room);boss.finalPatternTimer=placed?(boss.finalStage===2?6.6:5.35):.55}}else if(!boss.final&&boss.zonePattern&&boss.waveT>boss.zoneNext72){const placed=placeResidentZones(boss,player,room);boss.zoneNext72=boss.waveT+(placed?boss.zonePattern.every:.9)}
  updateResidentZones(boss.zones,player,dt,onHazard);
 }
 
@@ -35,7 +35,7 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
 // by the modular room's boundary resolver; no source director/gap system.
 export function placeResidentZones(boss,player,room){
  const type=boss.zonePattern.type,r=type==='elec'?126:122,limit=type==='elec'?2:3,remaining=Math.max(0,limit-boss.zones.length),chosen=[];
- for(let i=0;i<12&&chosen.length<remaining;i++){const a=.73*(boss.finalPatternIndex||0)+i*Math.PI/6,d=250+i%3*42,p=freePoint(room,player.x+Math.cos(a)*d,player.y+Math.sin(a)*d,r+55);if(!p||Math.hypot(p.x-player.x,p.y-player.y)<r+72||boss.zones.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<r+z.r+35)||chosen.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<2*r+45))continue;chosen.push(p)}
+ for(let i=0;i<12&&chosen.length<remaining;i++){const a=.73*(boss.finalPatternIndex||0)+(boss.finalStage===3?.38:0)+i*Math.PI/6,d=250+i%3*42,p=freePoint(room,player.x+Math.cos(a)*d,player.y+Math.sin(a)*d,r+55);if(!p||Math.hypot(p.x-player.x,p.y-player.y)<r+72||boss.zones.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<r+z.r+35)||chosen.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<2*r+45))continue;chosen.push(p)}
  for(const p of chosen)boss.zones.push({type,x:p.x,y:p.y,r,life:type==='elec'?3.35:3.55,warn:type==='elec'?1.7:1.45,t:0,state:'warn',outT:0,dmgT:0,pulseT:0,zapHit:false});
  if(chosen.length)boss.finalPatternIndex++;return chosen.length>0;
 }
