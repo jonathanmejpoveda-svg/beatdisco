@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {drawBossTelegraph} from '../src/boss-telegraph.js';
+function mock(){const arcs=[],lines=[];return {arcs,lines,save(){},restore(){},translate(){},beginPath(){},stroke(){},setLineDash(){},arc(...v){arcs.push(v)},moveTo(...v){lines.push(v)},lineTo(...v){lines.push(v)}}}
+test('Ch: summon muestra dos avisos y progreso',()=>{const c=mock();drawBossTelegraph(c,{x:1,y:2,r:34,pattern71:'summon',patternGap71:0,patternWarn71:.5},{color:'#fff',warn:1});assert.equal(c.arcs.length,3);assert.equal(c.arcs[0][2],24);assert.equal(c.arcs[2][2],42);assert.equal(c.arcs[2][4],Math.PI/2)});
+test('Ch: corredor mantiene señal durante ejecución y marca extremo',()=>{const c=mock();drawBossTelegraph(c,{x:1,y:2,r:34,pattern71:'ring',patternGap71:0,patternWarn71:0},{color:'#fff',warn:1});assert.equal(c.arcs.length,2);assert.deepEqual(c.arcs[1].slice(0,3),[218,0,9]);assert.equal(c.globalAlpha,.35)});
