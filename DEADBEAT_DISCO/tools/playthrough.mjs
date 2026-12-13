@@ -10,7 +10,7 @@ for(const viewport of sizes){
  const page=await browser.newPage({viewport});const errors=[];page.on('pageerror',e=>errors.push('page: '+e.message));page.on('console',m=>{if(m.type()==='error')errors.push('console: '+m.text())});page.on('response',r=>{if(r.status()>=400)errors.push('http: '+r.status()+' '+r.url())});
  const log=(...x)=>console.log(`[${viewport.width}x${viewport.height}]`,...x);
  let keys=new Set(),grid=null,gridId='';
- const state=()=>page.evaluate(()=>{const g=window.DEADBEAT?.game;if(!g)return null;const r=g.world.room;return {room:r.id,location:g.location,floor:g.floor,health:g.health,shield:g.shield,dead:g.dead,credits:g.credits,defeated:g.defeated,unlocked:g.unlockedFloor,finished:g.finished,weaponIds:[...g.weaponIds],player:{x:g.player.x,y:g.player.y},hostiles:g.enemyProjectiles.map(p=>({x:p.x,y:p.y,vx:p.vx,vy:p.vy,pattern:p.pattern})),pickups:g.pickups.map(p=>({type:p.type,x:p.x,y:p.y})),enemies:g.enemies.map(e=>({id:e.id,x:e.x,y:e.y,hp:e.hp,type:e.type,st:e.st,phase:e.phase,pattern:e.pattern71,r:e.r})),doors:r.doors.map(d=>({to:d.to,side:d.side,x:d.wallX,y:d.wallY,nx:d.nx,ny:d.ny})),message:g.message,time:g.time,shopOpen:g.shopOpen,audio:window.DEADBEAT.audio.events,graph:g.world.graph?.nodes.map(n=>({key:n.key,kind:n.kind,links:n.links.map(l=>l.to)}))}});
+ const state=()=>page.evaluate(()=>{const g=window.DEADBEAT?.game;if(!g)return null;const r=g.world.room;return {room:r.id,location:g.location,floor:g.floor,health:g.health,shield:g.shield,dead:g.dead,credits:g.credits,defeated:g.defeated,unlocked:g.unlockedFloor,finished:g.finished,weaponIds:[...g.weaponIds],player:{x:g.player.x,y:g.player.y},hostiles:g.enemyProjectiles.map(p=>({x:p.x,y:p.y,vx:p.vx,vy:p.vy,pattern:p.pattern})),pickups:g.pickups.map(p=>({type:p.type,x:p.x,y:p.y})),enemies:g.enemies.map(e=>({id:e.id,x:e.x,y:e.y,hp:e.hp,type:e.type,resident:e.resident,st:e.st,phase:e.phase,pattern:e.pattern71,r:e.r})),doors:r.doors.map(d=>({to:d.to,side:d.side,x:d.wallX,y:d.wallY,nx:d.nx,ny:d.ny})),message:g.message,time:g.time,shopOpen:g.shopOpen,audio:window.DEADBEAT.audio.events,graph:g.world.graph?.nodes.map(n=>({key:n.key,kind:n.kind,links:n.links.map(l=>l.to)}))}});
  async function setKeys(list){const next=new Set(list);for(const k of keys)if(!next.has(k))await page.keyboard.up(k);for(const k of next)if(!keys.has(k))await page.keyboard.down(k);keys=next}
  async function press(key){await setKeys([]);await page.keyboard.press(key)}
  const up='ArrowUp',down='ArrowDown',left='ArrowLeft',right='ArrowRight';
@@ -56,12 +56,12 @@ for(const viewport of sizes){
    }
    await combat();log('speaker y acompañantes derrotados mediante entradas reales');
   }
-  if(process.env.PLAY_FULL==='1'){
-   for(let floor=1;floor<10;floor++){
+  if(process.env.PLAY_FULL==='1'||process.env.PLAY_HUNTERS==='1'){
+   const maxFloor=process.env.PLAY_HUNTERS==='1'?3:9;for(let floor=1;floor<=maxFloor;floor++){
     s=await state();assert.equal(s.location,'hub');assert.equal(s.unlocked,floor);log(`inicio círculo ${floor+1}`);
     await navigate({x:1250,y:1365},120);await press('e');await page.waitForFunction(()=>DD_OPENING.isActive());await sleep(600);await press('Space');await page.waitForFunction(()=>!DD_OPENING.isActive());s=await state();assert.equal(s.floor,floor);assert.equal(s.location,'campaign');
     const boss=s.graph.find(n=>n.kind===(floor===9?'core':'boss'));assert.ok(boss,`jefe ausente ${floor}`);
-    await travelTo(boss.key);await combat();s=await state();assert.equal(s.enemies.length,0);await press('e');s=await state();
+    await travelTo(boss.key);s=await state();if(process.env.PLAY_HUNTERS==='1'&&[1,3].includes(floor)){const wanted=floor===1?'magneta':'cajero';assert.ok(s.enemies.some(e=>e.type==='resident'&&e.resident===wanted),`${wanted} no está conectado`);log(`encuentro ${wanted} original parcial, sin inyección`)}await combat();s=await state();assert.equal(s.enemies.length,0);await press('e');s=await state();
     if(floor===9){assert.equal(s.finished,true);log('núcleo adaptado superado; victoria modular');await press('Escape');await page.reload({waitUntil:'networkidle'});await page.waitForFunction(()=>window.DEADBEAT?.game);await page.locator('#continue-game').click();assert.equal((await state()).finished,true);log('victoria conservada al recargar')}
     else {assert.equal(s.location,'hub');assert.equal(s.unlocked,floor+1);log(`círculo ${floor+1} superado; HUB desbloquea ${floor+2}`)}
    }

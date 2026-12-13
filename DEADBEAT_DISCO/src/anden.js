@@ -13,7 +13,7 @@ export function updateAnden(boss,player,dt,room,definitions,emit,projectileCount
  if(boss.entrance>0){boss.entrance=Math.max(0,boss.entrance-dt);return}
  let dx=player.x-boss.x,dy=player.y-boss.y,d=Math.hypot(dx,dy)||.001;
  if(boss.phase!=='berserk'){boss.phaseTimer-=dt;if(boss.phaseTimer<=0&&!boss.pattern71){boss.phase=boss.phase==='volley'?'ranged':boss.phase==='chase'?'ranged':'chase';boss.phaseTimer=boss.phase==='chase'?3.4+1.6*random():2.8+1.4*random()}}
- const speed=boss.speed*Math.min(boss.escalate.cap,1+boss.waveT*boss.escalate.per)*(boss.phase==='berserk'?1.55:1);
+ const speed=boss.speed*(boss.escalate?.cap?Math.min(boss.escalate.cap,1+boss.waveT*boss.escalate.per):1)*(boss.phase==='berserk'?1.55:1);
  if(boss.exposedT>0)boss.exposedT=Math.max(0,boss.exposedT-dt);
  else if(!boss.pattern71){const factor=boss.phase==='chase'||boss.phase==='berserk'?1:.6*(d<260?-1:d>320?1:0);boss.x+=dx/d*speed*factor*dt;boss.y+=dy/d*speed*factor*dt;room.resolve(boss)}
  boss.waveT+=dt;
