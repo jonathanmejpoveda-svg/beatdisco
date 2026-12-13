@@ -4549,6 +4549,27 @@
       "file": "additional-1.ttf",
       "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5",
       "decoded": true
+    },
+    {
+      "file": "additional-2.svg",
+      "sha256": "18e7d42245b20ae14b8322e4154097a83f09a9ab3ba243a2354328de87677bdd",
+      "width": 150,
+      "height": 150,
+      "decoded": true
+    },
+    {
+      "file": "additional-3.svg",
+      "sha256": "389e0631fd498bb27a22a4048c3eb8db3fb859f69b185da40c01fb034c20dc38",
+      "width": 150,
+      "height": 150,
+      "decoded": true
+    },
+    {
+      "file": "additional-4.svg",
+      "sha256": "23a68ec40f31b0a7af693801cd69115148f5a1908c89258600b2aaef600208aa",
+      "width": 150,
+      "height": 150,
+      "decoded": true
     }
   ],
   "comparisons": [
