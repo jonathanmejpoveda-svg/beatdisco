@@ -1,7 +1,7 @@
 // dd-engine-v88: Lp's round-dependent projectile budget, Th's defer
 // threshold, Qt/Mh limits and Os's room-area enemy cap. This is only the
-// encounter-budget portion of Gr; its general intent/response system is not
-// implemented. During resident encounters Up explicitly forces BUILD and
+// encounter-budget portion of Gr. The partial intent/response adapter below
+// omits unavailable wave systems. During resident encounters Up forces BUILD and
 // suppresses its ordinary reactive response scheduler.
 export function sourceTouchMode(env=globalThis){const w=env.window;if(!w)return false;return !!(w.matchMedia?.('(pointer: coarse)').matches||(env.navigator?.maxTouchPoints||0)>0||('ontouchstart' in w))}
 export function sourceProjectileBudget(round){return round>=6?30:22}
