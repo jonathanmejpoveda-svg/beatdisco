@@ -12,6 +12,7 @@
     "precheck": "npm run assets",
     "recover": "node tools/recover-catalog.js",
     "recover:audio": "node tools/recover-audio.js",
+    "recover:campaign-music": "node tools/recover-campaign-music.js",
     "recover:opening": "node tools/recover-opening.js"
   },
   "engines": {
