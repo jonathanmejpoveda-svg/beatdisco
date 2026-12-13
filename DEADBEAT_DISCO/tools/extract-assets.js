@@ -27,6 +27,10 @@ const block=lookupSource.match(/window\.__DD_PORTABLE_MAP=\{([\s\S]*?)\};/);
 if(!block) throw Error('Mapa de recursos portable no encontrado');
 for(const m of block[1].matchAll(/"([^"]+)":window\.__DD_IMAGES_R1\[(\d+)\]/g)) portable.set(m[1],+m[2]);
 const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','npc_bartender_hub','menu_main_backdrop','logo_deadbeat_graffiti','enemy_dancer_walk','enemy_dancer_attack','enemy_dancer_death','enemy_fanatic_walk','enemy_fanatic_windup','enemy_fanatic_attack','floor_10_hub_checker','npc_dj_booth_world','hub_portal_frame','enemy_chef_walk','enemy_chef_windup','enemy_chef_attack','enemy_drone_walk','enemy_drone_windup','enemy_drone_attack'];
+// dd-world-24: all 40 resident records, including legacy states that its
+// resolveBossFrame intentionally rejects when anchors/revisions do not match.
+const bossSlugs=['boss_00_anden','boss_01_magneta','boss_02_bufe','boss_03_cajero','boss_04_pogo','boss_05_oficiante','boss_06_matarife','boss_07_imitador','boss_08_traidor','boss_09_nucleo'];
+for(const slug of bossSlugs)for(const state of ['idle','attack','hit','death'])ids.push(`${slug}_${state}`);
 const manifest={source:'../index.html',assets:{}}; mkdirSync(resolve(root,'assets/extracted'),{recursive:true});
 for(const id of ids){
  const escaped=id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
@@ -36,6 +40,8 @@ for(const id of ids){
  if(!uri)throw Error(`Sin imagen para ${id} (${index})`);
  const {type,bytes,sha256}=decode(uri); const path=`assets/extracted/${id}.${type}`;
  writeFileSync(resolve(root,path),bytes); manifest.assets[id]={path,index,sourceReference:m[1],availability:'embedded-image',sha256};
+ if(id.startsWith('boss_')){const start=lookupSource.indexOf(`"${id}":{"id":"${id}"`),end=lookupSource.indexOf('},"boss_',start);if(start<0||end<0)throw Error(`Ficha visual ausente: ${id}`);const entry=lookupSource.slice(start,end+1);const rev=entry.match(/"rev":"([^"]+)"/),foot=entry.match(/"foot":\[([.\d]+),([.\d]+)\]/),unit=entry.match(/"unit":([.\d]+)/);manifest.assets[id].rev=rev?.[1]||null;if(foot&&unit)manifest.assets[id].anchors={foot:[Number(foot[1]),Number(foot[2])],unit:Number(unit[1])}}
+
 }
 // Final resident artwork selected by resolveBossHdPrefix in the source.
 for(const [id,ref,index] of [['boss_nucleo_attack_0','bosses/boss_09_nucleofinal_attack_00.png',277],['boss_nucleo_attack_1','bosses/boss_09_nucleofinal_attack_01.png',278]]){

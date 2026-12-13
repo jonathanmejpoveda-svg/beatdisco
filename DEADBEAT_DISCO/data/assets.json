@@ -239,6 +239,424 @@
       "availability": "embedded-image",
       "sha256": "ff7d042d13b022ec2e231a55c0103caba7a31e3c245ec10dcc9970292476bc3e"
     },
+    "boss_00_anden_idle": {
+      "path": "assets/extracted/boss_00_anden_idle.webp",
+      "index": 405,
+      "sourceReference": "window.__DD_IMAGES_R1[405]",
+      "availability": "embedded-image",
+      "sha256": "b141b21df8900efa3c68d89daab3fcee6393ab2a2781c369a1675d4fc1087eff",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4243,
+          0.9861
+        ],
+        "unit": 0.9527
+      }
+    },
+    "boss_00_anden_attack": {
+      "path": "assets/extracted/boss_00_anden_attack.webp",
+      "index": 406,
+      "sourceReference": "window.__DD_IMAGES_R1[406]",
+      "availability": "embedded-image",
+      "sha256": "ce58a367a71b899cd59e7581ef58c69c0db0d620d1b8a34534c36f805f3d6191",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4612,
+          0.9861
+        ],
+        "unit": 0.9528
+      }
+    },
+    "boss_00_anden_hit": {
+      "path": "assets/extracted/boss_00_anden_hit.webp",
+      "index": 407,
+      "sourceReference": "window.__DD_IMAGES_R1[407]",
+      "availability": "embedded-image",
+      "sha256": "6fa527ea539259d2f621bcad1d56f39db8b01f5702bb057e8c983fa92619be4e",
+      "rev": null
+    },
+    "boss_00_anden_death": {
+      "path": "assets/extracted/boss_00_anden_death.webp",
+      "index": 408,
+      "sourceReference": "window.__DD_IMAGES_R1[408]",
+      "availability": "embedded-image",
+      "sha256": "ee78e8318f0f188b83dc0255c6dcf73aa183f9b830839b96e418b5671ad10888",
+      "rev": null
+    },
+    "boss_01_magneta_idle": {
+      "path": "assets/extracted/boss_01_magneta_idle.webp",
+      "index": 409,
+      "sourceReference": "window.__DD_IMAGES_R1[409]",
+      "availability": "embedded-image",
+      "sha256": "97eaa12fa766986d82c9a50075cabf3f2b61cbc7f0974a352c749a9233333cff",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4716,
+          0.9861
+        ],
+        "unit": 0.9237
+      }
+    },
+    "boss_01_magneta_attack": {
+      "path": "assets/extracted/boss_01_magneta_attack.webp",
+      "index": 410,
+      "sourceReference": "window.__DD_IMAGES_R1[410]",
+      "availability": "embedded-image",
+      "sha256": "25aa7f011cf543251f45d3eeb6b31cf1e6a8c5679aab616696e09e5cbb80ebd6",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.5242,
+          0.9861
+        ],
+        "unit": 0.9237
+      }
+    },
+    "boss_01_magneta_hit": {
+      "path": "assets/extracted/boss_01_magneta_hit.webp",
+      "index": 411,
+      "sourceReference": "window.__DD_IMAGES_R1[411]",
+      "availability": "embedded-image",
+      "sha256": "5840a21ccfab50a99c847bfbd161dff5250b5448dfbb4b333294e61755b2193d",
+      "rev": null
+    },
+    "boss_01_magneta_death": {
+      "path": "assets/extracted/boss_01_magneta_death.webp",
+      "index": 412,
+      "sourceReference": "window.__DD_IMAGES_R1[412]",
+      "availability": "embedded-image",
+      "sha256": "ac8a7bc7726b92cbac95aa78bae09544408450ceb51fb448f8bac1468fd3b154",
+      "rev": null
+    },
+    "boss_02_bufe_idle": {
+      "path": "assets/extracted/boss_02_bufe_idle.webp",
+      "index": 413,
+      "sourceReference": "window.__DD_IMAGES_R1[413]",
+      "availability": "embedded-image",
+      "sha256": "2e2816203e6545b9572d91ebd74dc3cde329bae6b123e75d8ee45d28113a2b20",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4806,
+          0.9848
+        ],
+        "unit": 0.9439
+      }
+    },
+    "boss_02_bufe_attack": {
+      "path": "assets/extracted/boss_02_bufe_attack.webp",
+      "index": 414,
+      "sourceReference": "window.__DD_IMAGES_R1[414]",
+      "availability": "embedded-image",
+      "sha256": "fbcec9d82b588c36b229ce1670b931d487bddc208f1cc4db7011b871716ef6e5",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.3851,
+          0.9848
+        ],
+        "unit": 0.9439
+      }
+    },
+    "boss_02_bufe_hit": {
+      "path": "assets/extracted/boss_02_bufe_hit.webp",
+      "index": 415,
+      "sourceReference": "window.__DD_IMAGES_R1[415]",
+      "availability": "embedded-image",
+      "sha256": "f1cb44304342af796685b38128206dd537efb40a7995ecc74e2edb40bf8e69df",
+      "rev": null
+    },
+    "boss_02_bufe_death": {
+      "path": "assets/extracted/boss_02_bufe_death.webp",
+      "index": 416,
+      "sourceReference": "window.__DD_IMAGES_R1[416]",
+      "availability": "embedded-image",
+      "sha256": "e1f385026e33f411a5f6c33435062d7e550551422ed36a00a5fc98580a7831f0",
+      "rev": null
+    },
+    "boss_03_cajero_idle": {
+      "path": "assets/extracted/boss_03_cajero_idle.webp",
+      "index": 417,
+      "sourceReference": "window.__DD_IMAGES_R1[417]",
+      "availability": "embedded-image",
+      "sha256": "3862f0a4709e5c5e0ddd4fc42ae0e79d8da0ee405e3ed5c828b3c4005afe8e62",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4868,
+          0.9857
+        ],
+        "unit": 0.95
+      }
+    },
+    "boss_03_cajero_attack": {
+      "path": "assets/extracted/boss_03_cajero_attack.webp",
+      "index": 418,
+      "sourceReference": "window.__DD_IMAGES_R1[418]",
+      "availability": "embedded-image",
+      "sha256": "cc62085304daa803e0304d5329c85ec9d537fcfede2c5ab11ea396b26231f061",
+      "rev": null
+    },
+    "boss_03_cajero_hit": {
+      "path": "assets/extracted/boss_03_cajero_hit.webp",
+      "index": 419,
+      "sourceReference": "window.__DD_IMAGES_R1[419]",
+      "availability": "embedded-image",
+      "sha256": "d7baee66135036e2e8b69a89cb37b79d9c64eb9c49f71310904f676142d62a6d",
+      "rev": null
+    },
+    "boss_03_cajero_death": {
+      "path": "assets/extracted/boss_03_cajero_death.webp",
+      "index": 420,
+      "sourceReference": "window.__DD_IMAGES_R1[420]",
+      "availability": "embedded-image",
+      "sha256": "5d8b6e8ed929763b8c2518f5457beced9f557ef4115fa27d052bcdda1544cf6d",
+      "rev": null
+    },
+    "boss_04_pogo_idle": {
+      "path": "assets/extracted/boss_04_pogo_idle.webp",
+      "index": 421,
+      "sourceReference": "window.__DD_IMAGES_R1[421]",
+      "availability": "embedded-image",
+      "sha256": "0a66f4fe6889576e4aa62c1b0b202769e26ae2aa343bbbb190e34a3231a6ea21",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4754,
+          0.9853
+        ],
+        "unit": 0.9573
+      }
+    },
+    "boss_04_pogo_attack": {
+      "path": "assets/extracted/boss_04_pogo_attack.webp",
+      "index": 422,
+      "sourceReference": "window.__DD_IMAGES_R1[422]",
+      "availability": "embedded-image",
+      "sha256": "bf2cdc2ba509a4897b5052cfa6ce834cf0cd2c4cad5a9f2eae81db23c1e5440c",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.5156,
+          0.9853
+        ],
+        "unit": 0.9574
+      }
+    },
+    "boss_04_pogo_hit": {
+      "path": "assets/extracted/boss_04_pogo_hit.webp",
+      "index": 423,
+      "sourceReference": "window.__DD_IMAGES_R1[423]",
+      "availability": "embedded-image",
+      "sha256": "fd85dc7fefa058dcb2a7fe44a53034572ebe2ab9f76a770c8976a4fb2ce879ed",
+      "rev": null
+    },
+    "boss_04_pogo_death": {
+      "path": "assets/extracted/boss_04_pogo_death.webp",
+      "index": 424,
+      "sourceReference": "window.__DD_IMAGES_R1[424]",
+      "availability": "embedded-image",
+      "sha256": "daad397c2923cbf71bce1c318c958ad2deac35c9f47d076aecf091355d7ef36b",
+      "rev": null
+    },
+    "boss_05_oficiante_idle": {
+      "path": "assets/extracted/boss_05_oficiante_idle.webp",
+      "index": 425,
+      "sourceReference": "window.__DD_IMAGES_R1[425]",
+      "availability": "embedded-image",
+      "sha256": "5de246167214ecf4b1e348cbaa1122d292fcaec595eca6a50ac05994f0a07b70",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4489,
+          0.9857
+        ],
+        "unit": 0.97
+      }
+    },
+    "boss_05_oficiante_attack": {
+      "path": "assets/extracted/boss_05_oficiante_attack.webp",
+      "index": 426,
+      "sourceReference": "window.__DD_IMAGES_R1[426]",
+      "availability": "embedded-image",
+      "sha256": "97e6519bc885c03d05c4f73768211f9b769ed131becb4b3abcc8b80d6b1deefc",
+      "rev": null
+    },
+    "boss_05_oficiante_hit": {
+      "path": "assets/extracted/boss_05_oficiante_hit.webp",
+      "index": 427,
+      "sourceReference": "window.__DD_IMAGES_R1[427]",
+      "availability": "embedded-image",
+      "sha256": "220d70611837970057b9a69ce5c0642b181c5b7904c549435221572e1b0170b8",
+      "rev": null
+    },
+    "boss_05_oficiante_death": {
+      "path": "assets/extracted/boss_05_oficiante_death.webp",
+      "index": 428,
+      "sourceReference": "window.__DD_IMAGES_R1[428]",
+      "availability": "embedded-image",
+      "sha256": "2e0159c5e0509317b4b57db81a58e760d3c8d943b4a070e7103123a342ffaafb",
+      "rev": null
+    },
+    "boss_06_matarife_idle": {
+      "path": "assets/extracted/boss_06_matarife_idle.webp",
+      "index": 429,
+      "sourceReference": "window.__DD_IMAGES_R1[429]",
+      "availability": "embedded-image",
+      "sha256": "f1ecaeb279655b83276975dc71db8e26f7b4b6990ef0be6d29828bb10d5f20dc",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.5403,
+          0.9853
+        ],
+        "unit": 0.9676
+      }
+    },
+    "boss_06_matarife_attack": {
+      "path": "assets/extracted/boss_06_matarife_attack.webp",
+      "index": 430,
+      "sourceReference": "window.__DD_IMAGES_R1[430]",
+      "availability": "embedded-image",
+      "sha256": "5655acf93feec4b875e2ea53e475ab11baba96a9e3976ee63151d9cb687a75cd",
+      "rev": null
+    },
+    "boss_06_matarife_hit": {
+      "path": "assets/extracted/boss_06_matarife_hit.webp",
+      "index": 431,
+      "sourceReference": "window.__DD_IMAGES_R1[431]",
+      "availability": "embedded-image",
+      "sha256": "d7368e91f2ae2ce745626bf31b01720f9bbfad9d62ebc1088a516758ffc9ded2",
+      "rev": null
+    },
+    "boss_06_matarife_death": {
+      "path": "assets/extracted/boss_06_matarife_death.webp",
+      "index": 432,
+      "sourceReference": "window.__DD_IMAGES_R1[432]",
+      "availability": "embedded-image",
+      "sha256": "12db86bb28ccb4871a9c8fc3e5605a7c94b039bf3d57b3a42fa66934a0b6db4c",
+      "rev": null
+    },
+    "boss_07_imitador_idle": {
+      "path": "assets/extracted/boss_07_imitador_idle.webp",
+      "index": 433,
+      "sourceReference": "window.__DD_IMAGES_R1[433]",
+      "availability": "embedded-image",
+      "sha256": "394b2326b73b0896bd1791052fc963e8efa4494c26b1a6f330ff9703989846a1",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.494,
+          0.9861
+        ],
+        "unit": 0.9334
+      }
+    },
+    "boss_07_imitador_attack": {
+      "path": "assets/extracted/boss_07_imitador_attack.webp",
+      "index": 434,
+      "sourceReference": "window.__DD_IMAGES_R1[434]",
+      "availability": "embedded-image",
+      "sha256": "316dd33634246eeeb84f59919e073c67b42dd0525414e18c3f136aaeb0c134db",
+      "rev": null
+    },
+    "boss_07_imitador_hit": {
+      "path": "assets/extracted/boss_07_imitador_hit.webp",
+      "index": 435,
+      "sourceReference": "window.__DD_IMAGES_R1[435]",
+      "availability": "embedded-image",
+      "sha256": "08cb4e0e930455d40fc65c72691df6c2eaa67eda2b43a1f57b62fcdfa0f6ea7e",
+      "rev": null
+    },
+    "boss_07_imitador_death": {
+      "path": "assets/extracted/boss_07_imitador_death.webp",
+      "index": 436,
+      "sourceReference": "window.__DD_IMAGES_R1[436]",
+      "availability": "embedded-image",
+      "sha256": "e00708bc45dcc641711058eae64cd516e980ad600f7270ac0a6aecec9a8718c8",
+      "rev": null
+    },
+    "boss_08_traidor_idle": {
+      "path": "assets/extracted/boss_08_traidor_idle.webp",
+      "index": 437,
+      "sourceReference": "window.__DD_IMAGES_R1[437]",
+      "availability": "embedded-image",
+      "sha256": "07cf91f8c2a3f876335ed6445a4a2985bc1d13570a881fdf42982e6222b5a10e",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.4457,
+          0.9861
+        ],
+        "unit": 0.9722
+      }
+    },
+    "boss_08_traidor_attack": {
+      "path": "assets/extracted/boss_08_traidor_attack.webp",
+      "index": 438,
+      "sourceReference": "window.__DD_IMAGES_R1[438]",
+      "availability": "embedded-image",
+      "sha256": "07c99288026640a232f83b9c37bb8e3aceef37014ced6341042b9b7e340e186c",
+      "rev": null
+    },
+    "boss_08_traidor_hit": {
+      "path": "assets/extracted/boss_08_traidor_hit.webp",
+      "index": 439,
+      "sourceReference": "window.__DD_IMAGES_R1[439]",
+      "availability": "embedded-image",
+      "sha256": "c4139d62d396656f9d9e65bda61a4e132917941e8c8e5090cfb079fd7de8c2f3",
+      "rev": null
+    },
+    "boss_08_traidor_death": {
+      "path": "assets/extracted/boss_08_traidor_death.webp",
+      "index": 440,
+      "sourceReference": "window.__DD_IMAGES_R1[440]",
+      "availability": "embedded-image",
+      "sha256": "c5113a063453ce50fd19464e2ab1789407369b3178348f2452c84de693ce3964",
+      "rev": null
+    },
+    "boss_09_nucleo_idle": {
+      "path": "assets/extracted/boss_09_nucleo_idle.webp",
+      "index": 441,
+      "sourceReference": "window.__DD_IMAGES_R1[441]",
+      "availability": "embedded-image",
+      "sha256": "53420a8761ad0f7e1c6ef94e3f99e0f32480384a101e0115f450937fda0606c8",
+      "rev": "R03_JEFES",
+      "anchors": {
+        "foot": [
+          0.5398,
+          0.9865
+        ],
+        "unit": 0.9648
+      }
+    },
+    "boss_09_nucleo_attack": {
+      "path": "assets/extracted/boss_09_nucleo_attack.webp",
+      "index": 442,
+      "sourceReference": "window.__DD_IMAGES_R1[442]",
+      "availability": "embedded-image",
+      "sha256": "9cdd7665a8c66ef0f72fa26876641fec8b7078942edbb5671e067a1d4098877b",
+      "rev": null
+    },
+    "boss_09_nucleo_hit": {
+      "path": "assets/extracted/boss_09_nucleo_hit.webp",
+      "index": 443,
+      "sourceReference": "window.__DD_IMAGES_R1[443]",
+      "availability": "embedded-image",
+      "sha256": "80e8640380344a8c49fe39a1f71910bce55d4b3122dd171fd6cbd93a951717f9",
+      "rev": null
+    },
+    "boss_09_nucleo_death": {
+      "path": "assets/extracted/boss_09_nucleo_death.webp",
+      "index": 444,
+      "sourceReference": "window.__DD_IMAGES_R1[444]",
+      "availability": "embedded-image",
+      "sha256": "7313e62b6d8bb712388982e46255da038bafee7f881603592b8e3a1cc90acdc2",
+      "rev": null
+    },
     "boss_nucleo_attack_0": {
       "path": "assets/extracted/boss_nucleo_attack_0.png",
       "index": 277,
