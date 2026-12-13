@@ -1,0 +1,35 @@
+# Matriz de recursos visuales y pendientes
+
+Inventario de referencia: [`INVENTARIO_RECURSOS.md`](INVENTARIO_RECURSOS.md), `data/resource-inventory.json` y `data/source-resource-map.json`. Encontrar, extraer o conectar no significa observar, ni equivale a recuperar un efecto. El mapa estático registra 654 recursos íntegros y no resuelve todas las referencias dinámicas; `observedInGame:null` significa no evaluado.
+
+## Diez familias de residentes
+
+| Residente | Idle / ataque / impacto / derrota (índices originales) | Conexión y límite |
+|---|---|---|
+| ANDEN | 405/406/407/408 | Los cuatro extraídos y declarados; idle seleccionado, ataque dedicado, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| MAGNETA | 409/410/411/412 | Los cuatro extraídos y declarados; idle seleccionado, ataque dedicado, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| BUFE | 413/414/415/416 | Los cuatro extraídos y declarados; idle seleccionado, ataque dedicado, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| CAJERO | 417/418/419/420 | Los cuatro extraídos y declarados; idle seleccionado, ataque recurre a idle, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| POGO | 421/422/423/424 | Los cuatro extraídos y declarados; idle seleccionado, ataque dedicado, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| OFICIANTE | 425/426/427/428 | Los cuatro extraídos y declarados; idle seleccionado, ataque recurre a idle, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| MATARIFE | 429/430/431/432 | Los cuatro extraídos y declarados; idle seleccionado, ataque recurre a idle, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| IMITADOR | 433/434/435/436 | Los cuatro extraídos y declarados; idle seleccionado, ataque recurre a idle, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| TRAIDOR | 437/438/439/440 | Los cuatro extraídos y declarados; idle seleccionado, ataque recurre a idle, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+| NUCLEO | 441/442/443/444 | Los cuatro extraídos y declarados; idle seleccionado, ataque recurre a idle, impacto y derrota recurren a idle por regla del original. Sin pareja de animación real. |
+
+## Efectos y escenario
+
+| Recurso/función | Situación demostrada | Pendiente |
+|---|---|---|
+| `proj_slug` 465, `proj_pellet` 467 | Conectados en `drawSourceProjectiles` para disparos amistosos | Parámetros, estelas y armas del original no comparados en escena. |
+| `proj_cryo` 468, plasma 469, ricochet 470, lane 471, flame 472, rail 473, homing 474 | Identificados/extraídos, no conectados en manifiesto modular | Auditar selección y condiciones originales antes de integrar; no sustituir por slug y declarar paridad. |
+| `vfx_muzzle_gold` 475, `vfx_muzzle_plasma` 476 | Identificados/extraídos, sin conexión modular | Correspondencia por arma y secuencia. |
+| `vfx_impact_spark` 477, plasma 478, explosion 479 | Conectados a `drawSourceParticles`; selección alterna y umbral reproducen el dibujo fuente | Los eventos, intensidades y partículas por impacto/arma/derrota no están todos portados ni comparados. |
+| Shockwave 480, fire 481, soul 482, lightning 483, smoke 484 | Identificados/extraídos, sin conexión modular | Auditar origen y condiciones; formas procedurales actuales no equivalen al recurso. |
+| Halo, sombra, destello, tinte berserk, hielo, barra | Implementación procedural de `DD_WORLD.drawBoss`, comparación aislada exacta bajo condiciones descritas | Falta secuencia y escena real; el halo usa canvas cacheado por imagen mediante `WeakMap`. |
+| Aros de aparición, feedback de dados, señales y efectos ambientales | Fuente localizada, integración parcial | Tiempos, capas y comparación natural en cada residente. |
+| Diez medallones, Lujuria 554 y terciopelo | Integrados condicionalmente; diez capturas modulares naturales | Solo Limbo tiene comparación de sala original/modular no equivalente; falta emparejamiento por círculo, iluminación, escala, profundidad y transición. |
+
+Los índices son de `window.__DD_IMAGES_R1`. Los activos sin conexión siguen disponibles entre los extraídos; no se declaran perdidos ni recuperados funcionalmente. Véanse las comparaciones y carencias individuales en `MATRIZ_PARIDAD_VISUAL.md`.
+
+**Verificación de regresión:** `c07ab9c` pasó 298 pruebas y campaña real completa con persistencia; la generación, extracción o comparación aislada de los recursos no se confunde con validación de los efectos dentro del combate original.

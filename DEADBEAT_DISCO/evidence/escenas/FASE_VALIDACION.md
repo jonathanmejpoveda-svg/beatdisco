@@ -77,3 +77,17 @@ Ambas ejecutaron Chromium en paralelo, con generación natural y sondeo dirigido
 | `776f8db-5` | (1010,710) | 118,079 / 120,993 | 119,245 / 122,177 | 121,445 / 124,377 | 130,061 / 132,993 | 130,561 / 133,493 |
 
 Ambas registraron contacto dirigido sin sólido delante y ciclo completo. La retirada y desaparición no prueban por sí solas un cruce posterior; estas dos no solicitaron navegación de recuperación. Con `776f8db-2` son tres campañas completas de esta build con ciclos observados, aunque el bot prolongó deliberadamente r2 y orientó el sondeo: no equivalen a campañas sin intervención de prueba ni acreditan fidelidad completa. Los logs completos conservan eventos y límites del muestreo.
+
+## Paridad visual y animaciones — fase posterior (abierta)
+
+La auditoría y clasificación individual están en [`MATRIZ_PARIDAD_VISUAL.md`](../../MATRIZ_PARIDAD_VISUAL.md) y [`MATRIZ_RECURSOS_VISUALES.md`](../../MATRIZ_RECURSOS_VISUALES.md). `b2597cd` portó aura, sombra, halo, silueta de daño, tinte de fase, hielo y barra del wrapper original; `85f751e` ajustó el suavizado. `64b399a` evitó la segunda barra genérica cuando el residente ya tiene la propia. No se cambió la selección para forzar imágenes sin metadatos compatibles.
+
+`tools/compare-boss-renderers.mjs` compara solo fixtures de dibujo 512×512 (siete estados por cada residente, un instante, mismo Image original, aros transcritos). En Chromium, los 70 fixtures posteriores al cambio dan cero píxeles distintos; no es campaña, no prueba movimiento continuo, efectos de armas o correspondencia de escenas. `fase-paridad-visual/{base-776f8db,despues}/` conserva resultados e imágenes PNG de daño. Las capturas de partidas y estados son JPEG recomprimidos con pérdida, no pruebas de píxel exacto.
+
+`campana-f187e07.log` y `campana-85f751e.log`: cada una obtuvo ciclo de hueco generado naturalmente con sondeo dirigido, diez encuentros y victoria persistente sin escribir el estado; ambas salida 0. Las diez capturas y los muestreos con antes/después están separados por build. La segunda comprobó GAP-1: anuncio 55,836 / 58,084 s de juego/reloj, aviso 57,003 / 59,251, activo 59,203 / 61,451, retirada 67,386 / 69,634 y desaparición 67,886 / 70,134. El sondeo terminó con tres vidas. La campaña `85f751e` precede a la corrección de barra duplicada y por sí sola no valida la revisión posterior.
+
+Persisten diferencias importantes en escenas, geometría, cámara y HUD; faltan contrapartes originales de los diez encuentros, tiempos de animación naturales equivalentes y efectos por ataque, así como la comprobación visual emparejada de medallones y entornos. **No se cierra la fase ni se declara paridad.**
+
+**Regresión posterior a la corrección de barra:** `campana-c07ab9c.log`, Chromium 1280×800 con entradas reales y lectura sin escritura: ciclo natural GAP-1 en r2 (anuncio juego/reloj 23,254 / 25,574 s; aviso 24,421 / 26,741; activo 26,621 / 28,941; retirada 37,720 / 40,040; eliminado 38,220 / 40,540), contacto dirigido, diez residentes, victoria y persistencia tras recarga; salida 0. Hay diez capturas `residentes-c07ab9c/`. En ANDÉN se observó una sola barra en vez de las dos de `residentes-85f751e/`. El contacto y la victoria no validan fidelidad visual de escenas o transición animada.
+
+`npm run check`, suite completa **298/298**, comparación aislada Chromium 70/70 y `git diff --check` pasaron con código ejecutable `c07ab9c`; los logs están en `fase-paridad-visual/`. El HTML original conserva SHA-256 `4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993`, idéntico a `main`.

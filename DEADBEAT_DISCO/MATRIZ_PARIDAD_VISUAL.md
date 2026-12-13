@@ -1,0 +1,58 @@
+# Matriz de paridad visual de residentes — comparación parcial
+
+**Estado: abierto.** La fuente obligatoria es el `index.html` original (SHA-256 `4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993`). El selector realmente usado es `dd-engine-v88` → `ddBossView` → `dd-world-24` → `resolveBossFrame`/`drawBoss`, no el `bossState` alternativo más antiguo. Fuentes y patrones individuales: [`evidence/escenas/FASE_COMBATE.md`](evidence/escenas/FASE_COMBATE.md).
+
+## Qué se comparó
+
+`tools/compare-boss-renderers.mjs` abre el original en Chromium; usa el **mismo objeto Image decodificado del original para ambos renderizadores**, no verifica la carga modular independiente. Dibuja sobre fondo idéntico de 512×512, posición, radio, anclaje, escala, orientación y tiempo iguales; sin cámara, sala ni motor de combate. Los aros que el wrapper original dibuja fuera de `DD_WORLD.drawBoss` se transcriben en el comparador. Son objetos de fixture **aislados**, no una partida ni inyección en juego. Siete casos: reposo, patrón de ataque, exposición/recuperación, destello de daño, fase berserk, congelación y derrota a 0,18 s; un solo instante por caso. No cubre preparación vs. ejecución real, movimiento, tiempos de transición, partículas de combate ni fases completas. Los dos PNG de daño por residente y los 70 resultados están en `evidence/escenas/fase-paridad-visual/{base-776f8db,despues}/`. `COMPARE_ASSERT_EXACT=1` comprueba píxeles en este navegador. Los resultados del después son iguales píxel a píxel en estos 70 fixtures, no una afirmación de paridad de juego.
+
+El antes es la build `776f8db`, con suavizado inicial desactivado como en el renderizador modular; después es `85f751e`, que lo habilita localmente como el original. Los números siguientes son **píxeles distintos en el fixture de daño**, no una puntuación global ni medida de distancia visual de la escena.
+
+| Residente | Recursos originales índices idle/attack/hit/death | Ataque elegido por wrapper | Píxeles daño antes → después | Estados modulares estables muestreados en `85f751e` | Clasificación |
+|---|---|---|---:|---|---|
+| ANDEN | 405/406/407/408 | ataque dedicado | 41755 → 0 | dano, fase-volley, fase-berserk, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| MAGNETA | 409/410/411/412 | ataque dedicado | 39352 → 0 | dano, fase-volley, fase-berserk, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| BUFE | 413/414/415/416 | ataque dedicado | 34703 → 0 | dano, reposo, fase-volley, ataque, fase-berserk, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| CAJERO | 417/418/419/420 | reposo transformado | 39353 → 0 | dano, preparacion, fase-volley, fase-berserk, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| POGO | 421/422/423/424 | ataque dedicado | 37805 → 0 | reposo, preparacion, ataque, dano, fase-volley, fase-berserk, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| OFICIANTE | 425/426/427/428 | reposo transformado | 40959 → 0 | dano, reposo, preparacion, fase-berserk, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| MATARIFE | 429/430/431/432 | reposo transformado | 38582 → 0 | reposo, preparacion, ataque, dano, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| IMITADOR | 433/434/435/436 | reposo transformado | 40144 → 0 | dano, reposo, preparacion, fase-volley, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| TRAIDOR | 437/438/439/440 | reposo transformado | 43447 → 0 | reposo, preparacion, ataque, dano, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+| NUCLEO | 441/442/443/444 | reposo transformado | 45155 → 0 | reposo, preparacion, ataque, dano, fase-volley, fase-berserk, derrota | Coincidencia en fixture aislado; escena/animación original comparable pendiente |
+
+## Auditoría de estados de la fuente
+
+| Estado | Fuente original y estado modular | Evidencia / limitación |
+|---|---|---|
+| Reposo | diez imágenes idle con anclajes R03_JEFES; respiración `sin(t*2.1+x*.01)*.009` y paso si velocidad suavizada >12; congelación suspende pose | Fixture de reposo igual; marcha continua y posición real del original sin pareja. |
+| Preparación | `pattern71` o barrido hace que el wrapper elija `attack`, incluso durante el aviso; señales de patrón aparte | Capturas reales cuando antes y después coinciden en la tabla; no prueban duración ni equivalencia temporal. |
+| Ataque | misma selección durante patrón; cuatro imágenes con anclaje/revisión compatible, seis hacen fallback a idle con `tilt=.07`, escala 1,045×0,965 y desplazamiento -2×altura/190 | Fixture estático igual; proyectiles y secuencia completa no sincronizados. |
+| Recuperación | `exposedT>0` fuera de ataque solicita hit, pero los diez hit carecen de anclaje/revisión compatibles y el wrapper vuelve al idle, con corrección procedural | Fixture aislado igual. Esto no significa que no existan los archivos hit. |
+| Impacto/daño | `hitFlash` 0,12 s, inclinación/deformación y silueta `#fff3dd` con máximo 0,36; no selecciona por sí solo `hit` en el wrapper final | Fixture de daño igual; partículas específicas de impacto y tiempos en combate original pendientes. |
+| Fase | halo rojo y tinte pulsantes si `berserk`; protecciones/exposición son aros; patrón de ataque depende del motor | Fixture de fase igual; thresholds, ataques y efectos de fase en juego no son equivalentes demostrados. |
+| Derrota | wrapper intenta imagen death, las diez no tienen anclaje/revisión compatibles; idle cae, destella y se desvanece durante 1 s | Un instante controlado igual. No demuestra secuencia completa, partículas ni transición original. |
+| Aparición y congelación | entrada 1,3 s, crecimiento y alfa; elipse de hielo; tres aros del suelo de entrada pertenecen a `ddBossFloorCues` | Hielo estático comparado; aros de entrada y temporización todavía sin pareja completa. |
+
+La muestra estable significa solo mismo rótulo leído antes y después de pedir una captura; no garantiza el instante visual exacto. Rótulos ausentes no demuestran ausencia de estado. Los JPEG de campañas se recomprimieron con pérdida a resolución original: no sirven para comparación por píxel. El fixture no compara sincronización de IA, cámara, geometría, señales, HUD general ni efectos. El feedback de dados y los aros de entrada originales siguen pendientes.
+
+## Escenarios y medallones — inspección modular y comparación pendiente
+
+Las diez capturas modulares naturales `evidence/escenas/fase-paridad-visual/residentes-85f751e/` se inspeccionaron individualmente a 1280×800. Los centros pueden estar tapados por actores o avisos. No hay una pareja original sincronizada del mismo encuentro, por lo que ninguna fila implica fidelidad de iluminación, escala, profundidad ni disposición.
+
+| Círculo / residente | Observación modular | Clasificación respecto al original |
+|---|---|---|
+| Limbo / ANDÉN | medallón azul y terciopelo; máquinas laterales | Comparación todavía no reproducible en jefe; escenas ordinarias históricas revelan diferencias importantes de HUD, geometría e iluminación. |
+| Lujuria / MAGNETA | pista magenta recortada, terciopelo y pilares | Comparación todavía no reproducible. |
+| Gula / BUFÉ | medallón naranja, avisos circulares; centro parcialmente cubierto | Comparación todavía no reproducible. |
+| Avaricia / CAJERO | medallón dorado y terciopelo | Comparación todavía no reproducible. |
+| Ira / POGO | medallón oscuro de anillos rojos; sin terciopelo visible | Comparación todavía no reproducible. |
+| Herejía / OFICIANTE | medallón violeta, terciopelo y zonas | Comparación todavía no reproducible. |
+| Violencia / MATARIFE | medallón verde, zonas parcialmente superpuestas | Comparación todavía no reproducible. |
+| Fraude / IMITADOR | medallón azul y violeta; figura y centro superpuestos | Comparación todavía no reproducible. |
+| Traición / TRAIDOR | medallón azul y rojo, zonas y planta | Comparación todavía no reproducible. |
+| Núcleo / NÚCLEO | tablero, mandala central y corona parcialmente cubiertos por el residente | Comparación todavía no reproducible. |
+
+Tras estas capturas se detectó una segunda barra genérica superpuesta a la propia barra del residente. `64b399a` elimina esa barra solo cuando el dibujo dedicado tuvo éxito; conserva la barra de reserva si falla. Las capturas `residentes-85f751e` son anteriores a esa corrección y se conservan como evidencia del defecto; las de la campaña posterior corresponden a `c07ab9c`.
+
+En `residentes-c07ab9c/anden.jpg`, tomado en la regresión posterior, se observa una sola barra de residente; el PNG original de esa captura se convirtió a JPEG de calidad 80. La campaña completa `campana-c07ab9c.log` terminó con victoria persistente y ciclo de hueco, salida 0. Ello no cubre los emparejamientos originales pendientes ni prueba por sí solo la transición de animaciones.
