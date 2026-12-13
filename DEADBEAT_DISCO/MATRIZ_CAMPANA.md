@@ -54,7 +54,7 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 | Residente NÚCLEO FINAL | Pendiente | dd-engine-v88: Ye/We, su, Th, sweeper | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
 | Enemigo dancer | Parcial | dd-engine-v88: iu, ou, eu, lu | Persecución y finta adaptadas; sin sectores ni turnos |
 | Enemigo sprinter | Parcial | dd-engine-v88: iu, ou, eu, lu | Stalk/windup/dash/recover y navegación adaptada |
-| Enemigo tank | Parcial | dd-engine-v88: iu, ou, eu, lu | Advance/windup/charge/recover y navegación adaptada |
+| Enemigo tank | Parcial | dd-engine-v88: iu, ou, eu, lu | Advance/windup/charge/recover, mitigación frontal y navegación adaptada |
 | Enemigo speaker | Parcial | dd-engine-v88: iu, ou, eu, lu | Kite, aviso y ráfaga de tres; sin sectores ni predicción |
 | Enemigo elite | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin multiplicadores ni variantes |
 | Enemigo mini | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin lógica específica |
@@ -197,6 +197,20 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 | Sinergia CIRCUITO PRISMÁTICO (prismCircuit) | Pendiente | dd-engine-v88: go.prismCircuit, mo | Datos extraídos, efecto no integrado |
 | Sinergia AGUJA VOLTAICA (voltNeedle) | Pendiente | dd-engine-v88: go.voltNeedle, mo | Datos extraídos, efecto no integrado |
 | Sinergia RITMO DE CRISTAL (crystalTempo) | Pendiente | dd-engine-v88: go.crystalTempo, mo | Datos extraídos, efecto no integrado |
+| Logro Verdugo de la pista: primer jefe derrotado (first_boss) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
+| Logro Superviviente: ronda 10 alcanzada (round10) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
+| Logro Reggaetón infernal: combo x5 alcanzado (combo5) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
+| Logro Masacre disco: 50 kills en una partida (kills50) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
+| Logro Set impecable: ronda superada sin recibir daño (perfect) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
+| Logro Leyenda de la pista: ronda 20 alcanzada (round20) | Pendiente | dd-engine-v88: Dl, Nl | Datos extraídos; desbloqueo original no integrado |
+| Modificador PISTA ACELERADA (accelerated) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
+| Modificador SANGRE EN LA PISTA (blood) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
+| Modificador FIESTA DE TANQUES (tank-party) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
+| Modificador FRENESÍ (frenzy) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
+| Modificador CAZA DE SPRINTERS (sprinters) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
+| Modificador CLUB DE ÉLITE (elite-club) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
+| Modificador PISTA CALIENTE (hot-floor) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
+| Modificador PISTA PEGAJOSA (sticky-floor) | Pendiente | dd-engine-v88: Ji, pu | Datos extraídos; activación y efectos no integrados |
 | Objeto damageUp | Pendiente | dd-engine-v88: mu.damageUp, yu, xu | Datos extraídos, efecto no integrado |
 | Objeto fireUp | Pendiente | dd-engine-v88: mu.fireUp, yu, xu | Datos extraídos, efecto no integrado |
 | Objeto speedUp | Pendiente | dd-engine-v88: mu.speedUp, yu, xu | Datos extraídos, efecto no integrado |

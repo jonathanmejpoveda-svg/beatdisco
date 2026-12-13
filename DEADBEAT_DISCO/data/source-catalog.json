@@ -22,7 +22,9 @@
       "mu",
       "Ao",
       "ei",
-      "ai"
+      "ai",
+      "Dl",
+      "Ji"
     ],
     "note": "Literales recuperados; las reglas que los transforman no están todas migradas."
   },
@@ -12454,5 +12456,97 @@
     "hunter": "REGLA · mientras vivan sus esbirros, el jefe se blinda. Rompe primero su escolta.",
     "pulse": "REGLA · sus anillos dejan minas de sonido y mientras vivan sus esbirros, se blinda. No te encierres.",
     "sweeper": "REGLA · barre la pista con un foco giratorio y se blinda con sus esbirros. Muévete o cállate."
-  }
+  },
+  "achievements": [
+    {
+      "id": "first_boss",
+      "label": "Verdugo de la pista: primer jefe derrotado"
+    },
+    {
+      "id": "round10",
+      "label": "Superviviente: ronda 10 alcanzada"
+    },
+    {
+      "id": "combo5",
+      "label": "Reggaetón infernal: combo x5 alcanzado"
+    },
+    {
+      "id": "kills50",
+      "label": "Masacre disco: 50 kills en una partida"
+    },
+    {
+      "id": "perfect",
+      "label": "Set impecable: ronda superada sin recibir daño"
+    },
+    {
+      "id": "round20",
+      "label": "Leyenda de la pista: ronda 20 alcanzada"
+    }
+  ],
+  "modifiers": [
+    {
+      "id": "accelerated",
+      "label": "PISTA ACELERADA",
+      "minRound": 3,
+      "speedMult": 1.14,
+      "playerSpeedMult": 1.05,
+      "raveDuration": 1,
+      "rewardMult": 1.15
+    },
+    {
+      "id": "blood",
+      "label": "SANGRE EN LA PISTA",
+      "minRound": 3,
+      "hypeMult": 1.5,
+      "rewardMult": 1.18
+    },
+    {
+      "id": "tank-party",
+      "label": "FIESTA DE TANQUES",
+      "minRound": 4,
+      "tankChance": 0.2,
+      "rewardMult": 1.32
+    },
+    {
+      "id": "frenzy",
+      "label": "FRENESÍ",
+      "minRound": 4,
+      "countMult": 1.2,
+      "spawnMult": 0.82,
+      "rewardMult": 1.24
+    },
+    {
+      "id": "sprinters",
+      "label": "CAZA DE SPRINTERS",
+      "minRound": 5,
+      "sprinterChance": 0.2,
+      "speedMult": 1.08,
+      "rewardMult": 1.25
+    },
+    {
+      "id": "elite-club",
+      "label": "CLUB DE ÉLITE",
+      "minRound": 7,
+      "eliteChance": 0.12,
+      "countMult": 1.08,
+      "rewardMult": 1.38
+    },
+    {
+      "id": "hot-floor",
+      "label": "PISTA CALIENTE",
+      "minRound": 3,
+      "hypeMult": 1.6,
+      "raveDuration": 1,
+      "rewardMult": 1.12
+    },
+    {
+      "id": "sticky-floor",
+      "label": "PISTA PEGAJOSA",
+      "minRound": 3,
+      "speedMult": 0.9,
+      "playerSpeedMult": 0.94,
+      "hypeMult": 1.2,
+      "rewardMult": 1.1
+    }
+  ]
 }
