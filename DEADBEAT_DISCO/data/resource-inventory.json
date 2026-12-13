@@ -4,15 +4,15 @@
   "offsetUnit": "UTF-16 code units",
   "definition": "unique embedded image/font records, not audio synthesis functions; duplicate hashes are reported, not removed",
   "counts": {
-    "found": 649,
-    "images": 647,
-    "fonts": 2,
-    "extracted": 649,
-    "integrity": 649,
-    "loaded": 97,
-    "integrated": 62,
-    "comparedPixels": 57,
-    "pendingIntegration": 587,
+    "found": 651,
+    "images": 648,
+    "fonts": 3,
+    "extracted": 651,
+    "integrity": 651,
+    "loaded": 100,
+    "integrated": 65,
+    "comparedPixels": 60,
+    "pendingIntegration": 586,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -16767,13 +16767,20 @@
       ],
       "visiblePixels": 25600,
       "extractedPath": "assets/extracted/all/477.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "vfx_impact_spark"
+      ],
+      "modularPaths": [
+        "assets/extracted/vfx_impact_spark.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-sprites.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
-      "visualPixelComparison": false,
+      "visualPixelComparison": true,
       "observedInGame": false,
       "functionalValidation": "not-established-by-inventory"
     },
@@ -16807,13 +16814,20 @@
       ],
       "visiblePixels": 5931,
       "extractedPath": "assets/extracted/all/478.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "vfx_impact_plasma"
+      ],
+      "modularPaths": [
+        "assets/extracted/vfx_impact_plasma.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-sprites.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
-      "visualPixelComparison": false,
+      "visualPixelComparison": true,
       "observedInGame": false,
       "functionalValidation": "not-established-by-inventory"
     },
@@ -16847,13 +16861,20 @@
       ],
       "visiblePixels": 59723,
       "extractedPath": "assets/extracted/all/479.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "vfx_explosion_inferno"
+      ],
+      "modularPaths": [
+        "assets/extracted/vfx_explosion_inferno.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-sprites.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
-      "visualPixelComparison": false,
+      "visualPixelComparison": true,
       "observedInGame": false,
       "functionalValidation": "not-established-by-inventory"
     },
@@ -22560,6 +22581,48 @@
       "extracted": true,
       "integrity": "bytes-source+chromium-fontface",
       "extractedPath": "assets/extracted/all/font-1.woff2",
+      "modularPaths": [],
+      "loaded": false,
+      "integrated": false,
+      "usage": [],
+      "visualPixelComparison": false,
+      "observedInGame": false,
+      "functionalValidation": "not-established-by-inventory"
+    },
+    {
+      "id": "additional:image/svg+xml:0",
+      "originalIdentifiers": [],
+      "sourceOffsetUTF16": 624721,
+      "format": "svg",
+      "bytes": 483,
+      "sha256": "fda6f7bacf0c5a12ad31aa441edf3fe93024fac689bfdb5e964a53f5ef3ec609",
+      "found": true,
+      "extracted": true,
+      "integrity": "bytes-source+chromium-decode",
+      "dimensions": [
+        150,
+        150
+      ],
+      "extractedPath": "assets/extracted/all/additional-0.svg",
+      "modularPaths": [],
+      "loaded": false,
+      "integrated": false,
+      "usage": [],
+      "visualPixelComparison": false,
+      "observedInGame": false,
+      "functionalValidation": "not-established-by-inventory"
+    },
+    {
+      "id": "additional:font/ttf:1",
+      "originalIdentifiers": [],
+      "sourceOffsetUTF16": 136737,
+      "format": "ttf",
+      "bytes": 79160,
+      "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5",
+      "found": true,
+      "extracted": true,
+      "integrity": "bytes-source+chromium-decode",
+      "extractedPath": "assets/extracted/all/additional-1.ttf",
       "modularPaths": [],
       "loaded": false,
       "integrated": false,

@@ -4537,6 +4537,20 @@
       "sha256": "04f54ff42ea2b8fc50b4259c29c60b1e05e606b769c2fb541c98624346c9767c"
     }
   ],
+  "additional": [
+    {
+      "file": "additional-0.svg",
+      "sha256": "fda6f7bacf0c5a12ad31aa441edf3fe93024fac689bfdb5e964a53f5ef3ec609",
+      "width": 150,
+      "height": 150,
+      "decoded": true
+    },
+    {
+      "file": "additional-1.ttf",
+      "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5",
+      "decoded": true
+    }
+  ],
   "comparisons": [
     {
       "id": "atlas_pixel_v5",
@@ -4936,6 +4950,27 @@
       "width": 128,
       "height": 96,
       "pixels": "4c03c1c9707383d49cd08e96cc34b44554a6e01634e851b25d28f105137c1f46"
+    },
+    {
+      "id": "vfx_impact_spark",
+      "index": 477,
+      "width": 160,
+      "height": 160,
+      "pixels": "300d3b48ad41d0afb51a5c72165f8806ca07953c660947cbace118d4e9c4efdf"
+    },
+    {
+      "id": "vfx_impact_plasma",
+      "index": 478,
+      "width": 160,
+      "height": 160,
+      "pixels": "0d2bf2ad9b8d0a7a46fab0679ea70480c55ac8f2debbb2b0c9a001159441aa43"
+    },
+    {
+      "id": "vfx_explosion_inferno",
+      "index": 479,
+      "width": 320,
+      "height": 320,
+      "pixels": "b63b2e195275f35d79f355e79a10537e0cd86128cfdbc35e723fb4637ebac3e6"
     }
   ]
 }
