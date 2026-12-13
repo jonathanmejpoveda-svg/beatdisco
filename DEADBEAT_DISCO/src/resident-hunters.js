@@ -8,7 +8,7 @@ import {Circle,Rect,circleCircle,circleRect} from './geometry.js';
 // a partial port: director modifiers, enemy variants, effects and source ic/rc
 // are still approximated by modular collision handling.
 export function createHunter(resident,round,id,x,y){
- if(!['magneta','cajero','bufe','oficiante'].includes(resident.id))throw Error('Residente no implementado: '+resident.id);
+ if(!['magneta','cajero','bufe','oficiante','pogo','matarife'].includes(resident.id))throw Error('Residente no implementado: '+resident.id);
  const b=createAnden(resident,round,id,x,y);
  Object.assign(b,{addsMax:resident.addCount,addsSpawned:0,addsAlive:0,addInterval:resident.addInterval,addTimer:resident.addInterval,noAdds:false,addSpeedMul:resident.addSpeed||1,addsDropCredits:resident.addsDropCredits||0,pendingAdds:[],round,zones:[],zonePattern:resident.zones||null,zoneNext72:0,finalPatternIndex:0});if(resident.variant==='pulse')b.phase='ranged';return b;
 }
@@ -24,7 +24,7 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
  // Kr warnings disappear if the boss dies; pending state belongs to the boss.
  for(let i=boss.pendingAdds.length-1;i>=0;i--){const p=boss.pendingAdds[i];p.t-=dt;if(p.t<=0){boss.pendingAdds.splice(i,1);enemies.push(makeAdd(boss,p));boss.addsAlive++}}
  const summon=(_boss,index)=>{const ok=queueResidentMinion(boss,index,player,{pending:boss.pendingAdds,enemyCount:enemies.length-1,enemyLimit:36,findOpen:(x,y,r)=>freePoint(room,x,y,r)});if(ok)boss.pendingAdds.at(-1).serial=boss.addsSpawned;return ok};
- updateAnden(boss,player,dt,room,definitions,p=>projectiles.push(p),projectiles.length,{summon});
+ updateAnden(boss,player,dt,room,definitions,p=>projectiles.push(p),projectiles.length,{summon,onSweep:()=>onHazard({type:'sweep'})});
  if(entering)return;
  boss.addTimer-=dt;if(boss.addsSpawned<boss.addsMax&&boss.addTimer<=0){boss.addTimer=boss.addInterval;summon(boss,boss.addsSpawned)}
  if(boss.zonePattern&&boss.waveT>boss.zoneNext72){const placed=placeResidentZones(boss,player,room);boss.zoneNext72=boss.waveT+(placed?boss.zonePattern.every:.9)}

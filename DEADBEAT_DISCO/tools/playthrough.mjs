@@ -57,12 +57,12 @@ for(const viewport of sizes){
    }
    await combat();log('speaker y acompañantes derrotados mediante entradas reales');
   }
-  if(process.env.PLAY_FULL==='1'||process.env.PLAY_HUNTERS==='1'||process.env.PLAY_PULSE==='1'){
-   const maxFloor=process.env.PLAY_PULSE==='1'?5:process.env.PLAY_HUNTERS==='1'?3:9;for(let floor=1;floor<=maxFloor;floor++){
+  if(process.env.PLAY_FULL==='1'||process.env.PLAY_HUNTERS==='1'||process.env.PLAY_PULSE==='1'||process.env.PLAY_SWEEP==='1'){
+   const maxFloor=process.env.PLAY_SWEEP==='1'?6:process.env.PLAY_PULSE==='1'?5:process.env.PLAY_HUNTERS==='1'?3:9;for(let floor=1;floor<=maxFloor;floor++){
     s=await state();assert.equal(s.location,'hub');assert.equal(s.unlocked,floor);log(`inicio círculo ${floor+1}`);
     await navigate({x:1250,y:1365},120);await press('e');await page.waitForFunction(()=>DD_OPENING.isActive());await sleep(600);await press('Space');await page.waitForFunction(()=>!DD_OPENING.isActive());s=await state();assert.equal(s.floor,floor);assert.equal(s.location,'campaign');
     const boss=s.graph.find(n=>n.kind===(floor===9?'core':'boss'));assert.ok(boss,`jefe ausente ${floor}`);
-    await travelTo(boss.key);s=await state();if((process.env.PLAY_HUNTERS==='1'||process.env.PLAY_PULSE==='1')&&[1,2,3,5].includes(floor)&&!(process.env.PLAY_HUNTERS==='1'&&floor===2)){const wanted=({1:'magneta',2:'bufe',3:'cajero',5:'oficiante'})[floor];assert.ok(s.enemies.some(e=>e.type==='resident'&&e.resident===wanted),`${wanted} no está conectado`);log(`encuentro ${wanted} original parcial, sin inyección`)}await combat();s=await state();assert.equal(s.enemies.length,0);await press('e');s=await state();
+    await travelTo(boss.key);s=await state();if((process.env.PLAY_HUNTERS==='1'||process.env.PLAY_PULSE==='1'||process.env.PLAY_SWEEP==='1')&&[1,2,3,4,5,6].includes(floor)&&!(process.env.PLAY_HUNTERS==='1'&&floor===2)){const wanted=({1:'magneta',2:'bufe',3:'cajero',4:'pogo',5:'oficiante',6:'matarife'})[floor];assert.ok(s.enemies.some(e=>e.type==='resident'&&e.resident===wanted),`${wanted} no está conectado`);log(`encuentro ${wanted} original parcial, sin inyección`)}await combat();s=await state();assert.equal(s.enemies.length,0);await press('e');s=await state();
     if(floor===9){assert.equal(s.finished,true);log('núcleo adaptado superado; victoria modular');await press('Escape');await page.reload({waitUntil:'networkidle'});await page.waitForFunction(()=>window.DEADBEAT?.game);await page.locator('#continue-game').click();assert.equal((await state()).finished,true);log('victoria conservada al recargar')}
     else {assert.equal(s.location,'hub');assert.equal(s.unlocked,floor+1);log(`círculo ${floor+1} superado; HUB desbloquea ${floor+2}`)}
    }

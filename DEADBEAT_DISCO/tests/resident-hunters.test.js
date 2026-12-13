@@ -20,3 +20,8 @@ for(const [id,floor,roomId,zoneType] of [['bufe',2,'r32','fire'],['oficiante',5,
   const g=new CampaignState(c,{floor});g.world.room=g.world.rooms.get(roomId);g.enterRoom();const b=g.enemies[0];b.entrance=0;b.attackTimer=999;b.addTimer=999;b.zoneNext72=999;b.exposedT=999;g.player.x=100;g.player.y=100;g.world.room.resolve(g.player);b.zones.push({type:zoneType,x:g.player.x,y:g.player.y,r:122,life:3.5,warn:0,t:0,state:'on',outT:0,dmgT:0,pulseT:0,zapHit:false});for(let i=0;i<12&&g.health===3;i++)g.update(.1,{});assert.equal(g.health,2);b.hp=0;g.update(.01,{});assert.equal(g.enemies.length,0);assert.equal(g.credits,130+110+35*floor);assert.equal(g.pickups.length,2);
  });
 }
+for(const [id,floor,roomId] of [['pogo',4,'r54'],['matarife',6,'r76']]){
+ test(`${id}: barrido anunciado, impacto, fases y derrota (simulación controlada)`,()=>{
+  const g=new CampaignState(c,{floor});g.world.room=g.world.rooms.get(roomId);g.enterRoom();const b=g.enemies[0],src=c.bosses.find(x=>x.id===id);assert.equal(b.resident,id);assert.equal(b.variant,'sweeper');assert.deepEqual(b.patterns72,src.patterns);b.entrance=0;b.phase='ranged';b.phaseTimer=0;b.attackTimer=99;b.addTimer=99;b.zoneNext72=999;g.player.x=b.x+200;g.player.y=b.y;g.update(.01,{});assert.equal(b.phase,'sweep');assert.ok(b.sweep);assert.ok(b.sweep.t<b.sweep.warn);const angle=b.sweep.a0;g.player.x=b.x+150*Math.cos(angle);g.player.y=b.y+150*Math.sin(angle);for(let i=0;i<11&&g.health===3;i++)g.update(.1,{});assert.equal(g.health,2);assert.equal(b.sweep.hitP,true);b.hp=b.maxHp*.34;g.update(.01,{});assert.equal(b.phase,'berserk');b.hp=0;g.update(.01,{});assert.equal(g.enemies.length,0);assert.equal(g.credits,130+110+35*floor);
+ });
+}
