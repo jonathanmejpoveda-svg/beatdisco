@@ -63,6 +63,13 @@ for(const [id,index] of [['hub_fox_crest_emblem',557],['hub_dj_shrine',593],['hu
  const {type,bytes,sha256}=decode(uri);const path=`assets/extracted/atlas_pixel_v5.${type}`;
  writeFileSync(resolve(root,path),bytes);manifest.assets.atlas_pixel_v5={path,index,sourceReference:'dd-engine-v88: d.atlas.src = window.__DD_IMAGES_R1[550]',availability:'embedded-image',sha256};
 }
+// Font used by the final original menu. Keep its bytes intact and avoid network fonts.
+{
+ const font=source.match(/data:font\/woff2;base64,([A-Za-z0-9+/]+={0,2})/);
+ if(!font)throw Error('Fuente Barlow Condensed ausente');const bytes=Buffer.from(font[1],'base64');
+ if(bytes.toString('ascii',0,4)!=='wOF2')throw Error('Fuente Barlow Condensed inválida');
+ writeFileSync(resolve(root,'assets/extracted/menu-barlow-condensed.woff2'),bytes);
+}
 // URLs referenced by dd-opening-24; resolve their portable indices without executing it.
 const openingPaths=['assets/cinematics/restart/opening/mc_01_station.jpg','assets/cinematics/restart/opening/op_03_dancefloor.jpg','assets/cinematics/restart/opening/mc_03_nine.jpg','assets/cinematics/restart/opening/mc_04_doors.jpg','assets/cinematics/restart/opening/op_01_vinyl.jpg','assets/cinematics/restart/opening/op_04b_smiles.jpg','assets/cinematics/restart/opening/op_04a_tempo_hand.jpg','assets/cinematics/restart/opening/op_05a_boots.jpg','assets/cinematics/restart/opening/mc_07_pit.jpg','assets/cinematics/restart/opening/op_hat.png','assets/cinematics/restart/character_master/protagonist_master_crop_hero.png','assets/cinematics/restart/character_master/protagonist_master_crop_arm_tattoos.png','assets/cinematics/restart/character_master/protagonist_master_crop_face.png','assets/characters/protagonist_master/fidelidad/pm_idle_fid_00.png','assets/characters/protagonist_master/descent/pm_descent_back.png','assets/logos/logo_deadbeat_graffiti.png'];
 const opening={};mkdirSync(resolve(root,'assets/extracted/opening'),{recursive:true});for(const original of openingPaths){const index=portable.get(original);if(index===undefined||!images.has(index))throw Error(`Recurso de apertura ausente: ${original}`);const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/opening/${index}.${type}`;writeFileSync(resolve(root,path),bytes);opening[original]={index,path,sha256}}

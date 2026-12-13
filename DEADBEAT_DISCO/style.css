@@ -12,3 +12,22 @@ a{color:#ff9ebf;text-underline-offset:3px}a:hover{color:white}
 
 /* Portada de la versión final del original; controles propios de la adaptación. */
 .main-menu{background-position:center;background-size:cover}.main-menu .overlay-content{width:min(440px,90%);text-shadow:0 2px 6px #07030d}.menu-logo{display:block;width:min(250px,70%);height:auto}.menu-title-accessible{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.main-menu .subtitle{color:#f3d9e7;font-weight:800;line-height:2;letter-spacing:.12em}.main-menu .menu-buttons button:first-child{background:#facc15;color:#160b18;border-color:#facc15}.main-menu .menu-buttons button:first-child span{color:#160b18}
+
+/* The source menu is viewport-filling; unsupported screens remain disabled. */
+@font-face{font-family:DDMenu;src:url('assets/extracted/menu-barlow-condensed.woff2') format('woff2');font-style:italic;font-weight:500 900;font-display:swap}
+.main-menu{position:fixed;z-index:1000;inset:0;align-items:center;background-position:center;background-size:cover;overflow:auto}
+.main-menu .overlay-content{width:min(370px,34vw);padding:0;margin-left:4vw;text-shadow:0 2px 6px #07030d}
+.main-menu .menu-logo{width:min(320px,100%);margin:0 auto 1vh}
+.main-menu .subtitle{text-align:center;color:#e2c3d5;font:800 clamp(11px,1.35vh,15px)/1.8 DDMenu,sans-serif;letter-spacing:.18em}
+.main-menu .subtitle span{font-size:clamp(15px,2.1vh,22px);letter-spacing:.02em;background:linear-gradient(90deg,#facc15,#ff2d7a 55%,#22d3ee);background-clip:text;color:transparent}
+.main-menu .menu-buttons{max-width:none;gap:3px;margin-top:1vh}
+.main-menu .menu-buttons button{display:block;width:100%;min-height:clamp(35px,6.5vh,57px);padding:1px 16px;border:0;border-left:3px solid #8d1746;background:linear-gradient(90deg,#170816e8,#17081644);font:italic 800 clamp(22px,4.4vh,38px)/1 DDMenu,'Arial Narrow',sans-serif;letter-spacing:0;color:#eee2dc}
+.main-menu .menu-buttons button:disabled{opacity:.52;cursor:not-allowed}
+.main-menu .menu-buttons button:first-child,.main-menu .menu-buttons button:not(:disabled):focus-visible,.main-menu .menu-buttons button:not(:disabled):hover{background:#facc15;color:#120911;border:0;outline:0;clip-path:polygon(0 4%,96% 4%,100% 14%,99% 50%,100% 88%,96% 96%,0 96%)}
+.main-menu .menu-buttons:focus-within button:first-child:not(:focus-visible):not(:hover){background:linear-gradient(90deg,#170816e8,#17081644);color:#eee2dc;border-left:3px solid #8d1746;clip-path:none}
+.menu-continue{display:block;margin:8px 0 0;background:#140a19d9;color:#f6d7e6;border:1px solid #a7446c;padding:5px 8px;font-size:10px;font-weight:800;cursor:pointer}.menu-continue:disabled{opacity:.4;cursor:not-allowed}
+.main-menu .audio-controls{margin-top:6px}.main-menu .legacy-link{display:inline-block;font-size:9px}
+.menu-footer{position:absolute;bottom:2vh;left:4vw;right:3vw;display:flex;justify-content:space-between;gap:12px;color:#dfccd8;font:italic 700 11px DDMenu,sans-serif;letter-spacing:.14em;pointer-events:none}
+@media(max-width:760px){.main-menu{background-position:78% center}.main-menu .overlay-content{width:min(76vw,340px);margin-left:5vw}.main-menu .menu-logo{width:min(250px,80%)}.menu-footer span:last-child{display:none}}
+@media(max-height:600px){.main-menu{align-items:flex-start}.main-menu .overlay-content{padding-top:8px;padding-bottom:40px}.main-menu .menu-logo{width:min(160px,65%)}.main-menu .subtitle{line-height:1.2;margin:2px}.main-menu .menu-buttons button{min-height:29px;font-size:22px}.menu-footer{position:fixed}}
+@media(prefers-reduced-motion:no-preference){.menu-logo{animation:dd-menu-appear .55s ease-out}@keyframes dd-menu-appear{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}}
