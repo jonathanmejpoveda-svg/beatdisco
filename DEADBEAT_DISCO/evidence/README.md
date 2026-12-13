@@ -18,3 +18,11 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 
 - `anden-proyectiles-mobile-f260c0c.log`: salida 0, viewport móvil con teclado/ratón; se observaron hasta nueve proyectiles de ANDÉN. `speaker-telemetria-escritorio-f260c0c.log` también termina el combate natural en r19, pero elimina al speaker antes de observar su ráfaga.
 - `speaker-rafaga-escritorio-2a24ead.log`: salida 0 en escritorio, observación real de preparación y proyectil de speaker, seguido de victoria; hasta tres proyectiles simultáneos. No usa inyección de estado.
+
+
+## Continuación de la solicitud de doce entidades
+
+- `residentes-and-speaker-desktop-8364f4a.log`: entradas reales sin escritura de estado; ANDÉN y speaker, incluido aviso y proyectil, seguidos de sus derrotas.
+- `residentes-and-mobile-8364f4a.log`: entradas reales con teclado/ratón en viewport móvil; ANDÉN y progreso persistido. No es un ensayo táctil.
+- Ambas pruebas usan la implementación de juego de `8364f4a`; el commit posterior `ae8fb9f` solo añade una prueba controlada. Los registros previos fallidos se conservan.
+- `residentes-and-speaker-desktop-59deee4.log`, `residentes-and-mobile-59deee4.log`: repetición exitosa sobre el juego con el multiplicador común conectado; se observaron nueve proyectiles del jefe en cada tamaño y ataque de speaker en escritorio. Ambos usan teclado/ratón y no inyectan estados.

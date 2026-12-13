@@ -35,6 +35,30 @@ Los patrones siguientes son los datos originales; fan, burst y ring están conec
 
 Los campos adicionales de cada residente (número y frecuencia de esbirros, zonas, escalada y regla) figuran en `data/source-catalog.json`. El listado de patrones no prueba que cada uno sea usado sin condiciones: la selección y los estados reales dependen del motor original.
 
+
+## Seguimiento solicitado de 12 entidades (fase actual)
+
+**Identificación:** el HTML define **nueve residentes de cámara** en `Ye` y el **NÚCLEO FINAL** en `We` (diez jefes en total). `dancer` y `speaker` son clases de enemigo de `iu`/`eu`, no residentes de cámara ni tienen una habitación de jefe propia. Se incluyen como las dos entidades adicionales solicitadas sin cambiar su identidad. Las habitaciones `r…` son claves del grafo modular; las ubicaciones fuente de cámara son 11, 22, …, 99 y 100 (`$e`, `aa`, `Xe`).
+
+Las columnas distinguen explícitamente las dimensiones pedidas. **Parcial** en pruebas o combate no significa que todos los criterios individuales estén aprobados; las simulaciones inyectan condiciones controladas y no sustituyen una partida real. Los nueve recorridos antiguos por perseguidores genéricos no validan a los nueve jefes originales.
+
+| Entidad / ubicación | Datos originales recuperados | Comportamiento implementado | Recursos integrados | Pruebas individuales aprobadas | Combate real validado | Paridad original |
+|---|---|---|---|---|---|---|
+| ANDÉN · I / r10 | Parcial: `Ye`, `su`, `sr`, `Th` | Parcial: sin esbirros, entrada, fases y patrones; faltan reglas de entorno/director | Parcial: pasos `boss0`, telegrafía aproximada; efectos/audio incompletos | Parcial: `anden.test.js`, condiciones controladas | Parcial: entradas reales, escritorio y viewport móvil | Pendiente |
+| MAGNETA · II / r21 | Parcial: `Ye`, `su`, `Sh`, `Th`; 4 esbirros, velocidad ×1,22 | Pendiente: perseguidor genérico anterior | Pendiente: `boss1` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| BUFÉ · III / r32 | Parcial: `Ye`, `su`, `du`, `Th`; fuego y 4 esbirros | Pendiente: perseguidor genérico anterior | Pendiente: `boss2` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| EL CAJERO · IV / r43 | Parcial: `Ye`, `su`, `Sh`, `Th`; 3 esbirros y 22 CR por esbirro | Pendiente: perseguidor genérico anterior | Pendiente: `boss3` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| EL POGO · V / r54 | Parcial: `Ye`, `su`, `sr`, `Th`; barrido y escalada | Pendiente: perseguidor genérico anterior | Pendiente: `boss4` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| EL OFICIANTE · VI / r65 | Parcial: `Ye`, `su`, `Sh`, `du`, `Th`; acólitos y electro | Pendiente: perseguidor genérico anterior | Pendiente: `boss5` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| EL MATARIFE · VII / r76 | Parcial: `Ye`, `su`, `du`, `sr`, `Th`; barrido, fuego y 5 esbirros | Pendiente: perseguidor genérico anterior | Pendiente: `boss6` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| EL IMITADOR · VIII / r87 | Parcial: `Ye`, `su`, `Sh`, `Th`; protección y escalada | Pendiente: perseguidor genérico anterior | Pendiente: `boss7` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| EL TRAIDOR · IX / r98 | Parcial: `Ye`, `su`, `du`, `sr`, `Th`; barrido, electro y escalada | Pendiente: perseguidor genérico anterior | Pendiente: `boss8` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| NÚCLEO FINAL · X / r99 | Parcial: `We`, `su`, `cu`, `du`, `Th`; tres fases | Pendiente: perseguidor genérico anterior | Pendiente: `boss_09_nucleofinal` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| DANCER · enemigo, sin cámara fija | Parcial: `iu`, `ou`, `eu` | Parcial: finta y persecución; faltan slots, sectores y separación | Parcial: `enemy_dancer_walk`; faltan estados/sonidos | Parcial: simulaciones de `enemy-ai.test.js` | Parcial: encuentro natural y derrota real; finta no verificada | Pendiente |
+| SPEAKER · enemigo, sin cámara fija | Parcial: `iu`, `ou`, `eu`, `Ud`, `Wd` | Parcial: kite, predicción, bloqueo y ráfaga; faltan director y sectores | Parcial: `enemy_drone_walk`/`windup`; efectos/sonidos incompletos | Parcial: predicción, presupuesto y cancelación aislados | Parcial: preparación, proyectiles y derrota real en r19 | Pendiente |
+
+`src/resident-minions.js` planifica avisos `Sh` en aislamiento para los diez jefes, pero **no está conectado al sistema de aparición de campaña**; la función común de reducción de daño sí está conectada, aunque actualmente ANDÉN no tiene esbirros. ANDÉN y speaker usan los valores de presupuesto por defecto de la fuente, pero el director dinámico y la selección automática de límites táctiles no están integrados. Las fórmulas y literales están en `data/source-catalog.json`; no se afirma que la auditoría de cada sonido, animación o efecto esté terminada.
+
 <!-- ENTIDADES_GENERADAS -->
 ## Matriz por entidad y sistema
 
@@ -55,7 +79,7 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 | Enemigo dancer | Parcial | dd-engine-v88: iu, ou, eu, lu | Persecución y finta adaptadas; sin sectores ni turnos |
 | Enemigo sprinter | Parcial | dd-engine-v88: iu, ou, eu, lu | Stalk/windup/dash/recover y navegación adaptada |
 | Enemigo tank | Parcial | dd-engine-v88: iu, ou, eu, lu | Advance/windup/charge/recover, mitigación frontal y navegación adaptada |
-| Enemigo speaker | Parcial | dd-engine-v88: iu, ou, eu, lu | Kite, aviso y ráfaga de tres; sin sectores ni predicción |
+| Enemigo speaker | Parcial | dd-engine-v88: iu, ou, eu, lu | Kite, predicción, aviso y ráfaga de tres; faltan sectores y director dinámico |
 | Enemigo elite | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin multiplicadores ni variantes |
 | Enemigo mini | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin lógica específica |
 | Enemigo guardian | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin aura original |
