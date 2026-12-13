@@ -58,3 +58,4 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 
 - `audio-controlado-senales.log`: prueba controlada adicional de señales `bossIn`/`bossPhase`, generadas por el test; no es un encuentro ni una escucha física. `smoke-actual-de2bed8.log` contiene smoke en dos viewports con estado simulado donde indica.
 - `campana-audio-bffef17.log`: salida 0 y victoria persistente sin escritura de estado; audio activado tras recarga, sin error de secuenciador registrado. Arrancó en `bffef17`, pero los archivos servidos cambiaron durante el recorrido: no representa una build fija. Hubo otras pruebas Chromium en paralelo.
+- `campana-fija-900752f.log`: campaña real sin escritura de estado sobre copia servida del commit `900752f`, salida 0 y victoria persistente. Audio reactivado tras recarga, sin error de secuenciador registrado; sin escucha física. No se generaron huecos.

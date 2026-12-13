@@ -209,3 +209,7 @@ La [repetición posterior en `1229002`](evidence/campana-director-repeticion-122
 - Verificación actual: **203/203** pruebas Node, `npm run check` y `git diff --check` aprobados. `smoke-actual-de2bed8.log` cubre dos viewports con estado simulado donde indica; no es partida real ni validación táctil. El HTML original mantiene SHA-256 `4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993`, idéntico al commit base.
 
 Pendientes prioritarios: portar el director reactivo y el planificador de escenario, integrar anuncios y creación segura de huecos, completar efectos y mezcla recuperables, ejecutar campañas repetidas sobre una build fija con audio y huecos, y validar recursos/memoria con pruebas prolongadas y hardware real. No se declara paridad ni finalización.
+
+### Repetición sobre código fijado
+
+Se sirvió una copia inmutable de `900752f` en el puerto 3020 y se ejecutó `tools/playthrough.mjs` de ese mismo commit: [`campana-fija-900752f.log`](evidence/campana-fija-900752f.log), salida 0, diez residentes y victoria persistente, con teclado/ratón y sin escritura de estado. Se reactivó audio después de recargar y no se registró error del secuenciador; esto no verifica escucha física ni mezcla. No hubo generación de huecos. El resultado sigue sin demostrar paridad ni ausencia de fugas, y los recorridos anteriores con derrotas se mantienen.
