@@ -54,7 +54,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -93,7 +93,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -132,7 +132,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -164,7 +164,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -196,7 +196,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -228,7 +228,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -260,7 +260,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -292,7 +292,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -324,7 +324,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -356,7 +356,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -388,7 +388,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -420,7 +420,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -452,7 +452,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -484,7 +484,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -516,7 +516,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -548,7 +548,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -580,7 +580,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -612,7 +612,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -644,7 +644,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -676,7 +676,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -708,7 +708,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -740,7 +740,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -772,7 +772,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -804,7 +804,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -836,7 +836,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -868,7 +868,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -900,7 +900,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -932,7 +932,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -964,7 +964,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -996,7 +996,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1028,7 +1028,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1060,7 +1060,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1092,7 +1092,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1124,7 +1124,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1156,7 +1156,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1188,7 +1188,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1220,7 +1220,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1252,7 +1252,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1284,7 +1284,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1316,7 +1316,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1348,7 +1348,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1380,7 +1380,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1412,7 +1412,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1444,7 +1444,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1476,7 +1476,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1508,7 +1508,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1540,7 +1540,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1572,7 +1572,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1604,7 +1604,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1636,7 +1636,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1668,7 +1668,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1700,7 +1700,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1732,7 +1732,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1764,7 +1764,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1796,7 +1796,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1828,7 +1828,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1860,7 +1860,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1892,7 +1892,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1924,7 +1924,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1962,7 +1962,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -1994,7 +1994,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2032,7 +2032,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2070,7 +2070,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2102,7 +2102,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2134,7 +2134,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2173,7 +2173,7 @@
         "assets/characters/protagonist_master/descent/pm_descent_back.png"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2212,7 +2212,7 @@
         "assets/characters/protagonist_master/fidelidad/pm_idle_fid_00.png"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2244,7 +2244,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2276,7 +2276,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2308,7 +2308,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2340,7 +2340,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2372,7 +2372,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2404,7 +2404,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2436,7 +2436,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2468,7 +2468,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2500,7 +2500,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2532,7 +2532,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2564,7 +2564,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2597,7 +2597,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2629,7 +2629,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2668,7 +2668,7 @@
         "assets/cinematics/restart/character_master/protagonist_master_crop_arm_tattoos.png"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2707,7 +2707,7 @@
         "assets/cinematics/restart/character_master/protagonist_master_crop_face.png"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2746,7 +2746,7 @@
         "assets/cinematics/restart/character_master/protagonist_master_crop_hero.png"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2785,7 +2785,7 @@
         "assets/cinematics/restart/opening/mc_01_station.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2824,7 +2824,7 @@
         "assets/cinematics/restart/opening/mc_03_nine.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2863,7 +2863,7 @@
         "assets/cinematics/restart/opening/mc_04_doors.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2902,7 +2902,7 @@
         "assets/cinematics/restart/opening/mc_07_pit.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2941,7 +2941,7 @@
         "assets/cinematics/restart/opening/op_01_vinyl.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -2980,7 +2980,7 @@
         "assets/cinematics/restart/opening/op_03_dancefloor.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3019,7 +3019,7 @@
         "assets/cinematics/restart/opening/op_04a_tempo_hand.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3058,7 +3058,7 @@
         "assets/cinematics/restart/opening/op_04b_smiles.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3097,7 +3097,7 @@
         "assets/cinematics/restart/opening/op_05a_boots.jpg"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3136,7 +3136,7 @@
         "assets/cinematics/restart/opening/op_hat.png"
       ],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3168,7 +3168,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3200,7 +3200,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3240,7 +3240,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3280,7 +3280,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3320,7 +3320,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3360,7 +3360,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3400,7 +3400,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3440,7 +3440,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3480,7 +3480,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3520,7 +3520,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3560,7 +3560,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3600,7 +3600,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3640,7 +3640,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3672,7 +3672,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3714,7 +3714,7 @@
         "assets/logos/logo_deadbeat_graffiti.png"
       ],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3746,7 +3746,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3778,7 +3778,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3810,7 +3810,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3842,7 +3842,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3874,7 +3874,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3906,7 +3906,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3938,7 +3938,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -3970,7 +3970,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4002,7 +4002,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4034,7 +4034,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4066,7 +4066,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4098,7 +4098,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4130,7 +4130,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4162,7 +4162,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4194,7 +4194,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4226,7 +4226,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4258,7 +4258,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4290,7 +4290,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4322,7 +4322,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4354,7 +4354,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4386,7 +4386,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4418,7 +4418,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4450,7 +4450,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4482,7 +4482,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4514,7 +4514,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4546,7 +4546,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4578,7 +4578,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4610,7 +4610,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4642,7 +4642,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4674,7 +4674,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4706,7 +4706,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4738,7 +4738,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4770,7 +4770,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4802,7 +4802,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4834,7 +4834,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4866,7 +4866,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4898,7 +4898,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4930,7 +4930,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4962,7 +4962,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -4994,7 +4994,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5026,7 +5026,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5058,7 +5058,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5090,7 +5090,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5122,7 +5122,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5154,7 +5154,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5186,7 +5186,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5218,7 +5218,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5250,7 +5250,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5282,7 +5282,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5314,7 +5314,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5346,7 +5346,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5378,7 +5378,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5408,7 +5408,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5438,7 +5438,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5468,7 +5468,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5498,7 +5498,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5528,7 +5528,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5558,7 +5558,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5588,7 +5588,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5618,7 +5618,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5648,7 +5648,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5678,7 +5678,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5708,7 +5708,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5738,7 +5738,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5768,7 +5768,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5798,7 +5798,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5828,7 +5828,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5858,7 +5858,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5888,7 +5888,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5918,7 +5918,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5948,7 +5948,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -5978,7 +5978,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6008,7 +6008,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6038,7 +6038,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6068,7 +6068,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6098,7 +6098,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6128,7 +6128,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6158,7 +6158,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6188,7 +6188,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6218,7 +6218,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6248,7 +6248,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6278,7 +6278,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6308,7 +6308,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6338,7 +6338,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6368,7 +6368,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6398,7 +6398,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6428,7 +6428,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6458,7 +6458,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6488,7 +6488,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6518,7 +6518,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6548,7 +6548,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6578,7 +6578,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6608,7 +6608,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6638,7 +6638,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6668,7 +6668,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6698,7 +6698,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6728,7 +6728,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6758,7 +6758,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6788,7 +6788,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6818,7 +6818,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6848,7 +6848,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6878,7 +6878,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6908,7 +6908,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6938,7 +6938,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6968,7 +6968,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -6998,7 +6998,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7028,7 +7028,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7058,7 +7058,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7088,7 +7088,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7118,7 +7118,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7148,7 +7148,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7178,7 +7178,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7208,7 +7208,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7238,7 +7238,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7268,7 +7268,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7298,7 +7298,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7328,7 +7328,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7358,7 +7358,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7388,7 +7388,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7418,7 +7418,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7448,7 +7448,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7478,7 +7478,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7508,7 +7508,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7538,7 +7538,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7568,7 +7568,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7598,7 +7598,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7628,7 +7628,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7658,7 +7658,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7688,7 +7688,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7718,7 +7718,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7748,7 +7748,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7778,7 +7778,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7808,7 +7808,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7838,7 +7838,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7868,7 +7868,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7898,7 +7898,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7928,7 +7928,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7958,7 +7958,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -7988,7 +7988,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8018,7 +8018,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8048,7 +8048,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8078,7 +8078,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8108,7 +8108,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8138,7 +8138,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8168,7 +8168,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8198,7 +8198,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8228,7 +8228,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8258,7 +8258,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8288,7 +8288,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8318,7 +8318,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8348,7 +8348,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8378,7 +8378,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8408,7 +8408,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8438,7 +8438,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8468,7 +8468,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8498,7 +8498,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8528,7 +8528,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8558,7 +8558,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8588,7 +8588,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8618,7 +8618,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8648,7 +8648,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8678,7 +8678,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8708,7 +8708,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8738,7 +8738,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8768,7 +8768,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8798,7 +8798,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8828,7 +8828,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8858,7 +8858,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8888,7 +8888,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8922,7 +8922,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8956,7 +8956,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -8986,7 +8986,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9016,7 +9016,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9046,7 +9046,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9076,7 +9076,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9106,7 +9106,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9136,7 +9136,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9166,7 +9166,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9196,7 +9196,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9226,7 +9226,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9256,7 +9256,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9286,7 +9286,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9316,7 +9316,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9346,7 +9346,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9376,7 +9376,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9406,7 +9406,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9436,7 +9436,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9466,7 +9466,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9496,7 +9496,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9526,7 +9526,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9556,7 +9556,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9586,7 +9586,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9616,7 +9616,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9646,7 +9646,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9676,7 +9676,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9706,7 +9706,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9736,7 +9736,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9766,7 +9766,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9796,7 +9796,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9826,7 +9826,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9856,7 +9856,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9886,7 +9886,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9916,7 +9916,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9946,7 +9946,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -9976,7 +9976,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10006,7 +10006,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10036,7 +10036,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10066,7 +10066,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10096,7 +10096,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10126,7 +10126,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10156,7 +10156,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10186,7 +10186,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10216,7 +10216,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10246,7 +10246,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10276,7 +10276,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10316,7 +10316,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10362,7 +10362,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10402,7 +10402,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10442,7 +10442,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10482,7 +10482,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10522,7 +10522,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10562,7 +10562,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10608,7 +10608,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10654,7 +10654,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10694,7 +10694,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10740,7 +10740,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10780,7 +10780,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10820,7 +10820,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10860,7 +10860,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10900,7 +10900,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10940,7 +10940,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -10980,7 +10980,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11020,7 +11020,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11060,7 +11060,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11100,7 +11100,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11140,7 +11140,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11180,7 +11180,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11220,7 +11220,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11260,7 +11260,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11300,7 +11300,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11340,7 +11340,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11380,7 +11380,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11420,7 +11420,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11460,7 +11460,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11500,7 +11500,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11540,7 +11540,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11580,7 +11580,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11620,7 +11620,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11660,7 +11660,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11700,7 +11700,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11740,7 +11740,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11780,7 +11780,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11820,7 +11820,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11860,7 +11860,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11900,7 +11900,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11940,7 +11940,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -11980,7 +11980,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12020,7 +12020,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12060,7 +12060,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12100,7 +12100,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12140,7 +12140,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12180,7 +12180,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12220,7 +12220,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12260,7 +12260,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12300,7 +12300,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12340,7 +12340,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12380,7 +12380,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12420,7 +12420,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12460,7 +12460,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12500,7 +12500,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12540,7 +12540,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12580,7 +12580,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12620,7 +12620,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12660,7 +12660,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12700,7 +12700,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12740,7 +12740,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12780,7 +12780,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12826,7 +12826,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12872,7 +12872,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12918,7 +12918,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -12958,7 +12958,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13004,7 +13004,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13050,7 +13050,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13096,7 +13096,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13136,7 +13136,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13182,7 +13182,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13222,7 +13222,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13266,7 +13266,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13310,7 +13310,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13356,7 +13356,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13402,7 +13402,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13446,7 +13446,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13486,7 +13486,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13526,7 +13526,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13566,7 +13566,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13606,7 +13606,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13646,7 +13646,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13693,7 +13693,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13740,7 +13740,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13784,7 +13784,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13828,7 +13828,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13875,7 +13875,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13922,7 +13922,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -13966,7 +13966,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14010,7 +14010,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14057,7 +14057,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14104,7 +14104,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14148,7 +14148,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14192,7 +14192,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14239,7 +14239,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14283,7 +14283,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14327,7 +14327,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14371,7 +14371,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14418,7 +14418,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14465,7 +14465,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14509,7 +14509,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14553,7 +14553,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14600,7 +14600,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14644,7 +14644,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14688,7 +14688,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14732,7 +14732,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14779,7 +14779,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14823,7 +14823,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14867,7 +14867,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14911,7 +14911,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -14958,7 +14958,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15002,7 +15002,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15046,7 +15046,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15090,7 +15090,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15137,7 +15137,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15181,7 +15181,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15225,7 +15225,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15269,7 +15269,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15316,7 +15316,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15360,7 +15360,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15404,7 +15404,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15448,7 +15448,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15495,7 +15495,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15542,7 +15542,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15582,7 +15582,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15622,7 +15622,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15662,7 +15662,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15702,7 +15702,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15742,7 +15742,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15782,7 +15782,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15822,7 +15822,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15862,7 +15862,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15902,7 +15902,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15942,7 +15942,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -15982,7 +15982,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16022,7 +16022,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16062,7 +16062,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16102,7 +16102,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16142,7 +16142,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16182,7 +16182,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16222,7 +16222,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16262,7 +16262,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16309,7 +16309,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16339,7 +16339,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16386,7 +16386,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16426,7 +16426,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16466,7 +16466,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16506,7 +16506,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16546,7 +16546,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16586,7 +16586,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16626,7 +16626,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16666,7 +16666,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16706,7 +16706,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16746,7 +16746,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16793,7 +16793,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16840,7 +16840,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16887,7 +16887,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16927,7 +16927,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -16967,7 +16967,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17007,7 +17007,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17047,7 +17047,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17087,7 +17087,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17127,7 +17127,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17167,7 +17167,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17207,7 +17207,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17247,7 +17247,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17287,7 +17287,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17327,7 +17327,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17367,7 +17367,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17407,7 +17407,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17447,7 +17447,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17487,7 +17487,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17527,7 +17527,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17567,7 +17567,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17607,7 +17607,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17647,7 +17647,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17687,7 +17687,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17727,7 +17727,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17767,7 +17767,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17807,7 +17807,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17847,7 +17847,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17887,7 +17887,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17927,7 +17927,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -17967,7 +17967,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18007,7 +18007,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18047,7 +18047,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18087,7 +18087,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18127,7 +18127,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18167,7 +18167,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18207,7 +18207,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18247,7 +18247,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18277,7 +18277,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18317,7 +18317,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18357,7 +18357,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18397,7 +18397,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18437,7 +18437,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18477,7 +18477,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18517,7 +18517,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18557,7 +18557,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18597,7 +18597,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18637,7 +18637,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18677,7 +18677,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18717,7 +18717,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18757,7 +18757,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18797,7 +18797,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18837,7 +18837,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18877,7 +18877,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18924,7 +18924,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -18964,7 +18964,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19004,7 +19004,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19044,7 +19044,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19084,7 +19084,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19130,7 +19130,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19170,7 +19170,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19216,7 +19216,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19256,7 +19256,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19302,7 +19302,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19342,7 +19342,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19388,7 +19388,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19428,7 +19428,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19474,7 +19474,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19514,7 +19514,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19560,7 +19560,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19590,7 +19590,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19620,7 +19620,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19650,7 +19650,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19680,7 +19680,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19716,7 +19716,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19746,7 +19746,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19776,7 +19776,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19806,7 +19806,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19836,7 +19836,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19866,7 +19866,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19896,7 +19896,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19926,7 +19926,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19956,7 +19956,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -19986,7 +19986,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20016,7 +20016,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20046,7 +20046,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20076,7 +20076,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20106,7 +20106,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20136,7 +20136,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20166,7 +20166,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20196,7 +20196,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20226,7 +20226,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20256,7 +20256,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20286,7 +20286,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20316,7 +20316,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20346,7 +20346,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20376,7 +20376,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20406,7 +20406,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20436,7 +20436,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20466,7 +20466,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20496,7 +20496,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20526,7 +20526,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20556,7 +20556,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20586,7 +20586,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20616,7 +20616,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20646,7 +20646,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20676,7 +20676,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20706,7 +20706,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20736,7 +20736,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20766,7 +20766,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20796,7 +20796,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20826,7 +20826,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20856,7 +20856,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20886,7 +20886,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20916,7 +20916,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20946,7 +20946,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -20976,7 +20976,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21006,7 +21006,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21036,7 +21036,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21066,7 +21066,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21096,7 +21096,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21126,7 +21126,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21156,7 +21156,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21186,7 +21186,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21216,7 +21216,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21246,7 +21246,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21276,7 +21276,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21306,7 +21306,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21336,7 +21336,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21366,7 +21366,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21396,7 +21396,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21426,7 +21426,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21456,7 +21456,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21486,7 +21486,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21516,7 +21516,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21546,7 +21546,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21576,7 +21576,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21606,7 +21606,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21636,7 +21636,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21666,7 +21666,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21696,7 +21696,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21726,7 +21726,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21756,7 +21756,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21792,7 +21792,7 @@
       ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21822,7 +21822,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21852,7 +21852,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21882,7 +21882,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21912,7 +21912,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21942,7 +21942,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -21972,7 +21972,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22002,7 +22002,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22032,7 +22032,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22062,7 +22062,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22092,7 +22092,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22122,7 +22122,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22152,7 +22152,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22182,7 +22182,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22212,7 +22212,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22242,7 +22242,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22272,7 +22272,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22302,7 +22302,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22332,7 +22332,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22362,7 +22362,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22392,7 +22392,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22422,7 +22422,7 @@
       "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22445,7 +22445,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22468,7 +22468,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22491,7 +22491,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22514,7 +22514,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22537,7 +22537,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22560,7 +22560,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22579,7 +22579,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22598,7 +22598,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22622,7 +22622,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22642,7 +22642,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22666,7 +22666,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22690,7 +22690,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     },
     {
@@ -22714,7 +22714,7 @@
       "integrated": false,
       "usage": [],
       "visualPixelComparison": false,
-      "observedInGame": false,
+      "observedInGame": null,
       "functionalValidation": "not-established-by-inventory"
     }
   ],
