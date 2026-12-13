@@ -28,7 +28,7 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
  if(entering)return;
  boss.addTimer-=dt;if(boss.addsSpawned<boss.addsMax&&boss.addTimer<=0){boss.addTimer=boss.addInterval;summon(boss,boss.addsSpawned)}
  if(boss.final&&boss.finalStage>=2){boss.finalPatternTimer-=dt;if(boss.finalPatternTimer<=0){boss.zonePattern={type:boss.finalStage===2?'elec':'fire'};const placed=placeResidentZones(boss,player,room);boss.finalPatternTimer=placed?(boss.finalStage===2?6.6:5.35):.55}}else if(!boss.final&&boss.zonePattern&&boss.waveT>boss.zoneNext72){const placed=placeResidentZones(boss,player,room);boss.zoneNext72=boss.waveT+(placed?boss.zonePattern.every:.9)}
- updateResidentZones(boss.zones,player,dt,onHazard);
+ updateResidentZones(boss.zones,player,dt,onHazard,enemies);
 }
 
 // du / jc zone timings and damage cadence. Safe positions are approximated
@@ -36,10 +36,19 @@ export function updateHunter(boss,player,dt,room,definitions,projectiles,enemies
 export function placeResidentZones(boss,player,room){
  const type=boss.zonePattern.type,r=type==='elec'?126:122,limit=type==='elec'?2:3,remaining=Math.max(0,limit-boss.zones.length),chosen=[];
  for(let i=0;i<12&&chosen.length<remaining;i++){const a=.73*(boss.finalPatternIndex||0)+(boss.finalStage===3?.38:0)+i*Math.PI/6,d=250+i%3*42,p=freePoint(room,player.x+Math.cos(a)*d,player.y+Math.sin(a)*d,r+55);if(!p||Math.hypot(p.x-player.x,p.y-player.y)<r+72||boss.zones.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<r+z.r+35)||chosen.some(z=>Math.hypot(p.x-z.x,p.y-z.y)<2*r+45))continue;chosen.push(p)}
- for(const p of chosen)boss.zones.push({type,x:p.x,y:p.y,r,life:type==='elec'?3.35:3.55,warn:type==='elec'?1.7:1.45,t:0,state:'warn',outT:0,dmgT:0,pulseT:0,zapHit:false});
+ for(const p of chosen)boss.zones.push({type,x:p.x,y:p.y,r,life:type==='elec'?3.35:3.55,warn:type==='elec'?1.7:1.45,t:0,state:'warn',outT:0,dmgT:0,pulseT:0,zapHit:false,enT:0});
  if(chosen.length)boss.finalPatternIndex++;return chosen.length>0;
 }
-export function updateResidentZones(zones,player,dt,onHazard){
- for(let i=zones.length-1;i>=0;i--){const z=zones[i];z.t+=dt;if(z.state==='warn'){if(z.t>=z.warn){z.state='on';z.t=0}continue}if(z.state==='out'){z.outT-=dt;if(z.outT<=0)zones.splice(i,1);continue}if(z.t>=z.life){z.state='out';z.outT=.4;continue}const inside=Math.hypot(player.x-z.x,player.y-z.y)<=z.r;if(z.type==='elec'){z.pulseT+=dt;if(z.pulseT>=1.6){z.pulseT-=1.6;z.zapHit=false}if(inside&&z.pulseT>=.9&&!z.zapHit){z.zapHit=true;onHazard(z)}}else if(inside){z.dmgT+=dt;if(z.dmgT>=.8){z.dmgT=0;onHazard(z)}}else z.dmgT=Math.max(0,z.dmgT-dt);
+// jc/ae2 damages Ta, not sr. Base enemy HP uses the modular x23 scale.
+// Only the elemental defenses of unmodified ordinary enemies are present;
+// variant86 and the full status/guardian systems are not yet ported.
+export function zoneEnemyMultiplier(enemy,type,enemies){
+ const machine=!enemy.bossAdd&&!enemy.guardian&&!enemy.mini&&enemy.type==='speaker';
+ const guarded=!enemy.mini&&!enemy.guardian&&enemies.some(g=>g!==enemy&&g.guardian&&Math.hypot(g.x-enemy.x,g.y-enemy.y)<=(g.guardRadius||180));
+ return (type==='elec'&&machine?.6:1)*(guarded?.62:1);
+}
+export function updateResidentZones(zones,player,dt,onHazard,enemies=[]){
+ for(let i=zones.length-1;i>=0;i--){const z=zones[i];z.t+=dt;if(z.state==='warn'){if(z.t>=z.warn){z.state='on';z.t=0;z.enT=0;z.dmgT=0;z.pulseT=0;z.zapHit=false}continue}if(z.state==='out'){z.outT-=dt;if(z.outT<=0)zones.splice(i,1);continue}if(z.t>=z.life){z.state='out';z.outT=.4;continue}const inside=Math.hypot(player.x-z.x,player.y-z.y)<=z.r;if(z.type==='elec'){z.pulseT+=dt;if(z.pulseT>=1.6){z.pulseT-=1.6;z.zapHit=false}if(inside&&z.pulseT>=.9&&!z.zapHit){z.zapHit=true;onHazard(z)}}else if(inside){z.dmgT+=dt;if(z.dmgT>=.8){z.dmgT=0;onHazard(z)}}else z.dmgT=Math.max(0,z.dmgT-dt);
+  if(z.type==='fire'||z.type==='elec'&&z.pulseT>=.9){z.enT=(z.enT||0)+dt;const cadence=z.type==='elec'?1.6:.5;if(z.enT>=cadence){z.enT=0;for(const enemy of enemies){if(enemy.type==='resident'||enemy.hp<=0||Math.hypot(enemy.x-z.x,enemy.y-z.y)>z.r+enemy.r)continue;enemy.hp-=(z.type==='elec'?2:1)*23*zoneEnemyMultiplier(enemy,z.type,enemies)}}}
  }
 }
