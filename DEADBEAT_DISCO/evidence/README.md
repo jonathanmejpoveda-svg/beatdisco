@@ -8,3 +8,13 @@ Chromium headless 158.0.8127.0, Node 22.22.3, servidor local del proyecto, `play
 - `derrota-desktop-48e850b.log`: `PLAY_DEFEAT=1`, salida 0; derrota real, recarga y reinicio.
 
 No se realizó una partida completa con eventos táctiles; la prueba táctil de menú y descenso es independiente (`tools/touch-smoke.mjs`). El smoke anterior `browser-smoke.mjs` sí inyecta estados y es independiente de estos registros.
+
+## Fase de IA y residentes
+
+- `anden-derrota-bot-primero.log`: primer intento de ANDÉN parcial con bot casi inmóvil; salida 1 por derrota real. Ocurrió antes de integrar dancer/speaker y se conserva como fallo.
+- `anden-escritorio-7fdb3a4.log`, `anden-mobile-7fdb3a4.log`: salida 0, primer círculo con ANDÉN parcial, versión de juego con mitigación de tanque; teclado/ratón en ambos viewports.
+- `speaker-error-seguimiento.log`: intento fallido por continuar navegando hacia la posición anterior de un corazón ya recogido; no fue una victoria. `speaker-escritorio-6e811ca.log`: repetición exitosa con entrada real hasta el speaker de r19; antes del cambio de mitigación de tanque.
+- `derrota-dancer-7fdb3a4.log`: salida 0, muerte natural, recarga y reinicio, con IA parcial de dancer.
+
+- `anden-proyectiles-mobile-f260c0c.log`: salida 0, viewport móvil con teclado/ratón; se observaron hasta nueve proyectiles de ANDÉN. `speaker-telemetria-escritorio-f260c0c.log` también termina el combate natural en r19, pero elimina al speaker antes de observar su ráfaga.
+- `speaker-rafaga-escritorio-2a24ead.log`: salida 0 en escritorio, observación real de preparación y proyectil de speaker, seguido de victoria; hasta tres proyectiles simultáneos. No usa inyección de estado.

@@ -1,0 +1,56 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] combate r2: dancer, sprinter, dancer
+[1280x800] daño observado: 3 → 2, audio de daño emitido
+[1280x800] sala r2 despejada; vida 2, créditos 54; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r2 → r5
+[1280x800] combate r5: dancer, dancer, dancer
+[1280x800] sala r5 despejada; vida 2, créditos 108; estados observados: dancer:dance
+[1280x800] puerta r5 → r7
+[1280x800] combate r7: dancer, dancer, dancer
+[1280x800] sala r7 despejada; vida 2, créditos 162; estados observados: dancer:dance
+[1280x800] puerta r7 → r9
+[1280x800] combate r9: dancer, sprinter, dancer
+[1280x800] sala r9 despejada; vida 2, créditos 216; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r9 → r7
+[1280x800] puerta r7 → r5
+[1280x800] puerta r5 → r2
+[1280x800] puerta r2 → r0
+[1280x800] puerta r0 → r1
+[1280x800] combate r1: dancer, dancer, dancer
+[1280x800] sala r1 despejada; vida 2, créditos 270; estados observados: dancer:dance
+[1280x800] puerta r1 → r3
+[1280x800] combate r3: tank, sprinter, dancer
+[1280x800] sala r3 despejada; vida 2, créditos 324; estados observados: tank:advance, sprinter:stalk, dancer:dance
+[1280x800] puerta r3 → r1
+[1280x800] puerta r1 → r0
+[1280x800] puerta r0 → r2
+[1280x800] puerta r2 → r5
+[1280x800] puerta r5 → r7
+[1280x800] puerta r7 → s0
+[1280x800] compra real MP-40 324 → 64
+[1280x800] puerta s0 → r7
+[1280x800] puerta r7 → r9
+[1280x800] puerta r9 → r10
+[1280x800] combate r10: resident
+[1280x800] sala r10 despejada; vida 2, créditos 304; estados observados: resident:chase, resident:fan, resident:ranged, resident:volley, resident:burst, resident:berserk
+[1280x800] corazón recogido: vida 3, escudo 0
+[1280x800] bono de créditos recogido: 404
+[1280x800] residente derrotado; regreso a HUB y círculo II desbloqueado
+[1280x800] recarga conserva progreso e inventario
+[1280x800] puerta r11 → r12
+[1280x800] combate r12: dancer, dancer, dancer
+[1280x800] sala r12 despejada; vida 3, créditos 458; estados observados: dancer:dance
+[1280x800] puerta r12 → r14
+[1280x800] combate r14: tank, dancer, dancer
+[1280x800] sala r14 despejada; vida 3, créditos 512; estados observados: tank:advance, dancer:dance
+[1280x800] puerta r14 → r19
+[1280x800] speaker observado en sala real r19
+[1280x800] combate r19: tank, speaker, tank
+[1280x800] sala r19 despejada; vida 3, créditos 566; estados observados: tank:advance, speaker:kite
+[1280x800] speaker y acompañantes derrotados mediante entradas reales
+[1280x800] ÉXITO sin escritura de estado de juego

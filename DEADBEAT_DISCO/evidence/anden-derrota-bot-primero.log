@@ -1,0 +1,48 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] combate r2: adapted, sprinter, adapted
+[1280x800] daño observado: 3 → 2, audio de daño emitido
+[1280x800] sala r2 despejada; vida 2, créditos 54; estados observados: sprinter:stalk
+[1280x800] puerta r2 → r5
+[1280x800] combate r5: adapted, adapted, adapted
+[1280x800] sala r5 despejada; vida 2, créditos 108; estados observados: persecución
+[1280x800] puerta r5 → r7
+[1280x800] combate r7: adapted, adapted, adapted
+[1280x800] sala r7 despejada; vida 2, créditos 162; estados observados: persecución
+[1280x800] puerta r7 → r9
+[1280x800] combate r9: adapted, sprinter, adapted
+[1280x800] sala r9 despejada; vida 2, créditos 216; estados observados: sprinter:stalk
+[1280x800] puerta r9 → r7
+[1280x800] puerta r7 → r5
+[1280x800] puerta r5 → r2
+[1280x800] puerta r2 → r0
+[1280x800] puerta r0 → r1
+[1280x800] combate r1: adapted, adapted, adapted
+[1280x800] sala r1 despejada; vida 2, créditos 270; estados observados: persecución
+[1280x800] puerta r1 → r3
+[1280x800] combate r3: tank, sprinter, adapted
+[1280x800] sala r3 despejada; vida 2, créditos 324; estados observados: tank:advance, sprinter:stalk
+[1280x800] puerta r3 → r1
+[1280x800] puerta r1 → r0
+[1280x800] puerta r0 → r2
+[1280x800] puerta r2 → r5
+[1280x800] puerta r5 → r7
+[1280x800] puerta r7 → s0
+[1280x800] compra real MP-40 324 → 64
+[1280x800] puerta s0 → r7
+[1280x800] puerta r7 → r9
+[1280x800] puerta r9 → r10
+[1280x800] combate r10: resident
+file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:22
+ async function combat({takeDamage=false}={}){let s=await state();if(!s.enemies.length)return s;log(`combate ${s.room}: ${s.enemies.map(e=>e.type).join(', ')}`);const initialHealth=s.health,initialAudio=s.audio,seenStates=new Set(),deadline=Date.now()+55000;let lastProgress=Date.now(),previous=s.enemies.length,stalled=0;while(Date.now()<deadline){s=await state();if(s.dead)throw Error('Derrota durante combate '+JSON.stringify(s));for(const e of s.enemies)if(e.st)seenStates.add(e.type+':'+e.st);if(!s.enemies.length){await setKeys([]);log(`sala ${s.room} despejada; vida ${s.health}, créditos ${s.credits}; estados observados: ${[...seenStates].join(', ')||'persecución'}`);return s}if(s.enemies.length!==previous){previous=s.enemies.length;lastProgress=Date.now()}const nearest=[...s.enemies].sort((a,b)=>Math.hypot(a.x-s.player.x,a.y-s.player.y)-Math.hypot(b.x-s.player.x,b.y-s.player.y))[0];const dist=Math.hypot(nearest.x-s.player.x,nearest.y-s.player.y);if(takeDamage&&s.health===initialHealth){if(dist>150)await navigate({x:nearest.x,y:nearest.y},100,{timeout:8000,roomExpected:s.room});else {await setKeys([]);await sleep(160)}continue}if(takeDamage){assert.ok(s.audio>initialAudio,'sin audio de daño');log(`daño observado: ${initialHealth} → ${s.health}, audio de daño emitido`);takeDamage=false}
+                                                                                                                                                                                                                                                                                                                                                                                             ^
+
+Error: Derrota durante combate {"room":"r10","location":"campaign","floor":0,"health":0,"shield":0,"dead":true,"credits":64,"defeated":18,"unlocked":0,"finished":false,"weaponIds":["m1911","mp40"],"player":{"x":795.8686605077722,"y":829.2333530367589},"pickups":[],"enemies":[{"id":"0:r10:0","x":761.7423830632641,"y":663.1222034574146,"hp":1597.5,"type":"resident"}],"doors":[{"to":"r9","side":"south","x":790.9090135445306,"y":1019.1999999999999,"nx":0,"ny":-1}],"message":"Has caído · recarga la página para reiniciar","time":100.24590000000978,"shopOpen":false,"audio":122,"graph":[{"key":"r0","kind":"start","links":["r2","r1"]},{"key":"r1","kind":"combat","links":["r0","r3","r6"]},{"key":"r2","kind":"combat","links":["r0","r5","r4"]},{"key":"r3","kind":"combat","links":["r1","r8"]},{"key":"r4","kind":"treasure","links":["r2"]},{"key":"r5","kind":"combat","links":["r2","r7"]},{"key":"r6","kind":"combat","links":["r1","r8"]},{"key":"r7","kind":"combat","links":["r5","r9","s0"]},{"key":"r8","kind":"combat","links":["r3","r6"]},{"key":"r9","kind":"combat","links":["r7","r10"]},{"key":"r10","kind":"boss","links":["r9"]},{"key":"s0","kind":"shop","links":["r7"]}]}
+    at combat (file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:22:382)
+    at async file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:43:73
+
+Node.js v22.22.3

@@ -1,8 +1,8 @@
 # Matriz de contenido y paridad de campaña
 
-Inspección del HTML suministrado `../index.html` (SHA-256 en `data/source-catalog.json`) y de las ramas locales/remotas disponibles: el único origen remoto publicado es `main` en `22d4708`. No se presume que el índice siguiente agote todos los secretos, condiciones o recursos. **Recuperado** significa dato o código extraído; **integrado** no significa que las reglas completas estén portadas. Fuentes principales: `dd-engine-v88`, `dd-world-24`, `dd-cine-24`, `dd-opening-24` y `dd-cover-audio-24`. La build intacta permanece en `/legacy`.
+Inspección del HTML suministrado `../index.html` (SHA-256 en `data/source-catalog.json`) y de las ramas locales/remotas disponibles: el único origen remoto publicado es `main` en `22d4708`. No se presume que el índice siguiente agote todos los secretos, condiciones o recursos. **Extraído** identifica datos localizados sin atribuirles funcionamiento; las clasificaciones por entidad más abajo distinguen código conectado, parcial, adaptado y pendiente. La mera extracción no se marca como recuperación funcional. Fuentes principales: `dd-engine-v88`, `dd-world-24`, `dd-cine-24`, `dd-opening-24` y `dd-cover-audio-24`. La build intacta permanece en `/legacy`.
 
-| Área | Recuperado del original | Estado de integración modular | Pendiente / diferencia |
+| Área | Fuente y datos extraídos | Estado de integración modular | Pendiente / diferencia |
 |---|---|---|---|
 | Círculos, niveles y salas | `sa` define nueve círculos de 11 niveles y el núcleo de nivel 100; `Co` contiene 100 descriptores distintos. `Zl` define 10 temas musicales. | 100 descriptores y generador de grafo v8.6; nueve plantas de 11 salas más tienda y un núcleo de una sala; datos de círculo/tema asociados a cada sala. | No es una reproducción completa de las reglas por sala, decorado, encuentros, eventos ni orden operativo del original; la tienda y el grafo no equivalen a 100 niveles adicionales. |
 | Residentes / jefes | `Ye`, `We`, `ei`, `ai` y `Ao`: diez residentes, tres variantes base y cinco patrones de ataque con sus parámetros. | ANDÉN usa estadísticas, fases y patrones parcialmente portados; los otros nueve conservan un perseguidor genérico, marcado como **combate adaptado**. | ANDÉN aún omite sistemas originales; no están implementados los jefes restantes, sus escudos, esbirros, zonas o núcleo. El perseguidor no representa esos combates. |
@@ -18,7 +18,7 @@ Inspección del HTML suministrado `../index.html` (SHA-256 en `data/source-catal
 
 ## Identidad específica de cada cámara en la fuente
 
-Los patrones siguientes son los datos originales; solo fan, burst y ring están conectados parcialmente a ANDÉN. El resto no está integrado. Se listan para impedir confundir el jefe genérico con el residente correspondiente.
+Los patrones siguientes son los datos originales; fan, burst y ring están conectados parcialmente a ANDÉN, y spiral también en berserk según la regla general de Th. Summon no está integrado. Se listan para impedir confundir el jefe genérico con el residente correspondiente.
 
 | Círculo / niveles | Residente original | Variante | Patrones declarados | BPM de tema |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 
 | Entidad | Estado | Referencia original | Límites / implementación |
 |---|---|---|---|
-| Residente ANDÉN | Parcial | dd-engine-v88: Ye/su, Th, hunter | `src/anden.js`: stats base, entrada, movimientos parciales y patrones fan/burst/ring; sin paridad completa |
+| Residente ANDÉN | Parcial | dd-engine-v88: Ye/su, Th, hunter | `src/anden.js`: stats base, entrada, movimientos parciales y fan/burst/ring y spiral en berserk; sin paridad completa |
 | Residente MAGNETA | Pendiente | dd-engine-v88: Ye/su, Th, hunter | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
 | Residente BUFÉ | Pendiente | dd-engine-v88: Ye/su, Th, pulse | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
 | Residente EL CAJERO | Pendiente | dd-engine-v88: Ye/su, Th, hunter | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
@@ -59,10 +59,10 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 | Enemigo elite | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin multiplicadores ni variantes |
 | Enemigo mini | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin lógica específica |
 | Enemigo guardian | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin aura original |
-| Patrón fan | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado solo a ANDÉN; entorno y presupuesto aproximados |
-| Patrón ring | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado solo a ANDÉN; entorno y presupuesto aproximados |
-| Patrón spiral | Pendiente | dd-engine-v88: Ao, wh, Th, vh, Sh | Probado en aislamiento, no conectado a un residente correspondiente |
-| Patrón burst | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado solo a ANDÉN; entorno y presupuesto aproximados |
+| Patrón fan | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
+| Patrón ring | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
+| Patrón spiral | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
+| Patrón burst | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
 | Patrón summon | Pendiente | dd-engine-v88: Ao, wh, Th, vh, Sh | Probado en aislamiento, no conectado a un residente correspondiente |
 | Arma M1911 (m1911) | Parcial | dd-engine-v88: ja.m1911, wd; daño 46, cadencia 3.5, coste 0 | Disparo modular y compra parcial; faltan rasgos y normalización completos |
 | Arma MP-40 (mp40) | Parcial | dd-engine-v88: ja.mp40, wd; daño 29, cadencia 9, coste 260 | Disparo modular y compra parcial; faltan rasgos y normalización completos |

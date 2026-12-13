@@ -1,0 +1,49 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] combate r2: dancer, sprinter, dancer
+[1280x800] daño observado: 3 → 2, audio de daño emitido
+[1280x800] sala r2 despejada; vida 2, créditos 54; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r2 → r5
+[1280x800] combate r5: dancer, dancer, dancer
+[1280x800] sala r5 despejada; vida 2, créditos 108; estados observados: dancer:dance
+[1280x800] puerta r5 → r7
+[1280x800] combate r7: dancer, dancer, dancer
+[1280x800] sala r7 despejada; vida 2, créditos 162; estados observados: dancer:dance
+[1280x800] puerta r7 → r9
+[1280x800] combate r9: dancer, sprinter, dancer
+[1280x800] sala r9 despejada; vida 2, créditos 216; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r9 → r7
+[1280x800] puerta r7 → r5
+[1280x800] puerta r5 → r2
+[1280x800] puerta r2 → r0
+[1280x800] puerta r0 → r1
+[1280x800] combate r1: dancer, dancer, dancer
+[1280x800] sala r1 despejada; vida 2, créditos 270; estados observados: dancer:dance
+[1280x800] puerta r1 → r3
+[1280x800] combate r3: tank, sprinter, dancer
+[1280x800] sala r3 despejada; vida 2, créditos 324; estados observados: tank:advance, sprinter:stalk, dancer:dance
+[1280x800] puerta r3 → r1
+[1280x800] puerta r1 → r0
+[1280x800] puerta r0 → r2
+[1280x800] puerta r2 → r5
+[1280x800] puerta r5 → r7
+[1280x800] puerta r7 → s0
+[1280x800] compra real MP-40 324 → 64
+[1280x800] puerta s0 → r7
+[1280x800] puerta r7 → r9
+[1280x800] puerta r9 → r10
+[1280x800] combate r10: resident
+[1280x800] sala r10 despejada; vida 2, créditos 304; estados observados: resident:chase, resident:fan, resident:ranged, resident:volley, resident:burst, resident:berserk
+file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:19
+ async function navigate(target,radius=40,{fire=false,timeout=25000,roomExpected=null,allowDeath=false}={}){const deadline=Date.now()+timeout;let lastRoom=null,stuck=0,prev=null,route=[];while(Date.now()<deadline){const s=await state();if(s.dead){if(allowDeath){await setKeys([]);return s}throw Error('Derrota al navegar '+JSON.stringify(s))}if(roomExpected&&s.room!==roomExpected){await setKeys([]);return s}if(Math.hypot(s.player.x-target.x,s.player.y-target.y)<=radius){await setKeys(fire?['Space']:[]);return s}if(s.room!==lastRoom||!grid||gridId!==s.room){grid=await makeGrid();gridId=s.room;lastRoom=s.room;route=[]}if(prev&&Math.hypot(s.player.x-prev.x,s.player.y-prev.y)<2)stuck++;else stuck=0;prev=s.player;route=plan(s.player,target);if(!route.length)throw Error(`Sin ruta en ${s.room} ${JSON.stringify({player:s.player,target})}`);const wp=route[Math.min(route.length-1,1)],dx=wp.x-s.player.x,dy=wp.y-s.player.y,list=[];if(Math.abs(dx)>9)list.push(dx>0?right:left);if(Math.abs(dy)>9)list.push(dy>0?down:up);if(fire)list.push('Space');if(!list.length)route.shift();await setKeys(list);await sleep(160)}await setKeys([]);throw Error(`Tiempo agotado navegando a ${JSON.stringify(target)} estado=${JSON.stringify(await state())}`)}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+
+Error: Tiempo agotado navegando a {"type":"heart","x":1022.9230622816195,"y":411.58155952187997} estado={"room":"r10","location":"campaign","floor":0,"health":3,"shield":0,"dead":false,"credits":304,"defeated":19,"unlocked":0,"finished":false,"weaponIds":["m1911","mp40"],"player":{"x":1044.350739108895,"y":408.2191291100275},"hostiles":[],"pickups":[],"enemies":[],"doors":[{"to":"r9","side":"south","x":790.9090135445306,"y":1019.1999999999999,"nx":0,"ny":-1}],"message":"¡+1 VIDA!","time":138.27790000001758,"shopOpen":false,"audio":194,"graph":[{"key":"r0","kind":"start","links":["r2","r1"]},{"key":"r1","kind":"combat","links":["r0","r3","r6"]},{"key":"r2","kind":"combat","links":["r0","r5","r4"]},{"key":"r3","kind":"combat","links":["r1","r8"]},{"key":"r4","kind":"treasure","links":["r2"]},{"key":"r5","kind":"combat","links":["r2","r7"]},{"key":"r6","kind":"combat","links":["r1","r8"]},{"key":"r7","kind":"combat","links":["r5","r9","s0"]},{"key":"r8","kind":"combat","links":["r3","r6"]},{"key":"r9","kind":"combat","links":["r7","r10"]},{"key":"r10","kind":"boss","links":["r9"]},{"key":"s0","kind":"shop","links":["r7"]}]}
+    at navigate (file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:19:1137)
+    at async file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:50:158
+
+Node.js v22.22.3
