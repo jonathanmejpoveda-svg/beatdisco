@@ -17,3 +17,14 @@ test('anuncio se cancela al limpiar o entrar jefe; respeta cooldown',()=>{const 
 test('jugador se detiene ante hueco activo y puede cruzar el mismo sitio al desaparecer',()=>{const g=new GameState({start:'a',rooms:[{id:'a',width:900,height:700,doors:[],props:[],spawn:{x:200,y:350}}]}),room=g.world.room;room.gaps.push({x:350,y:350,hw:50,hh:80,state:'on'});for(let i=0;i<20;i++)g.update(.1,{right:true});assert.ok(g.player.x<=282);assert.equal(room.inGap(g.player.x,g.player.y,g.player.r+1),null);room.gaps[0].state='out';for(let i=0;i<20;i++)g.update(.1,{right:true});assert.ok(g.player.x>400)});
 test('commit reintenta cuatro veces si jugador entra en hueco activo y cancela al quinto',()=>{const room=new Room({id:'a',width:1600,height:1200,props:[],doors:[]}),p={x:800,y:600,r:18},stage=createGapDirector();assert.ok(requestStageGap(stage,room,p,{time:10,roundTime:10,random:()=>.35}));room.gaps.push({x:p.x,y:p.y,hw:30,hh:30,state:'on'});assert.equal(updateGapDirector(stage,room,p,1.15),'retry');for(let i=0;i<3;i++)assert.equal(updateGapDirector(stage,room,p,.22),'retry');assert.equal(stage.pending.tries,4);assert.equal(updateGapDirector(stage,room,p,.22),'cancelled');assert.equal(stage.pending,null);assert.equal(room.gaps.length,1)});
 test('camino junto a hueco activo sigue transitable y no desaparece hasta agotar vida',()=>{const game=new GameState({start:'a',rooms:[{id:'a',width:900,height:700,doors:[],props:[],spawn:{x:200,y:230}}]}),room=game.world.room;room.gaps.push({x:350,y:350,hw:50,hh:80,state:'on',t:0,life:7});for(let i=0;i<20;i++)game.update(.1,{right:true});assert.ok(game.player.x>400);assert.equal(room.inGap(game.player.x,game.player.y,game.player.r),null);updateStageGaps(room.gaps,6.9);assert.equal(room.gaps[0].state,'on');updateStageGaps(room.gaps,.11);assert.equal(room.gaps[0].state,'out')});
+
+test('al activarse un hueco bajo el jugador se expulsa con la geometría circular de K2 (controlado)',()=>{
+ const room=new Room({id:'a',width:900,height:700,doors:[],props:[]});
+ const player={x:350,y:350,r:18};room.gaps.push({x:350,y:350,hw:50,hh:80,state:'warn',t:2.19,warn:2.2,life:7});
+ updateStageGaps(room.gaps,.02);assert.equal(room.gaps[0].state,'on');
+ assert.equal(resolvePlayerStageGaps(room,player),true);assert.equal(room.inGap(player.x,player.y,player.r+1),null);
+});
+test('la limpieza por muerte elimina huecos en todas sus fases y cancela anuncio (controlado)',async()=>{
+ const {clearStageGapsOnDeath}=await import('../src/stage-gaps.js');const room={gaps:[{state:'warn'},{state:'on'},{state:'out'}]},stage={pending:{}};
+ clearStageGapsOnDeath(stage,room);assert.equal(stage.pending,null);assert.equal(room.gaps.length,0);
+});
