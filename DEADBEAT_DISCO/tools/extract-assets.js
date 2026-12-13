@@ -37,6 +37,13 @@ for(const [id,ref,index] of [['boss_nucleo_attack_0','bosses/boss_09_nucleofinal
  if(!lookupSource.includes(`"${ref}":window.__DD_IMAGES_R1[${index}]`))throw Error(`Referencia original ausente: ${ref}`);const uri=images.get(index);if(!uri)throw Error(`Recurso final ausente: ${ref}`);
  const {type,bytes,sha256}=decode(uri),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:ref,availability:'embedded-image',sha256};
 }
+// The final menu wrapper selects this image directly, not menu_main_backdrop.
+{
+ const index=636,id='menu_final_backdrop';
+ if(!lookupSource.includes('function menuBackdropSrc(){return window.__DD_IMAGES_R1[636]}'))throw Error('Selector final de menú ausente');
+ const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;
+ writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:'dd-ui-24: menuBackdropSrc()',availability:'embedded-image',sha256};
+}
 // dd-ui-24 __DDM_GET_V5 maps the source stage pit to image 619.
 {
  const id='stage_abyssal_pit_trap',index=619;
@@ -56,7 +63,7 @@ const openingPaths=['assets/cinematics/restart/opening/mc_01_station.jpg','asset
 const opening={};mkdirSync(resolve(root,'assets/extracted/opening'),{recursive:true});for(const original of openingPaths){const index=portable.get(original);if(index===undefined||!images.has(index))throw Error(`Recurso de apertura ausente: ${original}`);const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/opening/${index}.${type}`;writeFileSync(resolve(root,path),bytes);opening[original]={index,path,sha256}}
 writeFileSync(resolve(root,'data/opening-assets.json'),JSON.stringify(opening,null,2)+'\n');
 writeFileSync(resolve(root,'data/assets.json'),JSON.stringify(manifest,null,2)+'\n');
-console.log(`Extraídos ${Object.keys(manifest.assets).length}/${ids.length+4} recursos identificados; ${images.size} entradas indexadas disponibles.`);
+console.log(`Extraídos ${Object.keys(manifest.assets).length}/${ids.length+5} recursos identificados; ${images.size} entradas indexadas disponibles.`);
 if(process.argv.includes('--all')){
  const out=resolve(root,'assets/extracted/all');mkdirSync(out,{recursive:true});const index={};
  for(const [i,uri] of images){const {type,bytes,sha256}=decode(uri);const filename=`${i}.${type}`;writeFileSync(resolve(out,filename),bytes);index[i]={file:filename,sha256,portableAliases:[...portable].filter(([,v])=>v===i).map(([k])=>k)}}

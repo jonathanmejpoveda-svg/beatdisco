@@ -3886,6 +3886,7 @@
         "logo_deadbeat_graffiti"
       ],
       "modularUsage": [
+        "src/main.js",
         "src/opening-original.js",
         "tools/server.js"
       ],
@@ -10595,10 +10596,8 @@
       "modularIds": [
         "menu_main_backdrop"
       ],
-      "modularUsage": [
-        "src/main.js"
-      ],
-      "integrated": true,
+      "modularUsage": [],
+      "integrated": false,
       "observedInGame": null,
       "mapped": false,
       "unresolved": true
@@ -23870,9 +23869,13 @@
       "condition": "fondo de menú principal y transición principal",
       "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "menu_final_backdrop"
+      ],
+      "modularUsage": [
+        "src/main.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
       "mapped": true,
       "unresolved": false

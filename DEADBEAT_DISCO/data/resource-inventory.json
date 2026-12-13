@@ -9,7 +9,7 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 102,
+    "loaded": 103,
     "integrated": 71,
     "comparedPixels": 60,
     "pendingIntegration": 583,
@@ -3719,6 +3719,7 @@
       "loaded": true,
       "integrated": true,
       "usage": [
+        "src/main.js",
         "src/opening-original.js",
         "tools/server.js"
       ],
@@ -10368,10 +10369,8 @@
         "assets/extracted/menu_main_backdrop.webp"
       ],
       "loaded": true,
-      "integrated": true,
-      "usage": [
-        "src/main.js"
-      ],
+      "integrated": false,
+      "usage": [],
       "sourceOpeningReferences": [],
       "visualPixelComparison": true,
       "observedInGame": null,
@@ -22307,11 +22306,17 @@
       ],
       "visiblePixels": 1056768,
       "extractedPath": "assets/extracted/all/636.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "menu_final_backdrop"
+      ],
+      "modularPaths": [
+        "assets/extracted/menu_final_backdrop.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/main.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,

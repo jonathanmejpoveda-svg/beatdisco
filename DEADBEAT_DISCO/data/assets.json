@@ -734,6 +734,13 @@
       "availability": "embedded-image",
       "sha256": "ad09d4489c26dcaca81478c1e0ff28ff02c7ce642cd9b59b2b33bee76a8640b3"
     },
+    "menu_final_backdrop": {
+      "path": "assets/extracted/menu_final_backdrop.webp",
+      "index": 636,
+      "sourceReference": "dd-ui-24: menuBackdropSrc()",
+      "availability": "embedded-image",
+      "sha256": "9c055e18a593fd6dc96b074a3be121001fe3f28a4d0596e5d9ed5dc4415d077d"
+    },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",
       "index": 619,
