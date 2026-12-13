@@ -45,9 +45,9 @@ export function proposeStageGap(room,player,{zoneCount=0,pickups=[],turrets=[],r
 // Adapted gap-only portion of jc/D2, R2 and the pending commit. The source
 // scheduler owns many other arena events and checks laser/cone hazards too.
 export function createGapDirector(){return {pending:null,lastSpatial:-99,nextId:1,lastResult:null}}
-export function requestStageGap(stage,room,player,{time,roundTime,boss=false,active=true,zoneCount=0,pickups=[],turrets=[],random=Math.random}={}){
+export function requestStageGap(stage,room,player,{time,roundTime,boss=false,active=true,zoneCount=0,pickups=[],turrets=[],random=Math.random,warnMul=1}={}){
  if(!active||boss||stage.pending||roundTime<6||time-stage.lastSpatial<9)return false;
- const gap=proposeStageGap(room,player,{zoneCount,pickups,turrets,random});if(!gap)return false;
+ const gap=proposeStageGap(room,player,{zoneCount,pickups,turrets,random,warnMul});if(!gap)return false;
  stage.pending={gap,t:1.15,tries:0};stage.lastSpatial=time;stage.lastResult='announced';return true;
 }
 export function updateGapDirector(stage,room,player,dt,{dead=false,active=true,boss=false}={}){
@@ -55,4 +55,19 @@ export function updateGapDirector(stage,room,player,dt,{dead=false,active=true,b
  const invalid=activeStageGap(room.gaps,player.x,player.y,player.r+4)?'jugador dentro':validateStageGap(room,player,p.gap,{revalidate:true}).reason;
  if(invalid){p.tries++;if(p.tries>4||dead){stage.pending=null;stage.lastResult=invalid;return 'cancelled'}p.t=.22;return 'retry'}
  const gap=p.gap;gap.id=`GAP-${stage.nextId++}`;gap.state='warn';gap.t=0;gap.outT=0;room.gaps.push(gap);stage.pending=null;stage.lastResult='committed';return 'committed';
+}
+
+// Partial port of dd-engine-v88 Tf/FA circle rule: IRA requests a gap once
+// per eligible combat room, with a bounded retry. Other circle rules, source
+// transitions and enemy-wave counters are not yet represented by this port.
+export function updateIraGapRule(stage,room,player,{floor,roundInCircle,time,active,boss,zoneCount=0,pickups=[],request=requestStageGap}={}){
+ if(floor!==4||!active||boss)return null;
+ const rule=stage.circleRule||(stage.circleRule={status:'waiting',attempts:0,nextTry:0});
+ if(rule.status!=='waiting'||time<rule.nextTry)return null;
+ const threshold=roundInCircle===0?6.25:roundInCircle<5?8.25:7.25;
+ if(time<threshold)return null;
+ if(stage.pending||room.gaps.length||zoneCount){rule.nextTry=time+.7;return 'waiting';}
+ if(rule.attempts>=7){rule.status='skipped-no-safe-placement';return 'skipped';}
+ const accepted=request(stage,room,player,{time,roundTime:time,boss,active,zoneCount,pickups,warnMul:1.3});
+ rule.attempts++;if(accepted){rule.status='announced';return 'announced'}rule.nextTry=time+1.1;if(rule.attempts>=7)rule.status='skipped-no-safe-placement';return 'retry';
 }
