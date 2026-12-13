@@ -2,36 +2,55 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {dirname,resolve} from 'node:path';
+import {createHash} from 'node:crypto';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const source=readFileSync(resolve(root,'../index.html'),'utf8');
 const images=new Map();
-for(const m of source.matchAll(/window\.__DD_IMAGES_R1\[(\d+)\]\s*=\s*\[\s*"(data:image\/(?:png|jpeg|webp);base64,[A-Za-z0-9+/=]+)"/g)) images.set(+m[1],m[2]);
+// Values are arrays of Base64 string chunks followed by .join(''), not single strings.
+const assignment=/window\.__DD_IMAGES_R1\[(\d+)\]\s*=\s*\[([\s\S]*?)\]\.join\(\s*['"]{2}\s*\)/g;
+for(const m of source.matchAll(assignment)){
+ const chunks=[...m[2].matchAll(/"([^"\r\n]*)"/g)].map(x=>x[1]);
+ const residue=m[2].replace(/"[^"\r\n]*"/g,'').replace(/[\s,]/g,'');
+ if(!chunks.length||residue)throw Error(`Asignación de imagen ${m[1]} no admitida`);
+ const uri=chunks.join('');if(!/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(uri))throw Error(`URI inválido en imagen ${m[1]}`);
+ if(images.has(+m[1]))throw Error(`Índice de imagen duplicado ${m[1]}`);images.set(+m[1],uri);
+}
+if(images.size!==641)throw Error(`Índices esperados 641, encontrados ${images.size}`);
+function decode(uri){const [,type,data]=uri.match(/^data:image\/(png|jpeg|webp);base64,([A-Za-z0-9+/]+={0,2})$/)||[];if(!type)throw Error('URI de imagen inválido');const bytes=Buffer.from(data,'base64');if(bytes.toString('base64')!==data)throw Error('Base64 truncado o incorrecto');
+ if(type==='webp'&&(bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WEBP'||bytes.readUInt32LE(4)+8!==bytes.length))throw Error('WebP truncado o inválido');
+ if(type==='png'&&(!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||bytes.toString('ascii',bytes.length-8,bytes.length-4)!=='IEND'))throw Error('PNG truncado o inválido');
+ if(type==='jpeg'&&(bytes[0]!==255||bytes[1]!==216||bytes.at(-2)!==255||bytes.at(-1)!==217))throw Error('JPEG truncado o inválido');
+ return {type,bytes,sha256:createHash('sha256').update(bytes).digest('hex')};}
 const portable=new Map();
-const block=source.match(/window\.__DD_PORTABLE_MAP=\{([\s\S]*?)\};/);
+const lookupSource=source.replace(/\\\r?\n/g,'');
+const block=lookupSource.match(/window\.__DD_PORTABLE_MAP=\{([\s\S]*?)\};/);
 if(!block) throw Error('Mapa de recursos portable no encontrado');
 for(const m of block[1].matchAll(/"([^"]+)":window\.__DD_IMAGES_R1\[(\d+)\]/g)) portable.set(m[1],+m[2]);
-const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','npc_bartender_hub'];
+const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein','wall_panel_gothic_niche','wall_panel_neon_crown','wall_pillar_obsidian','player_idle_00','player_walk_00','player_walk_01','npc_bartender_hub','menu_main_backdrop','logo_deadbeat_graffiti','enemy_dancer_walk','enemy_dancer_attack','enemy_dancer_death'];
 const manifest={source:'../index.html',assets:{}}; mkdirSync(resolve(root,'assets/extracted'),{recursive:true});
 for(const id of ids){
  const escaped=id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
- const m=source.match(new RegExp('"'+escaped+'":\\{"id":"'+escaped+'"[\\s\\S]*?"src":(window\\.__DD_IMAGES_R1\\[(\\d+)\\]|window\\.__DD_PORTABLE_MAP\\["([^"]+)"\\])'));
- if(!m){console.warn('Sin entrada de manifiesto:',id);continue}
+ const m=lookupSource.match(new RegExp('"'+escaped+'":\\{"id":"'+escaped+'"[\\s\\S]*?"src":(window\\.__DD_IMAGES_R1\\[(\\d+)\\]|window\\.__DD_PORTABLE_MAP\\["([^"]+)"\\])'));
+ if(!m)throw Error(`Sin entrada de manifiesto: ${id}`);
  const index=m[2]!==undefined?+m[2]:portable.get(m[3]); const uri=images.get(index);
- if(!uri){console.warn('Sin imagen para:',id,index);continue}
- const [,type,data]=uri.match(/^data:image\/(png|jpeg|webp);base64,(.*)$/); const path=`assets/extracted/${id}.${type}`;
- writeFileSync(resolve(root,path),Buffer.from(data,'base64')); manifest.assets[id]={path,index,sourceReference:m[1],availability:id.startsWith('floor_')?'transparent-placeholder':'embedded-image'};
+ if(!uri)throw Error(`Sin imagen para ${id} (${index})`);
+ const {type,bytes,sha256}=decode(uri); const path=`assets/extracted/${id}.${type}`;
+ writeFileSync(resolve(root,path),bytes); manifest.assets[id]={path,index,sourceReference:m[1],availability:'embedded-image',sha256};
 }
 // d.atlas.src in dd-engine-v88 references indexed image 550. It includes the
-// reconstructed pixel atlas used by that build, including non-transparent floor tiles.
+// reconstructed pixel atlas used by that build.
 {
  const index=550, uri=images.get(index); if(!uri)throw Error('Atlas pixel 550 ausente');
- const [,type,data]=uri.match(/^data:image\/(png|jpeg|webp);base64,(.*)$/);const path=`assets/extracted/atlas_pixel_v5.${type}`;
- writeFileSync(resolve(root,path),Buffer.from(data,'base64'));manifest.assets.atlas_pixel_v5={path,index,sourceReference:'dd-engine-v88: d.atlas.src = window.__DD_IMAGES_R1[550]',availability:'embedded-image'};
+ const {type,bytes,sha256}=decode(uri);const path=`assets/extracted/atlas_pixel_v5.${type}`;
+ writeFileSync(resolve(root,path),bytes);manifest.assets.atlas_pixel_v5={path,index,sourceReference:'dd-engine-v88: d.atlas.src = window.__DD_IMAGES_R1[550]',availability:'embedded-image',sha256};
 }
 writeFileSync(resolve(root,'data/assets.json'),JSON.stringify(manifest,null,2)+'\n');
 console.log(`Extraídos ${Object.keys(manifest.assets).length}/${ids.length+1} recursos identificados; ${images.size} entradas indexadas disponibles.`);
 if(process.argv.includes('--all')){
  const out=resolve(root,'assets/extracted/all');mkdirSync(out,{recursive:true});const index={};
- for(const [i,uri] of images){const [,type,bytes]=uri.match(/^data:image\/(png|jpeg|webp);base64,(.*)$/);const filename=`${i}.${type}`;writeFileSync(resolve(out,filename),Buffer.from(bytes,'base64'));index[i]={file:filename,portableAliases:[...portable].filter(([,v])=>v===i).map(([k])=>k)}}
- writeFileSync(resolve(out,'index.json'),JSON.stringify(index,null,2));console.log(`Escritos ${images.size} recursos indexados y sus alias portables.`);
+ for(const [i,uri] of images){const {type,bytes,sha256}=decode(uri);const filename=`${i}.${type}`;writeFileSync(resolve(out,filename),bytes);index[i]={file:filename,sha256,portableAliases:[...portable].filter(([,v])=>v===i).map(([k])=>k)}}
+ const ranges=[...source.matchAll(assignment)].map(m=>[m.index,m.index+m[0].length]);
+ const standalone=[];for(const m of source.matchAll(/data:image\/(?:png|jpeg|webp);base64,[A-Za-z0-9+/]+={0,2}/g)){if(ranges.some(([a,b])=>m.index>=a&&m.index<b))continue;const {type,bytes,sha256}=decode(m[0]);const filename=`standalone-${standalone.length}.${type}`;writeFileSync(resolve(out,filename),bytes);standalone.push({file:filename,sha256,sourceOffset:m.index})}
+ const fonts=[];for(const m of source.matchAll(/data:font\/woff2;base64,([A-Za-z0-9+/]+={0,2})/g)){const bytes=Buffer.from(m[1],'base64');if(bytes.toString('ascii',0,4)!=='wOF2')throw Error('Fuente WOFF2 inválida');const filename=`font-${fonts.length}.woff2`;writeFileSync(resolve(out,filename),bytes);fonts.push({file:filename,sha256:createHash('sha256').update(bytes).digest('hex'),sourceOffset:m.index})}
+ writeFileSync(resolve(out,'index.json'),JSON.stringify({indexed:index,standalone,fonts},null,2));console.log(`Escritos ${images.size} recursos indexados, ${standalone.length} imágenes independientes y ${fonts.length} fuentes.`);
 }

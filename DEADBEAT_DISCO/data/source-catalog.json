@@ -10,6 +10,10 @@
       "Ft"
     ],
     "propVariable": "Go",
+    "bossVariables": [
+      "Ye",
+      "We"
+    ],
     "note": "Literales recuperados; las reglas que los transforman no están todas migradas."
   },
   "rooms": [
@@ -11761,5 +11765,269 @@
       "tall": true,
       "height": 50
     }
+  },
+  "bosses": [
+    {
+      "id": "anden",
+      "name": "ANDÉN",
+      "title": "EL PORTERO",
+      "variant": "hunter",
+      "hp": 0.95,
+      "speed": 1.12,
+      "attack": 0.94,
+      "reward": 1.3,
+      "color": "#9fb3c8",
+      "patterns": [
+        "fan",
+        "burst",
+        "ring"
+      ],
+      "addCount": 0,
+      "addInterval": 4.6,
+      "noAdds": true,
+      "escalate": {
+        "per": 0.012,
+        "cap": 1.5
+      },
+      "rule": "REGLA · No tiene esbirros: nunca se blinda. A cambio acelera mientras sigas dentro. El portero no negocia, cuenta."
+    },
+    {
+      "id": "magneta",
+      "name": "MAGNETA",
+      "title": "LA ANFITRIONA",
+      "variant": "hunter",
+      "hp": 1,
+      "speed": 1.2,
+      "attack": 1,
+      "reward": 1.32,
+      "color": "#f472b6",
+      "patterns": [
+        "burst",
+        "fan",
+        "ring"
+      ],
+      "addCount": 4,
+      "addInterval": 4,
+      "shielded": true,
+      "addSpeed": 1.22,
+      "rule": "REGLA · Sus invitados corren más que tú y la blindan mientras vivan. Muévete en diagonal, no en círculos."
+    },
+    {
+      "id": "bufe",
+      "name": "BUFÉ",
+      "title": "EL ANFITRIÓN SIN FONDO",
+      "variant": "pulse",
+      "hp": 1.05,
+      "speed": 0.92,
+      "attack": 1.08,
+      "reward": 1.34,
+      "color": "#f59e0b",
+      "patterns": [
+        "ring",
+        "spiral",
+        "burst"
+      ],
+      "addCount": 4,
+      "addInterval": 3.2,
+      "shielded": true,
+      "zones": {
+        "type": "fire",
+        "every": 6.2,
+        "max": 2
+      },
+      "rule": "REGLA · Cada anillo deja restos ardientes en la pista. La abundancia ocupa sitio: no te encierres."
+    },
+    {
+      "id": "cajero",
+      "name": "EL CAJERO",
+      "title": "EL QUE COBRA LA ENTRADA",
+      "variant": "hunter",
+      "hp": 1,
+      "speed": 1.05,
+      "attack": 1,
+      "reward": 1.45,
+      "color": "#eab308",
+      "patterns": [
+        "ring",
+        "fan",
+        "spiral"
+      ],
+      "addCount": 3,
+      "addInterval": 4.4,
+      "shielded": true,
+      "addsDropCredits": 22,
+      "rule": "REGLA · Se blinda con sus esbirros y cada esbirro caído paga créditos. Ignorarlos es gratis y caro a la vez."
+    },
+    {
+      "id": "pogo",
+      "name": "EL POGO",
+      "title": "EL QUE ABRE LA PISTA",
+      "variant": "sweeper",
+      "hp": 1.08,
+      "speed": 1.04,
+      "attack": 1.06,
+      "reward": 1.36,
+      "color": "#ef4444",
+      "patterns": [
+        "burst",
+        "fan",
+        "spiral"
+      ],
+      "addCount": 5,
+      "addInterval": 3,
+      "shielded": true,
+      "escalate": {
+        "per": 0.008,
+        "cap": 1.35
+      },
+      "rule": "REGLA · Barre la pista y embiste en línea recta. El escenario cambia durante el combate, nunca sin salida."
+    },
+    {
+      "id": "oficiante",
+      "name": "EL OFICIANTE",
+      "title": "EL QUE OFICIA EL RUIDO",
+      "variant": "pulse",
+      "hp": 1.06,
+      "speed": 0.95,
+      "attack": 1.1,
+      "reward": 1.38,
+      "color": "#a855f7",
+      "patterns": [
+        "summon",
+        "ring",
+        "spiral"
+      ],
+      "addCount": 2,
+      "addInterval": 4,
+      "shielded": true,
+      "zones": {
+        "type": "elec",
+        "every": 6.6,
+        "max": 2
+      },
+      "rule": "REGLA · Con acólitos vivos recibe un 35 % menos de daño. Elimínalos y esquiva el suelo eléctrico."
+    },
+    {
+      "id": "matarife",
+      "name": "EL MATARIFE",
+      "title": "EL QUE DESPIECE EL SET",
+      "variant": "sweeper",
+      "hp": 1.2,
+      "speed": 1.02,
+      "attack": 1.22,
+      "reward": 1.5,
+      "color": "#dc2626",
+      "patterns": [
+        "spiral",
+        "burst",
+        "fan"
+      ],
+      "addCount": 5,
+      "addInterval": 2.6,
+      "shielded": true,
+      "zones": {
+        "type": "fire",
+        "every": 5.6,
+        "max": 3
+      },
+      "rule": "REGLA · Máxima agresividad: foco, fuego en el suelo y esbirros a la vez. Aquí deciden el área y la perforación."
+    },
+    {
+      "id": "imitador",
+      "name": "EL IMITADOR",
+      "title": "EL QUE DUPLICA LA PISTA",
+      "variant": "hunter",
+      "hp": 1.1,
+      "speed": 1.15,
+      "attack": 1.05,
+      "reward": 1.42,
+      "color": "#22d3ee",
+      "patterns": [
+        "fan",
+        "ring",
+        "burst"
+      ],
+      "addCount": 4,
+      "addInterval": 3.4,
+      "shielded": true,
+      "escalate": {
+        "per": 0.01,
+        "cap": 1.4
+      },
+      "rule": "REGLA · Sus esbirros distraen. La barra de vida señala al IMITADOR; rompe su protección primero."
+    },
+    {
+      "id": "traidor",
+      "name": "EL TRAIDOR",
+      "title": "EL ÚLTIMO RESIDENTE",
+      "variant": "sweeper",
+      "hp": 1.15,
+      "speed": 1.06,
+      "attack": 1.12,
+      "reward": 1.55,
+      "color": "#7dd3fc",
+      "patterns": [
+        "ring",
+        "burst",
+        "spiral"
+      ],
+      "addCount": 3,
+      "addInterval": 3.6,
+      "shielded": true,
+      "escalate": {
+        "per": 0.009,
+        "cap": 1.4
+      },
+      "zones": {
+        "type": "elec",
+        "every": 6,
+        "max": 2
+      },
+      "rule": "REGLA · Barrido, electro y esbirros: la pista parece hielo, pero tus controles no se congelan."
+    },
+    {
+      "id": "nucleo",
+      "name": "NÚCLEO FINAL",
+      "title": "LA ÚLTIMA CANCIÓN",
+      "variant": "sweeper",
+      "hp": 1.8,
+      "speed": 1.1,
+      "attack": 1.15,
+      "reward": 2,
+      "color": "#fde047",
+      "patterns": [
+        "fan",
+        "ring",
+        "burst",
+        "spiral"
+      ],
+      "addCount": 5,
+      "addInterval": 3.2,
+      "shielded": true,
+      "final": true,
+      "rule": "REGLA · Tres fases: barrido con hueco, anillos y zonas eléctricas, y sobrecarga con fuego marcado."
+    }
+  ],
+  "finalBoss": {
+    "id": "nucleo",
+    "name": "NÚCLEO FINAL",
+    "title": "LA ÚLTIMA CANCIÓN",
+    "variant": "sweeper",
+    "hp": 1.8,
+    "speed": 1.1,
+    "attack": 1.15,
+    "reward": 2,
+    "color": "#fde047",
+    "patterns": [
+      "fan",
+      "ring",
+      "burst",
+      "spiral"
+    ],
+    "addCount": 5,
+    "addInterval": 3.2,
+    "shielded": true,
+    "final": true,
+    "rule": "REGLA · Tres fases: barrido con hueco, anillos y zonas eléctricas, y sobrecarga con fuego marcado."
   }
 }

@@ -17,8 +17,8 @@ function literalAt(marker){
  const number=engine.slice(i).match(/^-?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?/);if(number){i+=number[0].length;return Number(number[0])}const word=identifier();if(word==='true')return true;if(word==='false')return false;if(word==='null')return null;throw Error(`Valor no literal ${word} en ${i}`)};
  return value();
 }
-const rooms=literalAt('Co='),weapons=literalAt('const ja='),profiles=literalAt('Is='),complexProfiles=literalAt('Ft='),props=literalAt('Go=');
+const rooms=literalAt('Co='),weapons=literalAt('const ja='),profiles=literalAt('Is='),complexProfiles=literalAt('Ft='),props=literalAt('Go='),bosses=literalAt('Ye='),finalBoss=literalAt('We=');
 if(rooms.length!==100||Object.keys(weapons).length!==121||profiles.length!==12||complexProfiles.length!==5)throw Error('Recuento inesperado, no se escribe catálogo');
-const data={provenance:{file:'../index.html',script:'dd-engine-v88',sha256:createHash('sha256').update(html).digest('hex'),roomVariable:'Co',weaponVariable:'ja',geometryVariables:['Is','Ft'],propVariable:'Go',note:'Literales recuperados; las reglas que los transforman no están todas migradas.'},rooms,weapons,profiles,complexProfiles,props};
+const data={provenance:{file:'../index.html',script:'dd-engine-v88',sha256:createHash('sha256').update(html).digest('hex'),roomVariable:'Co',weaponVariable:'ja',geometryVariables:['Is','Ft'],propVariable:'Go',bossVariables:['Ye','We'],note:'Literales recuperados; las reglas que los transforman no están todas migradas.'},rooms,weapons,profiles,complexProfiles,props,bosses,finalBoss};
 writeFileSync(resolve(root,'data/source-catalog.json'),JSON.stringify(data,null,2)+'\n');
 console.log(`Recuperados ${rooms.length} descriptores, ${Object.keys(weapons).length} armas y ${profiles.length+complexProfiles.length} perfiles.`);

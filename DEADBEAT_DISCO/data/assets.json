@@ -5,61 +5,162 @@
       "path": "assets/extracted/floor_00_limbo_marble.webp",
       "index": 95,
       "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_00_limbo_marble.png\"]",
-      "availability": "transparent-placeholder"
+      "availability": "embedded-image",
+      "sha256": "554f5d551af4dccd7606eabc2284c7cb6e80cb51cfc4fe13d6a9eb7fceab9995"
     },
     "floor_01_lust_dancefloor": {
       "path": "assets/extracted/floor_01_lust_dancefloor.webp",
       "index": 96,
       "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_01_lust_dancefloor.png\"]",
-      "availability": "transparent-placeholder"
+      "availability": "embedded-image",
+      "sha256": "b1053b434d8d35950b69a95f6b9c6b3914bbbaa8dc5ffc2153947d4d941c2cca"
+    },
+    "floor_02_gula_terracotta": {
+      "path": "assets/extracted/floor_02_gula_terracotta.webp",
+      "index": 97,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_02_gula_terracotta.png\"]",
+      "availability": "embedded-image",
+      "sha256": "6060add16e6ccf36bbbd457bef8fa3fed569204a8b8aedf3980c38288e55ef47"
+    },
+    "floor_03_greed_slate_gold": {
+      "path": "assets/extracted/floor_03_greed_slate_gold.webp",
+      "index": 98,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_03_greed_slate_gold.png\"]",
+      "availability": "embedded-image",
+      "sha256": "0db1e79d5132f2c67e6c14c1f5a9fcdab007bce0c7d8ad04da6b7f6e3a6da3be"
+    },
+    "floor_04_wrath_burgundy": {
+      "path": "assets/extracted/floor_04_wrath_burgundy.webp",
+      "index": 99,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_04_wrath_burgundy.png\"]",
+      "availability": "embedded-image",
+      "sha256": "deb1f081761e69b5fe29404e99b62981d6e57c222617c4e923ace43d8dae67c5"
+    },
+    "floor_05_pride_obsidian_gold": {
+      "path": "assets/extracted/floor_05_pride_obsidian_gold.webp",
+      "index": 100,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_05_pride_obsidian_gold.png\"]",
+      "availability": "embedded-image",
+      "sha256": "0b0f6f32eac7700ffb660d5de883d9034aed5b28a0fd4a36cca2c724237bb755"
+    },
+    "floor_06_violence_ash_slabs": {
+      "path": "assets/extracted/floor_06_violence_ash_slabs.webp",
+      "index": 101,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_06_violence_ash_slabs.png\"]",
+      "availability": "embedded-image",
+      "sha256": "5d605363cd2961f73905db251cd891f86d50361dbdd0451f9fe4c1aeb389e3a8"
+    },
+    "floor_07_envy_travertine": {
+      "path": "assets/extracted/floor_07_envy_travertine.webp",
+      "index": 102,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_07_envy_travertine.png\"]",
+      "availability": "embedded-image",
+      "sha256": "53981ef4e86700e9da15c5b3b2176a96b919d716be853870732d1d11bc72a4c8"
+    },
+    "floor_08_ice_abyssal": {
+      "path": "assets/extracted/floor_08_ice_abyssal.webp",
+      "index": 103,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_08_ice_abyssal.png\"]",
+      "availability": "embedded-image",
+      "sha256": "d17fde3da30aa7c8ceb043230dffde92dca8341b479b192f3297450ba9f94bd1"
+    },
+    "floor_09_core_cosmic_vein": {
+      "path": "assets/extracted/floor_09_core_cosmic_vein.webp",
+      "index": 104,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_09_core_cosmic_vein.png\"]",
+      "availability": "embedded-image",
+      "sha256": "cd36e9ae3b3a282012cca923df9c01267c72c0611561df3bdcf17c5a0801995d"
     },
     "wall_panel_gothic_niche": {
       "path": "assets/extracted/wall_panel_gothic_niche.webp",
       "index": 330,
       "sourceReference": "window.__DD_IMAGES_R1[330]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "42cb10b04089857eb1e0755b891efb6a4571307b285b201ed15c4686f196dc93"
     },
     "wall_panel_neon_crown": {
       "path": "assets/extracted/wall_panel_neon_crown.webp",
       "index": 331,
       "sourceReference": "window.__DD_IMAGES_R1[331]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "43fb782bd9aa7cd5996e9f3ec5ca08ca2980991cfcd0446c6bb9c3d00680b9d6"
     },
     "wall_pillar_obsidian": {
       "path": "assets/extracted/wall_pillar_obsidian.webp",
       "index": 333,
       "sourceReference": "window.__DD_IMAGES_R1[333]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "fd688061a715c61f049e150d37fa7b270a70389c36641f29b791ced952380b79"
     },
     "player_idle_00": {
       "path": "assets/extracted/player_idle_00.webp",
       "index": 59,
       "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_idle_00.png\"]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "1879fbdea1662f4cf13b8c94203c7bf4ab8024c4c202aa4e7b2a92757b8325b1"
     },
     "player_walk_00": {
       "path": "assets/extracted/player_walk_00.webp",
       "index": 61,
       "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_walk_00.png\"]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "0e637dc33abc32565247620433e2a80202029b4b53df4c9f340177316ef4b85b"
     },
     "player_walk_01": {
       "path": "assets/extracted/player_walk_01.webp",
       "index": 62,
       "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_walk_01.png\"]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "b9490f960dafc21ddcdfda6b7dccef727b3e3625ce32fb8d6df730b3e6d4b346"
     },
     "npc_bartender_hub": {
       "path": "assets/extracted/npc_bartender_hub.webp",
       "index": 1,
       "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/npc_bartender_hub.png\"]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "340b920463d4cade28a7350345912e20a352ca91dceb4af0da62f5894547a52a"
+    },
+    "menu_main_backdrop": {
+      "path": "assets/extracted/menu_main_backdrop.webp",
+      "index": 324,
+      "sourceReference": "window.__DD_IMAGES_R1[324]",
+      "availability": "embedded-image",
+      "sha256": "70bb5f39df117752adc6be432e374282bfd542d9d28d43860fa6fe4dbcb5a521"
+    },
+    "logo_deadbeat_graffiti": {
+      "path": "assets/extracted/logo_deadbeat_graffiti.webp",
+      "index": 107,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/logos/logo_deadbeat_graffiti.png\"]",
+      "availability": "embedded-image",
+      "sha256": "f3eb9274b332582b76592638d348e4ba02d475b61f548a77b8e5686169aa1d7f"
+    },
+    "enemy_dancer_walk": {
+      "path": "assets/extracted/enemy_dancer_walk.webp",
+      "index": 393,
+      "sourceReference": "window.__DD_IMAGES_R1[393]",
+      "availability": "embedded-image",
+      "sha256": "503efcaaa4542e2bf530fe1b6ca70bf9044b7e1a88e3dd3d013bb6bcd3d79acd"
+    },
+    "enemy_dancer_attack": {
+      "path": "assets/extracted/enemy_dancer_attack.webp",
+      "index": 395,
+      "sourceReference": "window.__DD_IMAGES_R1[395]",
+      "availability": "embedded-image",
+      "sha256": "d9950ab4757e38b98c366d22823157d8a4075af0a4522da6beba964e6d832e51"
+    },
+    "enemy_dancer_death": {
+      "path": "assets/extracted/enemy_dancer_death.webp",
+      "index": 396,
+      "sourceReference": "window.__DD_IMAGES_R1[396]",
+      "availability": "embedded-image",
+      "sha256": "aae61a026563ac3be0137b797f0f0ebaca0ea4df754d85093f476e326960353e"
     },
     "atlas_pixel_v5": {
       "path": "assets/extracted/atlas_pixel_v5.png",
       "index": 550,
       "sourceReference": "dd-engine-v88: d.atlas.src = window.__DD_IMAGES_R1[550]",
-      "availability": "embedded-image"
+      "availability": "embedded-image",
+      "sha256": "95c6edadbc523383d396f47c5eec81e2a17d3485277a6423dff660c221116acc"
     }
   }
 }

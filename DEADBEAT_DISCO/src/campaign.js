@@ -9,6 +9,7 @@ import {sourceGeometry} from './source-geometry.js';
 const sides={top:'north',bottom:'south',left:'west',right:'east'};
 const types=['crate','barrel','pillar','machine','planter','console'];
 const colors=['#ff327c','#ff3c9a','#f59e0b','#facc15','#ef4444','#a855f7','#dc2626','#22d3ee','#7dd3fc','#fde047'];
+const floors=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_terracotta','floor_03_greed_slate_gold','floor_04_wrath_burgundy','floor_05_pride_obsidian_gold','floor_06_violence_ash_slabs','floor_07_envy_travertine','floor_08_ice_abyssal','floor_09_core_cosmic_vein'];
 const floorTiles=[[816,278],[920,278],[2,420],[314,420],[106,420],[516,420],[620,420],[724,420],[822,420],[926,420]];
 export function buildCampaignFloor(catalog,seed,floor){
  if(!catalog?.rooms||catalog.rooms.length!==100)throw Error('Catálogo de 100 salas requerido');
@@ -17,7 +18,7 @@ export function buildCampaignFloor(catalog,seed,floor){
   const geometry=sourceGeometry(catalog,seed,node),width=geometry.w,height=geometry.h;
   const source=catalog.rooms[node.shop?floor*11:node.index];if(!source)throw Error(`Descriptor ausente ${node.index}`);
   const props=(node.shop?[]:source.p).map(([x,y,index],i)=>{const type=types[index],def=catalog.props[type];if(!def)throw Error(`Prop desconocido ${index}`);const px=x/910*width,py=y/630*height;const solid=def.kind==='circle'?{r:def.r}:{w:def.w,h:def.h};return {id:`${node.key}-prop-${i}`,kind:type,x:px,y:py,solid,sourceIndex:index}}).filter(p=>[[width/2,0],[width/2,height],[0,height/2],[width,height/2]].every(([x,y])=>Math.hypot(p.x-x,p.y-y)>=190));
-  return {id:node.key,name:node.shop?'LA CABINA · TIENDA':source.n,type:node.kind,width,height,accent:colors[Math.min(floor,9)],floor:'atlas_pixel_v5',wall:floor===1?'wall_panel_neon_crown':'wall_panel_gothic_niche',atlasFloor:[...floorTiles[Math.min(floor,9)],48,48],sourceRoom:node.shop?null:node.index+1,sourceDescriptor:source,sourceGeometry:geometry,spawn:{x:width/2,y:height/2},props,doors:node.links.map(link=>{const side=sides[link.side];return {id:link.side,side,offset:(side==='north'||side==='south'?width:height)/2,width:180,to:link.to,target:({top:'bottom',bottom:'top',left:'right',right:'left'})[link.side]}})};
+  return {id:node.key,name:node.shop?'LA CABINA · TIENDA':source.n,type:node.kind,width,height,accent:colors[Math.min(floor,9)],floor:floors[Math.min(floor,9)],wall:floor===1?'wall_panel_neon_crown':'wall_panel_gothic_niche',atlasFloor:[...floorTiles[Math.min(floor,9)],48,48],sourceRoom:node.shop?null:node.index+1,sourceDescriptor:source,sourceGeometry:geometry,spawn:{x:width/2,y:height/2},props,doors:node.links.map(link=>{const side=sides[link.side];return {id:link.side,side,offset:(side==='north'||side==='south'?width:height)/2,width:180,to:link.to,target:({top:'bottom',bottom:'top',left:'right',right:'left'})[link.side]}})};
  });return {start:graph.nodes.find(n=>n.kind==='start'||n.kind==='core').key,rooms,graph};
 }
 
