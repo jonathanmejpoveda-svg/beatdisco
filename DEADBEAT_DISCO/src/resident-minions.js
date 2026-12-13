@@ -1,6 +1,6 @@
 // Isolated source adapter for dd-engine-v88 Sh/Kr and boss damage mitigation.
-// Not wired into campaign encounters yet: collision placement, room lifecycle,
-// spawn visuals and enemy creation must be provided by the eventual caller.
+// Wired into resident encounters through adapters; placement and lifecycle
+// are modular and are not a complete implementation of the source director.
 export function queueResidentMinion(boss,index,player,{pending,enemyCount,enemyLimit,findOpen,inGap=()=>false,blocked=()=>false}){
  if(blocked()||boss.noAdds||boss.addsSpawned>=boss.addsMax||enemyCount+pending.length>=enemyLimit-1)return false;
  const angle=(boss.patternGap71||0)+Math.PI+.7*(index-.5);
