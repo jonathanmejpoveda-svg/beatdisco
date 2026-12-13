@@ -1,14 +1,8 @@
-import {Circle,Rect,circleCircle,circleRect} from './geometry.js';
-// Adaptation of qd/Gd in dd-engine-v88. The source uses rc/nc, arena Fd and
-// source prop geometry; here collision queries use the modular room geometry.
-function blocking(room,a,b,radius){
- const length=Math.hypot(b.x-a.x,b.y-a.y),steps=Math.max(1,Math.ceil(length/16));
- for(let i=1;i<=steps;i++){
-  const x=a.x+(b.x-a.x)*i/steps,y=a.y+(b.y-a.y)*i/steps,body={x,y,r:radius};
-  if(x<radius||y<radius||x>room.width-radius||y>room.height-radius||(room.boundary&&!room.boundary.contains(x,y,radius)))return {boundary:true};
-  for(const shape of room.hash.query(new Rect(x-radius,y-radius,2*radius,2*radius))){const hit=shape instanceof Circle?circleCircle(body,shape):circleRect(body,shape);if(hit)return shape}
- }return null;
-}
+import {Circle} from './geometry.js';
+import {findSegmentBlocker} from './boss-corridor.js';
+// qd/Gd use rc/nc solid geometry, not jc.inGap: ordinary enemies can
+// navigate over active gaps. Shape details remain the modular adaptation.
+function blocking(room,a,b,radius){return findSegmentBlocker(room,a.x,a.y,b.x,b.y,radius)}
 export function pursuitWaypoint(enemy,target,room,dt){
  const block=blocking(room,enemy,target,.72*enemy.r);if(!block){enemy.wpT=0;return target}
  enemy.wpT=Math.max(0,(enemy.wpT||0)-dt);
