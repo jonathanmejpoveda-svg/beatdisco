@@ -22751,6 +22751,16 @@
       ],
       "status": "parcial",
       "sourceOffsetUTF16": 22876839
+    },
+    {
+      "id": "dd-opening-24:score",
+      "sourceReference": "dd-opening-24: buildIntroScore/buildDescentScore",
+      "format": "Web Audio sintetizado, no archivo incrustado",
+      "modularPaths": [
+        "src/opening-original.js"
+      ],
+      "status": "fuente recuperada con puente de audio modular; sin escucha física",
+      "sourceOffsetUTF16": 24875870
     }
   ]
 }
