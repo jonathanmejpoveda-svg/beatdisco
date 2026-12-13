@@ -365,3 +365,11 @@ En `campana-31dfd7d.log`, GAP-1 apareció en (290,770), con aviso configurado de
 La matriz de escenas, auditoría individual de diez residentes, fuentes y límites se mantienen en [`evidence/escenas/FASE_COMBATE.md`](evidence/escenas/FASE_COMBATE.md). Las dos campañas fijadas `982b560` terminaron sin campaña completa: una por ciclo no observado y otra por derrota posterior al ciclo. Campañas históricas completas con huecos y persistencia siguen siendo evidencia de sus builds, no de la build nueva. Ataque de jefe con hueco activo se comprobó solo mediante prueba controlada. Las comparaciones de combate y ataque no están sincronizadas ni tienen semilla o sala idéntica. No hay paridad.
 
 Las dos campañas de trabajo `f69b99a` terminaron también en derrota en r2 después de observar ciclo y choque. No hay victoria completa validada para esta revisión.
+
+## Validación de escenario y residentes
+
+Véase [`evidence/escenas/FASE_VALIDACION.md`](evidence/escenas/FASE_VALIDACION.md) para cronología de cada transición, matriz de interacción controlada/natural, campañas y estados por residente. `fe4063a-2` completó diez residentes y persistió victoria, **sin huecos observados**; `fe4063a-1` observó ciclo/choque en GAP-1 pero falló al salir tras CAJERO por causa no determinada. No combinar ambas ejecuciones como si una sola hubiera demostrado todos los requisitos.
+
+`776f8db-1` observó también entrada posterior del jugador en la huella recuperada mediante teclas, pero murió durante la comprobación; no completó la campaña.
+
+Actualización `776f8db`: `campana-776f8db-2.log` completó en la misma ejecución un ciclo generado naturalmente, choque con controles dirigidos, diez residentes y persistencia tras recarga; salida 0. `campana-776f8db-3.log` también completó la campaña, pero no observó huecos. Por tanto aún no hay **varias** campañas completas actuales con ciclos naturales; véase la cronología y límites en `evidence/escenas/FASE_VALIDACION.md`.

@@ -284,3 +284,11 @@ Se corrigió limpieza de huecos al morir, se integró barrido modular de proyect
 La campaña de trabajo `f69b99a` también observó ciclo, choque y contactos muestreados, pero terminó en derrota en r2; no se atribuye causa sin diagnóstico. Las 274 pruebas y `npm run check` pasaron; el HTML original conserva SHA-256 `4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993`.
 
 La repetición adicional de `f69b99a` conservó igualmente ciclo y choque, pero perdió la última vida navegando en r2; salida 1.
+
+## Validación posterior del escenario
+
+El observador ahora registra cada ciclo por instancia, tiempos de juego/reloj y clasifica interrupciones o tiempo insuficiente sin convertirlos en éxitos. `fe4063a-1` observó ciclo completo y choque, con telemetría de entradas/salidas, pero terminó en una transición no resuelta después de CAJERO. Otra partida fijada `fe4063a-2` completó diez residentes y persistió la victoria, sin observar huecos. Se conservan derrotas y trazas; no son una sola campaña completa con todos los criterios. Recuperada y observada la pista específica de Lujuria; las diez imágenes de suelo se inspeccionaron en la build modular, sin equivalencia visual con el original. Detalles y límites en [`evidence/escenas/FASE_VALIDACION.md`](evidence/escenas/FASE_VALIDACION.md). No se declara paridad.
+
+`776f8db-1` observó ciclo, choque y entrada posterior a la zona recuperada con controles; hubo derrota durante esa comprobación y la partida terminó sin campaña completa.
+
+Actualización de campañas de la build `776f8db`: `campana-776f8db-2.log` obtuvo ciclo natural completo, contacto comprobado con entradas dirigidas, diez residentes y victoria persistente en una sola partida sin escritura de estado. `campana-776f8db-3.log` también ganó y persistió, pero no observó huecos. Solo una de las campañas completas de esta build cumple la observación de ciclo; faltan varias y no se declaran completos escenario ni residentes. Cronología y limitaciones: [`FASE_VALIDACION.md`](evidence/escenas/FASE_VALIDACION.md).
