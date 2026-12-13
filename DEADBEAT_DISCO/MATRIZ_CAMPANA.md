@@ -5,20 +5,20 @@ Inspección del HTML suministrado `../index.html` (SHA-256 en `data/source-catal
 | Área | Fuente y datos extraídos | Estado de integración modular | Pendiente / diferencia |
 |---|---|---|---|
 | Círculos, niveles y salas | `sa` define nueve círculos de 11 niveles y el núcleo de nivel 100; `Co` contiene 100 descriptores distintos. `Zl` define 10 temas musicales. | 100 descriptores y generador de grafo v8.6; nueve plantas de 11 salas más tienda y un núcleo de una sala; datos de círculo/tema asociados a cada sala. | No es una reproducción completa de las reglas por sala, decorado, encuentros, eventos ni orden operativo del original; la tienda y el grafo no equivalen a 100 niveles adicionales. |
-| Residentes / jefes | `Ye`, `We`, `ei`, `ai` y `Ao`: diez residentes, tres variantes base y cinco patrones de ataque con sus parámetros. | ANDÉN usa estadísticas, fases y patrones parcialmente portados; los otros nueve conservan un perseguidor genérico, marcado como **combate adaptado**. | ANDÉN aún omite sistemas originales; no están implementados los jefes restantes, sus escudos, esbirros, zonas o núcleo. El perseguidor no representa esos combates. |
+| Residentes / jefes | `Ye`, `We`, `ei`, `ai` y `Ao`: diez residentes, tres variantes base y cinco patrones de ataque con sus parámetros. | Los diez residentes tienen lógica parcial conectada: perfiles, fases, patrones, esbirros, escudo, barridos y zonas según sus datos. | No hay paridad completa: director, colisiones, reglas de entorno, efectos, audio y variantes siguen incompletos; vida en escala modular ×23. |
 | Enemigos | `iu`/`eu`: dancer, sprinter, tank y speaker; variantes élite y mini, director y refuerzos. | Dancer, sprinter, tank y speaker parciales, navegación aproximada; guardados antiguos pueden conservar perseguidores genéricos. | Élites, mini, guardianes, coordinación por sectores, director, predicción y variantes. Los cuatro tipos siguen siendo parciales. |
 | HUB / personajes | `buildHubSpace`, diálogos y conversaciones `NARR_*`, estaciones, grieta y baliza de extracción. | Espacio octogonal, seis estaciones representadas, líneas de DJ/barman, grieta y retorno simplificado con desbloqueo. | Conversaciones, selector, arsenal, arcade, sellos, decoración, invasión, baliza y retorno originales. |
 | Armas | `ja`: 121 definiciones; `Dg` usa tres ofertas determinadas por semilla y precio por planta. | M1911, MP-40 y Olympia; dos ofertas fijas, sustitución, stock y guardado. | 118 armas sin comportamiento integrado, surtido original, propiedades y efectos específicos. |
 | Pasivos / sinergias | `ho`: 8 pasivos; `go`: 4 sinergias. | Datos recuperados, no adquiribles ni activos. | Elección de botín, condiciones, límites, efectos y sinergias. |
 | Objetos y economía | `mu` identifica 11 pickups; `yu`/`xu` y `Ep` definen botín, recogida y pagos. | Pago de 18 por enemigo normal, 130 por jefe y cámara adaptada; créditos y corazón al derrotar un jefe, con escudo parcial y guardado. | Companion de jefe, botín aleatorio, 9 pickups, overdrive, reglas de moneda, botín de sala/élite, interfaz, metaprogreso y economía completa. Posición y representación de los dos objetos son adaptadas. |
-| Eventos, secretos, desbloqueos | Rutas de élite, cofres, secretos y narrativa existen en la fuente; `Dl` contiene logros, y `NARR_*` contiene lógica narrativa. | Progreso simplificado: vencer al jefe genérico permite volver al HUB y bajar a la siguiente planta. | Eventos, pactos, rutas, secretos, logros, condiciones específicas, requisitos y desbloqueos originales; no se afirma haber enumerado todos. |
+| Eventos, secretos, desbloqueos | Rutas de élite, cofres, secretos y narrativa existen en la fuente; `Dl` contiene logros, y `NARR_*` contiene lógica narrativa. | Progreso simplificado: vencer al residente permite volver al HUB y bajar a la siguiente planta. | Eventos, pactos, rutas, secretos, logros, condiciones específicas, requisitos y desbloqueos originales; no se afirma haber enumerado todos. |
 | Música / efectos | Sintetizador de portada, tonos y temas/ritmos por círculo. | Portada y tonos de disparo/compra/daño, activación y volumen. | Mezcla, música generativa por círculo, voces y demás efectos; no hay escucha física verificada. |
 | Cinemáticas | Introducción y descenso de `dd-opening-24`, código `dd-cine-24` y `CINE_SCENES` del motor. | Introducción y descenso recuperados con puente modular y salto. | Cinemáticas narrativas, residentes y resto de transiciones; no se han visto enteras en tiempo real. |
 | Victoria / derrota / guardado | Condiciones de daño `wp`, cámara y retorno `canReturnToHubNow`/`returnToHubFromMilestone`, persistencia original. | Derrota, reinicio, retorno y victoria del núcleo **adaptados**, guardado modular independiente. | Mecánicas originales de final, baliza y guardados originales; no son intercambiables. |
 
 ## Identidad específica de cada cámara en la fuente
 
-Los patrones siguientes son los datos originales; fan, burst y ring están conectados parcialmente a ANDÉN, y spiral también en berserk según la regla general de Th. Summon no está integrado. Se listan para impedir confundir el jefe genérico con el residente correspondiente.
+Los patrones siguientes son datos originales; los cinco están conectados parcialmente a los residentes correspondientes. La implementación no reproduce todas las interacciones con el director y el entorno.
 
 | Círculo / niveles | Residente original | Variante | Patrones declarados | BPM de tema |
 |---|---|---|---|---|
@@ -45,19 +45,19 @@ Las columnas distinguen explícitamente las dimensiones pedidas. **Parcial** en 
 | Entidad / ubicación | Datos originales recuperados | Comportamiento implementado | Recursos integrados | Pruebas individuales aprobadas | Combate real validado | Paridad original |
 |---|---|---|---|---|---|---|
 | ANDÉN · I / r10 | Parcial: `Ye`, `su`, `sr`, `Th` | Parcial: sin esbirros, entrada, fases y patrones; faltan reglas de entorno/director | Parcial: pasos `boss0`, telegrafía aproximada; efectos/audio incompletos | Parcial: `anden.test.js`, condiciones controladas | Parcial: entradas reales, escritorio y viewport móvil | Pendiente |
-| MAGNETA · II / r21 | Parcial: `Ye`, `su`, `Sh`, `Th`; 4 esbirros, velocidad ×1,22 | Pendiente: perseguidor genérico anterior | Pendiente: `boss1` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| BUFÉ · III / r32 | Parcial: `Ye`, `su`, `du`, `Th`; fuego y 4 esbirros | Pendiente: perseguidor genérico anterior | Pendiente: `boss2` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| EL CAJERO · IV / r43 | Parcial: `Ye`, `su`, `Sh`, `Th`; 3 esbirros y 22 CR por esbirro | Pendiente: perseguidor genérico anterior | Pendiente: `boss3` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| EL POGO · V / r54 | Parcial: `Ye`, `su`, `sr`, `Th`; barrido y escalada | Pendiente: perseguidor genérico anterior | Pendiente: `boss4` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| EL OFICIANTE · VI / r65 | Parcial: `Ye`, `su`, `Sh`, `du`, `Th`; acólitos y electro | Pendiente: perseguidor genérico anterior | Pendiente: `boss5` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| EL MATARIFE · VII / r76 | Parcial: `Ye`, `su`, `du`, `sr`, `Th`; barrido, fuego y 5 esbirros | Pendiente: perseguidor genérico anterior | Pendiente: `boss6` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| EL IMITADOR · VIII / r87 | Parcial: `Ye`, `su`, `Sh`, `Th`; protección y escalada | Pendiente: perseguidor genérico anterior | Pendiente: `boss7` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| EL TRAIDOR · IX / r98 | Parcial: `Ye`, `su`, `du`, `sr`, `Th`; barrido, electro y escalada | Pendiente: perseguidor genérico anterior | Pendiente: `boss8` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
-| NÚCLEO FINAL · X / r99 | Parcial: `We`, `su`, `cu`, `du`, `Th`; tres fases | Pendiente: perseguidor genérico anterior | Pendiente: `boss_09_nucleofinal` no conectado | Parcial: `Th` y `Sh` solo en aislamiento | No: combate previo contra genérico | Pendiente |
+| MAGNETA · II / r21 | Parcial: `Ye`, `su`, `Sh`, `Th`; 4 esbirros, velocidad ×1,22 | Parcial: hunter, 4 invitados ×1,22 | Parcial: boss1; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| BUFÉ · III / r32 | Parcial: `Ye`, `su`, `du`, `Th`; fuego y 4 esbirros | Parcial: pulse, anillos y zonas de fuego | Parcial: boss2; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| EL CAJERO · IV / r43 | Parcial: `Ye`, `su`, `Sh`, `Th`; 3 esbirros y 22 CR por esbirro | Parcial: hunter, esbirros con +22 CR | Parcial: boss3; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| EL POGO · V / r54 | Parcial: `Ye`, `su`, `sr`, `Th`; barrido y escalada | Parcial: sweeper, barrido y escalada | Parcial: boss4; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| EL OFICIANTE · VI / r65 | Parcial: `Ye`, `su`, `Sh`, `du`, `Th`; acólitos y electro | Parcial: pulse, invocación y electro | Parcial: boss5; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| EL MATARIFE · VII / r76 | Parcial: `Ye`, `su`, `du`, `sr`, `Th`; barrido, fuego y 5 esbirros | Parcial: sweeper, barrido y fuego | Parcial: boss6; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| EL IMITADOR · VIII / r87 | Parcial: `Ye`, `su`, `Sh`, `Th`; protección y escalada | Parcial: hunter, escolta y escalada | Parcial: boss7; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| EL TRAIDOR · IX / r98 | Parcial: `Ye`, `su`, `du`, `sr`, `Th`; barrido, electro y escalada | Parcial: sweeper, barrido y electro | Parcial: boss8; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
+| NÚCLEO FINAL · X / r99 | Parcial: `We`, `su`, `cu`, `du`, `Th`; tres fases | Parcial: tres fases, barrido, zonas e invocación | Parcial: boss_09_nucleofinal; faltan efectos/audio | Parcial: lógica individual y colisiones controladas | Parcial: combate real de campaña en escritorio | Pendiente |
 | DANCER · enemigo, sin cámara fija | Parcial: `iu`, `ou`, `eu` | Parcial: finta y persecución; faltan slots, sectores y separación | Parcial: `enemy_dancer_walk`; faltan estados/sonidos | Parcial: simulaciones de `enemy-ai.test.js` | Parcial: encuentro natural y derrota real; finta no verificada | Pendiente |
 | SPEAKER · enemigo, sin cámara fija | Parcial: `iu`, `ou`, `eu`, `Ud`, `Wd` | Parcial: kite, predicción, bloqueo y ráfaga; faltan director y sectores | Parcial: `enemy_drone_walk`/`windup`; efectos/sonidos incompletos | Parcial: predicción, presupuesto y cancelación aislados | Parcial: preparación, proyectiles y derrota real en r19 | Pendiente |
 
-`src/resident-minions.js` planifica avisos `Sh` en aislamiento para los diez jefes, pero **no está conectado al sistema de aparición de campaña**; la función común de reducción de daño sí está conectada, aunque actualmente ANDÉN no tiene esbirros. ANDÉN y speaker usan los valores de presupuesto por defecto de la fuente, pero el director dinámico y la selección automática de límites táctiles no están integrados. Las fórmulas y literales están en `data/source-catalog.json`; no se afirma que la auditoría de cada sonido, animación o efecto esté terminada.
+`src/resident-minions.js` conecta avisos `Sh` y reducción de daño a los nueve jefes con esbirros; ANDÉN no los tiene. La resolución de aparición, los límites del director y los efectos son aproximados. ANDÉN y speaker usan los valores de presupuesto por defecto de la fuente, pero el director dinámico y la selección automática de límites táctiles no están integrados. Las fórmulas y literales están en `data/source-catalog.json`; no se afirma que la auditoría de cada sonido, animación o efecto esté terminada.
 
 <!-- ENTIDADES_GENERADAS -->
 ## Matriz por entidad y sistema
@@ -66,16 +66,16 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 
 | Entidad | Estado | Referencia original | Límites / implementación |
 |---|---|---|---|
-| Residente ANDÉN | Parcial | dd-engine-v88: Ye/su, Th, hunter | `src/anden.js`: stats base, entrada, movimientos parciales y fan/burst/ring y spiral en berserk; sin paridad completa |
-| Residente MAGNETA | Pendiente | dd-engine-v88: Ye/su, Th, hunter | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente BUFÉ | Pendiente | dd-engine-v88: Ye/su, Th, pulse | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente EL CAJERO | Pendiente | dd-engine-v88: Ye/su, Th, hunter | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente EL POGO | Pendiente | dd-engine-v88: Ye/su, Th, sweeper | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente EL OFICIANTE | Pendiente | dd-engine-v88: Ye/su, Th, pulse | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente EL MATARIFE | Pendiente | dd-engine-v88: Ye/su, Th, sweeper | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente EL IMITADOR | Pendiente | dd-engine-v88: Ye/su, Th, hunter | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente EL TRAIDOR | Pendiente | dd-engine-v88: Ye/su, Th, sweeper | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
-| Residente NÚCLEO FINAL | Pendiente | dd-engine-v88: Ye/We, su, Th, sweeper | Solo datos y perseguidor previo adaptado; el residente y sus reglas específicas no están integrados |
+| Residente ANDÉN | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/anden.js`: entrada, fases y patrones; faltan sistemas de entorno |
+| Residente MAGNETA | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente BUFÉ | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, pulse | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente EL CAJERO | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente EL POGO | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente EL OFICIANTE | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, pulse | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente EL MATARIFE | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente EL IMITADOR | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, hunter | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente EL TRAIDOR | Parcial | dd-engine-v88: Ye/su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
+| Residente NÚCLEO FINAL | Parcial | dd-engine-v88: Ye/We, su, sr, Th, Sh, sweeper | `src/resident-hunters.js`: fases, patrones y esbirros; zonas/barrido según perfil; faltan reglas y efectos originales |
 | Enemigo dancer | Parcial | dd-engine-v88: iu, ou, eu, lu | Persecución y finta adaptadas; sin sectores ni turnos |
 | Enemigo sprinter | Parcial | dd-engine-v88: iu, ou, eu, lu | Stalk/windup/dash/recover y navegación adaptada |
 | Enemigo tank | Parcial | dd-engine-v88: iu, ou, eu, lu | Advance/windup/charge/recover, mitigación frontal y navegación adaptada |
@@ -83,11 +83,11 @@ Estado de implementación, no de mera extracción: **Parcial**, **Adaptado**, **
 | Enemigo elite | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin multiplicadores ni variantes |
 | Enemigo mini | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin lógica específica |
 | Enemigo guardian | Pendiente | dd-engine-v88: iu, ou, eu, lu | Sin aura original |
-| Patrón fan | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
-| Patrón ring | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
-| Patrón spiral | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
-| Patrón burst | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado parcialmente a ANDÉN; spiral solo en berserk; entorno y presupuesto aproximados |
-| Patrón summon | Pendiente | dd-engine-v88: Ao, wh, Th, vh, Sh | Probado en aislamiento, no conectado a un residente correspondiente |
+| Patrón fan | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
+| Patrón ring | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
+| Patrón spiral | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
+| Patrón burst | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a los residentes que lo seleccionan; colisiones, corredor y director aproximados |
+| Patrón summon | Parcial | dd-engine-v88: Ao, wh, Th, vh, Sh | Conectado a OFICIANTE y NÚCLEO; aparición y navegación adaptadas |
 | Arma M1911 (m1911) | Parcial | dd-engine-v88: ja.m1911, wd; daño 46, cadencia 3.5, coste 0 | Disparo modular y compra parcial; faltan rasgos y normalización completos |
 | Arma MP-40 (mp40) | Parcial | dd-engine-v88: ja.mp40, wd; daño 29, cadencia 9, coste 260 | Disparo modular y compra parcial; faltan rasgos y normalización completos |
 | Arma OLYMPIA (olympia) | Parcial | dd-engine-v88: ja.olympia, wd; daño 23, cadencia 1.35, coste 360 | Disparo modular y compra parcial; faltan rasgos y normalización completos |

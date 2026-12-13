@@ -26,3 +26,10 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `residentes-and-mobile-8364f4a.log`: entradas reales con teclado/ratón en viewport móvil; ANDÉN y progreso persistido. No es un ensayo táctil.
 - Ambas pruebas usan la implementación de juego de `8364f4a`; el commit posterior `ae8fb9f` solo añade una prueba controlada. Los registros previos fallidos se conservan.
 - `residentes-and-speaker-desktop-59deee4.log`, `residentes-and-mobile-59deee4.log`: repetición exitosa sobre el juego con el multiplicador común conectado; se observaron nueve proyectiles del jefe en cada tamaño y ataque de speaker en escritorio. Ambos usan teclado/ratón y no inyectan estados.
+
+## Nueve residentes posteriores a ANDÉN
+
+- `campana-residentes-desktop-71178e0.log`: `PLAY_ALL_RESIDENTS=1`, salida 0, escritorio 1280×800, teclado/ratón y observación de estado sin escribirlo. Diez encuentros específicos, final y recarga. No valida todos los patrones ni la paridad del original.
+- `magneta-cajero-desktop-ec7700c.log`: recorrido real exitoso hasta CAJERO; BUFÉ aún era genérico en esa versión intermedia.
+- `bufe-derrota-real-340ddc1.log`: primer intento real contra BUFÉ con derrota, salida 1. `bufe-oficiante-desktop-f0f5264.log`: repetición exitosa hasta OFICIANTE tras cambiar la evasión del bot, sin inyectar victoria; POGO aún era genérico en esa versión intermedia.
+- `pogo-matarife-desktop-4d2d78d.log`: recorrido exitoso hasta MATARIFE, con barridos observados en POGO y MATARIFE.

@@ -1,0 +1,159 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] combate r2: dancer, sprinter, dancer
+[1280x800] daño observado: 3 → 2, audio de daño emitido
+[1280x800] sala r2 despejada; vida 2, créditos 54; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r2 → r5
+[1280x800] combate r5: dancer, dancer, dancer
+[1280x800] sala r5 despejada; vida 2, créditos 108; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance
+[1280x800] puerta r5 → r7
+[1280x800] combate r7: dancer, dancer, dancer
+[1280x800] sala r7 despejada; vida 2, créditos 162; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance
+[1280x800] puerta r7 → r9
+[1280x800] combate r9: dancer, sprinter, dancer
+[1280x800] sala r9 despejada; vida 2, créditos 216; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r9 → r7
+[1280x800] puerta r7 → r5
+[1280x800] puerta r5 → r2
+[1280x800] puerta r2 → r0
+[1280x800] puerta r0 → r1
+[1280x800] combate r1: dancer, dancer, dancer
+[1280x800] sala r1 despejada; vida 2, créditos 270; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance
+[1280x800] puerta r1 → r3
+[1280x800] combate r3: tank, sprinter, dancer
+[1280x800] sala r3 despejada; vida 2, créditos 324; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: tank:advance, sprinter:stalk, dancer:dance
+[1280x800] puerta r3 → r1
+[1280x800] puerta r1 → r0
+[1280x800] puerta r0 → r2
+[1280x800] puerta r2 → r5
+[1280x800] puerta r5 → r7
+[1280x800] puerta r7 → s0
+[1280x800] compra real MP-40 324 → 64
+[1280x800] puerta s0 → r7
+[1280x800] puerta r7 → r9
+[1280x800] puerta r9 → r10
+[1280x800] combate r10: resident
+[1280x800] sala r10 despejada; vida 2, créditos 304; proyectiles hostiles máximos observados: 9; zonas máximas observadas: 0; estados observados: resident:chase, resident:fan, resident:ranged, resident:volley, resident:burst, resident:berserk
+[1280x800] corazón recogido: vida 3, escudo 0
+[1280x800] bono de créditos recogido: 404
+[1280x800] residente derrotado; regreso a HUB y círculo II desbloqueado
+[1280x800] recarga conserva progreso e inventario
+[1280x800] inicio círculo 2
+[1280x800] puerta r11 → r12
+[1280x800] combate r12: dancer, dancer, dancer
+[1280x800] sala r12 despejada; vida 3, créditos 458; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance
+[1280x800] puerta r12 → r14
+[1280x800] combate r14: tank, dancer, dancer
+[1280x800] sala r14 despejada; vida 3, créditos 512; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: tank:advance, dancer:dance
+[1280x800] puerta r14 → r19
+[1280x800] combate r19: tank, speaker, tank
+[1280x800] sala r19 despejada; vida 3, créditos 566; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: tank:advance, speaker:kite
+[1280x800] puerta r19 → r20
+[1280x800] combate r20: dancer, sprinter, sprinter
+[1280x800] sala r20 despejada; vida 3, créditos 620; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r20 → r21
+[1280x800] encuentro magneta original parcial, sin inyección
+[1280x800] combate r21: resident
+[1280x800] sala r21 despejada; vida 3, créditos 931; proyectiles hostiles máximos observados: 17; zonas máximas observadas: 0; estados observados: resident:chase, resident:burst, resident:ranged, resident:volley, dancer:dance, resident:fan, resident:ring, speaker:kite, resident:berserk, resident:spiral
+[1280x800] círculo 2 superado; HUB desbloquea 3
+[1280x800] inicio círculo 3
+[1280x800] puerta r22 → r24
+[1280x800] combate r24: sprinter, dancer, speaker
+[1280x800] sala r24 despejada; vida 3, créditos 985; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, dancer:dance, speaker:kite, speaker:windup
+[1280x800] puerta r24 → r25
+[1280x800] combate r25: sprinter, dancer, tank
+[1280x800] sala r25 despejada; vida 3, créditos 1039; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, dancer:dance, tank:advance, sprinter:windup
+[1280x800] puerta r25 → r28
+[1280x800] combate r28: dancer, sprinter, sprinter
+[1280x800] sala r28 despejada; vida 3, créditos 1093; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r28 → r31
+[1280x800] combate r31: tank, tank, sprinter
+[1280x800] sala r31 despejada; vida 3, créditos 1147; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r31 → r32
+[1280x800] encuentro bufe original parcial, sin inyección
+[1280x800] combate r32: resident
+[1280x800] sala r32 despejada; vida 3, créditos 1529; proyectiles hostiles máximos observados: 19; zonas máximas observadas: 3; estados observados: resident:ranged, resident:ring, resident:chase, dancer:dance, resident:spiral, resident:volley, resident:burst, speaker:kite, resident:berserk, speaker:windup, speaker:recover
+[1280x800] círculo 3 superado; HUB desbloquea 4
+[1280x800] inicio círculo 4
+[1280x800] puerta r33 → r38
+[1280x800] combate r38: tank, tank, sprinter
+[1280x800] sala r38 despejada; vida 3, créditos 1583; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: tank:advance, sprinter:stalk
+[1280x800] puerta r38 → r37
+[1280x800] combate r37: dancer, tank, sprinter
+[1280x800] sala r37 despejada; vida 3, créditos 1637; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r37 → r39
+[1280x800] combate r39: sprinter, tank, sprinter
+[1280x800] sala r39 despejada; vida 3, créditos 1691; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, tank:advance, sprinter:windup, sprinter:dash, tank:windup
+[1280x800] puerta r39 → r40
+[1280x800] combate r40: sprinter, sprinter, sprinter
+[1280x800] sala r40 despejada; vida 3, créditos 1745; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r40 → r42
+[1280x800] combate r42: sprinter, sprinter, sprinter
+[1280x800] sala r42 despejada; vida 3, créditos 1799; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, sprinter:windup
+[1280x800] puerta r42 → r43
+[1280x800] encuentro cajero original parcial, sin inyección
+[1280x800] combate r43: resident
+[1280x800] sala r43 despejada; vida 3, créditos 2264; proyectiles hostiles máximos observados: 17; zonas máximas observadas: 0; estados observados: resident:chase, resident:ring, resident:ranged, resident:volley, dancer:dance, resident:fan, resident:spiral, speaker:kite, resident:berserk, resident:burst
+[1280x800] círculo 4 superado; HUB desbloquea 5
+[1280x800] inicio círculo 5
+[1280x800] puerta r44 → r46
+[1280x800] combate r46: speaker, sprinter, sprinter
+[1280x800] sala r46 despejada; vida 3, créditos 2318; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: speaker:kite, sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r46 → r49
+[1280x800] combate r49: sprinter, tank, sprinter
+[1280x800] sala r49 despejada; vida 3, créditos 2372; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, tank:advance, sprinter:windup
+[1280x800] puerta r49 → r51
+[1280x800] combate r51: sprinter, dancer, sprinter
+[1280x800] sala r51 despejada; vida 3, créditos 2426; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, dancer:dance, sprinter:windup
+[1280x800] puerta r51 → r53
+[1280x800] combate r53: speaker, tank, sprinter
+[1280x800] sala r53 despejada; vida 3, créditos 2480; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: speaker:kite, tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r53 → r54
+[1280x800] encuentro pogo original parcial, sin inyección
+[1280x800] combate r54: resident
+[1280x800] sala r54 despejada; vida 3, créditos 2950; proyectiles hostiles máximos observados: 17; zonas máximas observadas: 0; estados observados: resident:chase, resident:burst, resident:ranged, dancer:dance, resident:fan, resident:volley, speaker:kite, resident:spiral, resident:sweep, resident:berserk, speaker:windup, speaker:recover
+[1280x800] círculo 5 superado; HUB desbloquea 6
+[1280x800] inicio círculo 6
+[1280x800] puerta r55 → r57
+[1280x800] combate r57: tank, sprinter, tank
+[1280x800] sala r57 despejada; vida 3, créditos 3004; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r57 → r59
+[1280x800] combate r59: sprinter, speaker, tank
+[1280x800] sala r59 despejada; vida 3, créditos 3058; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, speaker:kite, tank:advance, speaker:windup
+[1280x800] puerta r59 → r62
+[1280x800] combate r62: sprinter, tank, dancer
+[1280x800] sala r62 despejada; vida 3, créditos 3112; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, tank:advance, dancer:dance, sprinter:windup
+[1280x800] puerta r62 → r64
+[1280x800] combate r64: dancer, sprinter, dancer
+[1280x800] sala r64 despejada; vida 3, créditos 3166; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, sprinter:windup
+[1280x800] puerta r64 → r65
+[1280x800] encuentro oficiante original parcial, sin inyección
+[1280x800] combate r65: resident
+[1280x800] sala r65 despejada; vida 3, créditos 3617; proyectiles hostiles máximos observados: 17; zonas máximas observadas: 2; estados observados: resident:ranged, resident:summon, resident:chase, speaker:kite, dancer:dance, resident:ring, resident:volley, resident:spiral, resident:berserk, resident:burst
+[1280x800] círculo 6 superado; HUB desbloquea 7
+[1280x800] inicio círculo 7
+[1280x800] puerta r66 → r68
+[1280x800] combate r68: speaker, tank, sprinter
+[1280x800] sala r68 despejada; vida 3, créditos 3671; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: speaker:kite, tank:advance, sprinter:windup
+[1280x800] puerta r68 → r69
+[1280x800] combate r69: dancer, sprinter, dancer
+[1280x800] sala r69 despejada; vida 3, créditos 3725; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, sprinter:windup
+[1280x800] puerta r69 → r72
+[1280x800] combate r72: sprinter, tank, dancer
+[1280x800] sala r72 despejada; vida 3, créditos 3779; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: sprinter:stalk, tank:advance, dancer:dance
+[1280x800] puerta r72 → r74
+[1280x800] combate r74: speaker, sprinter, sprinter
+[1280x800] sala r74 despejada; vida 3, créditos 3833; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: speaker:kite, sprinter:stalk
+[1280x800] puerta r74 → r75
+[1280x800] combate r75: dancer, tank, dancer
+[1280x800] sala r75 despejada; vida 3, créditos 3887; proyectiles hostiles máximos observados: 0; zonas máximas observadas: 0; estados observados: dancer:dance, tank:advance
+[1280x800] puerta r75 → r76
+[1280x800] encuentro matarife original parcial, sin inyección
+[1280x800] combate r76: resident
+[1280x800] sala r76 despejada; vida 3, créditos 4427; proyectiles hostiles máximos observados: 20; zonas máximas observadas: 3; estados observados: resident:chase, resident:spiral, dancer:dance, resident:ranged, speaker:kite, resident:burst, resident:sweep, speaker:windup, resident:volley, resident:fan, speaker:recover, resident:berserk
+[1280x800] círculo 7 superado; HUB desbloquea 8
+[1280x800] ÉXITO sin escritura de estado de juego
