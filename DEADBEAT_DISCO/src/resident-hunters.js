@@ -8,7 +8,7 @@ import {Circle,Rect,circleCircle,circleRect} from './geometry.js';
 // a partial port: director modifiers, enemy variants, effects and source ic/rc
 // are still approximated by modular collision handling.
 export function createHunter(resident,round,id,x,y){
- if(!['magneta','cajero','bufe','oficiante','pogo','matarife'].includes(resident.id))throw Error('Residente no implementado: '+resident.id);
+ if(!['magneta','cajero','bufe','oficiante','pogo','matarife','imitador','traidor'].includes(resident.id))throw Error('Residente no implementado: '+resident.id);
  const b=createAnden(resident,round,id,x,y);
  Object.assign(b,{addsMax:resident.addCount,addsSpawned:0,addsAlive:0,addInterval:resident.addInterval,addTimer:resident.addInterval,noAdds:false,addSpeedMul:resident.addSpeed||1,addsDropCredits:resident.addsDropCredits||0,pendingAdds:[],round,zones:[],zonePattern:resident.zones||null,zoneNext72:0,finalPatternIndex:0});if(resident.variant==='pulse')b.phase='ranged';return b;
 }
