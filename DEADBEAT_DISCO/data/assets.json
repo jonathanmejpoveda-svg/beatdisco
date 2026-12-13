@@ -267,6 +267,27 @@
       "availability": "embedded-image",
       "sha256": "01591d228de718d2562c2d95daaec72a61069999887bdb55831891d4042387ad"
     },
+    "vfx_impact_spark": {
+      "path": "assets/extracted/vfx_impact_spark.webp",
+      "index": 477,
+      "sourceReference": "window.__DD_IMAGES_R1[477]",
+      "availability": "embedded-image",
+      "sha256": "0f89e4c58bafd824ede967d67a946f0720594a4017729d24a29327727e486b67"
+    },
+    "vfx_impact_plasma": {
+      "path": "assets/extracted/vfx_impact_plasma.webp",
+      "index": 478,
+      "sourceReference": "window.__DD_IMAGES_R1[478]",
+      "availability": "embedded-image",
+      "sha256": "95a909d760a8a442d83a13926c5db9a7f5439dfd524f2292531f23238317c553"
+    },
+    "vfx_explosion_inferno": {
+      "path": "assets/extracted/vfx_explosion_inferno.webp",
+      "index": 479,
+      "sourceReference": "window.__DD_IMAGES_R1[479]",
+      "availability": "embedded-image",
+      "sha256": "fb1ed13da20917de4e3a5dc7c340ac82047349273ebbf7ba8b08aa0f7a8c7247"
+    },
     "boss_00_anden_idle": {
       "path": "assets/extracted/boss_00_anden_idle.webp",
       "index": 405,
