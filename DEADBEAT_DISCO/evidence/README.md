@@ -59,3 +59,13 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `audio-controlado-senales.log`: prueba controlada adicional de señales `bossIn`/`bossPhase`, generadas por el test; no es un encuentro ni una escucha física. `smoke-actual-de2bed8.log` contiene smoke en dos viewports con estado simulado donde indica.
 - `campana-audio-bffef17.log`: salida 0 y victoria persistente sin escritura de estado; audio activado tras recarga, sin error de secuenciador registrado. Arrancó en `bffef17`, pero los archivos servidos cambiaron durante el recorrido: no representa una build fija. Hubo otras pruebas Chromium en paralelo.
 - `campana-fija-900752f.log`: campaña real sin escritura de estado sobre copia servida del commit `900752f`, salida 0 y victoria persistente. Audio reactivado tras recarga, sin error de secuenciador registrado; sin escucha física. No se generaron huecos.
+
+## Recuperación funcional posterior
+
+- `campana-reactiva-165070a.log`: campaña real con código fijado `165070a`, salida 0, diez residentes y victoria persistente sin escritura de estado. En parte coincidieron otros Chromium; la traza de huecos se reinició al recargar, corregido en `de5eca4` para recorridos posteriores.
+- `huecos-reales-165070a.log`: teclas reales, generación de hueco y estados aviso/activo/retirada, sin escritura de estado; terminó antes de constatar retirada completa.
+- `huecos-reales-repeticion-165070a.log`: salida 1 tras 80 s sin seleccionar hueco; no hubo derrota. Se conservan las respuestas y el fallo de aserción: la selección es aleatoria y algunas respuestas aún son no operativas.
+- `huecos-reales-prolongado-165070a.log`: salida 0, observó generación, aviso, activación, retirada y eliminación con teclas reales; no prueba una colisión contra el hueco. El script de la repetición es posterior al código servido; no escribe estado del juego.
+- `audio-165070a.log`: prueba controlada de secuenciador y señales simuladas; `smoke-165070a.log`: viewports de escritorio y móvil con estado simulado donde indica. No equivalen a escucha física, tacto real ni partida íntegra.
+- `audio-soak-de5eca4.log`: 60 s en HUB con audio, entrada real, CDP y GC explícito; registra heap JS, DOM y listeners antes/después, sin escrituras de estado. No mide memoria nativa de audio ni demuestra ausencia de fugas; otra campaña corría simultáneamente.
+- `campana-reactiva-de5eca4.log`: repetición sobre código fijado `de5eca4`, salida 0, diez residentes y victoria persistente sin escribir estado. La traza sobrevive recargas: no hubo reacción ni hueco en esta ruta. El sondeo de audio se ejecutó parcialmente en paralelo.
