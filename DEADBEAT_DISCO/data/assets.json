@@ -239,6 +239,34 @@
       "availability": "embedded-image",
       "sha256": "ff7d042d13b022ec2e231a55c0103caba7a31e3c245ec10dcc9970292476bc3e"
     },
+    "pickup_credits_00": {
+      "path": "assets/extracted/pickup_credits_00.webp",
+      "index": 445,
+      "sourceReference": "window.__DD_IMAGES_R1[445]",
+      "availability": "embedded-image",
+      "sha256": "237ce1226a11ea73fa36381e4d8c05da9313ccfdf54674246bd5d797fa02d77a"
+    },
+    "pickup_heart_00": {
+      "path": "assets/extracted/pickup_heart_00.webp",
+      "index": 446,
+      "sourceReference": "window.__DD_IMAGES_R1[446]",
+      "availability": "embedded-image",
+      "sha256": "8276211cf627047fc153e7cfbcb4bc4c52cdcea73dfdad2a306c59ecadaaf414"
+    },
+    "proj_slug": {
+      "path": "assets/extracted/proj_slug.webp",
+      "index": 465,
+      "sourceReference": "window.__DD_IMAGES_R1[465]",
+      "availability": "embedded-image",
+      "sha256": "256c9b36c5a0bcae1e11e0b345a974849a7c1f74c07017a6be8115e2b7d7a33b"
+    },
+    "proj_pellet": {
+      "path": "assets/extracted/proj_pellet.webp",
+      "index": 467,
+      "sourceReference": "window.__DD_IMAGES_R1[467]",
+      "availability": "embedded-image",
+      "sha256": "01591d228de718d2562c2d95daaec72a61069999887bdb55831891d4042387ad"
+    },
     "boss_00_anden_idle": {
       "path": "assets/extracted/boss_00_anden_idle.webp",
       "index": 405,
