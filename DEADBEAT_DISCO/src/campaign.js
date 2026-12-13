@@ -1,3 +1,4 @@
+import {traceProjectileSolid} from './projectile-geometry.js';
 import {updateStageGaps,resolvePlayerStageGaps,createGapDirector,requestStageGap,updateGapDirector,updateIraGapRule,clearStageGapsOnDeath} from './stage-gaps.js';
 import {GameState} from './game.js';
 import {sourceTouchMode,sourceEncounterLimits,createReactiveDirector,updateReactiveDirector,directorDamage,directorKill,updateAttackSlots,finishAttackSlot,releaseAttackSlot,selectMovementResponse} from './encounter-director.js';
@@ -68,8 +69,37 @@ export class CampaignState extends GameState {
    const clearPath=(actor,ax,ay,length)=>{const steps=Math.ceil(length/8);for(let i=1;i<=steps;i++){const x=actor.x+ax*length*i/steps,y=actor.y+ay*length*i/steps,r=actor.r*.78;if(x<r||y<r||x>room.width-r||y>room.height-r||(room.boundary&&!room.boundary.contains(x,y,r))||room.hash.query(new Rect(x-r,y-r,2*r,2*r)).some(p=>p instanceof Circle?circleCircle({x,y,r},p):circleRect({x,y,r},p)))return false}return true};
    const previousState=e.st;let mv;if(!e.attackSlot){const radius={dancer:235,sprinter:270,tank:205,speaker:310}[e.type],angle=Math.atan2(e.y-this.player.y,e.x-this.player.x);mv=pursuitVector(e,{x:this.player.x+Math.cos(angle)*radius,y:this.player.y+Math.sin(angle)*radius},room,dt,.85*e.speed)}else if(e.type==='dancer')mv=updateDancer(e,this.player,dt,(a,p,t,s)=>pursuitVector(a,p,room,t,s));else if(e.type==='speaker')mv=updateSpeaker(e,this.player,dt,(a,p,t,s)=>pursuitVector(a,p,room,t,s),clearPath,p=>this.enemyProjectiles.push(p),{projectileCount:()=>this.enemyProjectiles.length,directorBudget:limits.directorBudget,projectileLimit:limits.projectileLimit});else{mv=(e.type==='tank'?updateTank:updateSprinter)(e,this.player,dt,clearPath);if((e.type==='tank'&&e.st==='advance')||(e.type==='sprinter'&&e.st==='stalk'))mv=pursuitVector(e,this.player,room,dt,e.speed*(e.type==='tank'?.55:.92))}finishAttackSlot(e,previousState);const steps=Math.max(1,Math.ceil(Math.hypot(mv.x,mv.y)/8));for(let i=0;i<steps;i++){e.x+=mv.x/steps;e.y+=mv.y/steps;room.resolve(e)}
   }else if(d>e.r+this.player.r){const mv=pursuitVector(e,this.player,room,dt,e.speed);e.x+=mv.x;e.y+=mv.y;room.resolve(e);e.x=Math.max(e.r,Math.min(room.width-e.r,e.x));e.y=Math.max(e.r,Math.min(room.height-e.r,e.y))}if(!(e.type==='resident'&&e.entrance>0)&&(!['sprinter','tank','dancer','speaker'].includes(e.type)||e.attackSlot)&&Math.hypot(e.x-this.player.x,e.y-this.player.y)<=e.r+this.player.r&&!this.invulnerable&&e.attackCooldown<=0){if(this.shield>0){this.shield--;this.invulnerable=.6}else{this.health--;this.invulnerable=1}directorDamage(this.director);this.onSound?.('hurt');e.attackCooldown=1;if(e.attackSlot)releaseAttackSlot(e,1.6);if(this.health<=0){this.dead=true;clearStageGapsOnDeath(this.stageDirector,this.world.room);playerDefeatEffect(this.visualEffects,this.player);this.onSound?.('death');this.message='Has caído · recarga la página para reiniciar'}}}
-  for(const p of this.projectiles){const steps=Math.max(1,Math.ceil(Math.hypot(p.vx,p.vy)*dt/8));for(let i=0;i<steps&&p.life>0;i++){p.prevX71=p.x;p.prevY71=p.y;p.x+=p.vx*dt/steps;p.y+=p.vy*dt/steps;if(p.x<0||p.y<0||p.x>room.width||p.y>room.height||(room.boundary&&!room.boundary.contains(p.x,p.y))){p.life=0;break}const obstacle=room.hash.query(new Rect(p.x-p.r,p.y-p.r,p.r*2,p.r*2)).some(r=>r instanceof Circle?circleCircle(p,r):circleRect(p,r));if(obstacle){p.life=0;break}for(let n=0;n<14&&p.life>0;n++){let target=null,first=Infinity;for(const e of this.enemies){if(e.hp<=0||p.hit.has(e.id)||(e.type==='resident'&&e.entrance>0))continue;const t=projectileContact(p,e);if(t<first){first=t;target=e}}if(!target)break;target.hitFlash=.12;target.hp-=p.damage*enemyHitMultiplier(target,p)*(target.type==='resident'?residentDamageMultiplier(target):1);p.hit.add(target.id);if(p.pierce>0)p.pierce--;else p.life=0}}p.life-=dt}
-  for(const p of this.enemyProjectiles){const steps=Math.max(1,Math.ceil(Math.hypot(p.vx,p.vy)*dt/8));for(let i=0;i<steps&&p.life<p.maxLife;i++){p.x+=p.vx*dt/steps;p.y+=p.vy*dt/steps;const r=p.r*.5;if(p.x<0||p.y<0||p.x>room.width||p.y>room.height||(room.boundary&&!room.boundary.contains(p.x,p.y))||room.hash.query(new Rect(p.x-r,p.y-r,2*r,2*r)).some(shape=>shape instanceof Circle?circleCircle({x:p.x,y:p.y,r},shape):circleRect({x:p.x,y:p.y,r},shape))){p.life=p.maxLife;break}if(circleCircle(p,this.player)){p.life=p.maxLife;if(!this.invulnerable&&!this.dead){if(this.shield>0){this.shield--;this.invulnerable=.6}else{this.health--;this.invulnerable=1}directorDamage(this.director);this.onSound?.('hurt');if(this.health<=0){this.dead=true;clearStageGapsOnDeath(this.stageDirector,this.world.room);playerDefeatEffect(this.visualEffects,this.player);this.onSound?.('death');this.message='Has caído · recarga la página para reiniciar'}}break}}p.life+=dt}this.enemyProjectiles=this.enemyProjectiles.filter(p=>p.life<p.maxLife);
+  // bh/sg in the source clip each projectile segment against solids and arena
+  // edges before target contact. Gaps are not included in those solid queries.
+  for(const p of this.projectiles){
+   const steps=Math.max(1,Math.ceil(Math.hypot(p.vx,p.vy)*dt/8));
+   for(let i=0;i<steps&&p.life>0;i++){
+    p.prevX71=p.x;p.prevY71=p.y;
+    const trace=traceProjectileSolid(room,p.x,p.y,p.x+p.vx*dt/steps,p.y+p.vy*dt/steps,Math.max(1,p.r*.5));
+    p.x=trace.x;p.y=trace.y;
+    for(let n=0;n<14&&p.life>0;n++){
+     let target=null,first=Infinity;
+     for(const e of this.enemies){if(e.hp<=0||p.hit.has(e.id)||(e.type==='resident'&&e.entrance>0))continue;const t=projectileContact(p,e);if(t<first){first=t;target=e}}
+     if(!target)break;
+     target.hitFlash=.12;target.hp-=p.damage*enemyHitMultiplier(target,p)*(target.type==='resident'?residentDamageMultiplier(target):1);p.hit.add(target.id);
+     if(p.pierce>0)p.pierce--;else p.life=0;
+    }
+    if(trace.blocked)p.life=0;
+   }
+   p.life-=dt;
+  }
+  for(const p of this.enemyProjectiles){
+   const steps=Math.max(1,Math.ceil(Math.hypot(p.vx,p.vy)*dt/8));
+   for(let i=0;i<steps&&p.life<p.maxLife;i++){
+    p.prevX71=p.x;p.prevY71=p.y;
+    const trace=traceProjectileSolid(room,p.x,p.y,p.x+p.vx*dt/steps,p.y+p.vy*dt/steps,p.r*.5);
+    p.x=trace.x;p.y=trace.y;
+    if(projectileContact(p,this.player)!==Infinity){p.life=p.maxLife;if(!this.invulnerable&&!this.dead){if(this.shield>0){this.shield--;this.invulnerable=.6}else{this.health--;this.invulnerable=1}directorDamage(this.director);this.onSound?.('hurt');if(this.health<=0){this.dead=true;clearStageGapsOnDeath(this.stageDirector,this.world.room);playerDefeatEffect(this.visualEffects,this.player);this.onSound?.('death');this.message='Has caído · recarga la página para reiniciar'}}break}
+    if(trace.blocked){p.life=p.maxLife;break}
+   }
+   p.life+=dt;
+  }
+  this.enemyProjectiles=this.enemyProjectiles.filter(p=>p.life<p.maxLife);
   this.projectiles=this.projectiles.filter(p=>p.life>0);const bossRoom=['boss','core'].includes(room.config.type);for(let i=this.enemies.length-1;i>=0;i--)if(this.enemies[i].hp<=0){const defeated=this.enemies[i];this.enemies.splice(i,1);this.defeated++;directorKill(this.director);const isBoss=bossRoom&&!defeated.bossAdd;this.credits+=(isBoss?130:18)+(defeated.credit72||0);if(defeated.bossAdd&&!defeated._bossCounted){const owner=this.enemies.find(e=>e.id===defeated.bossId);if(owner)owner.addsAlive=Math.max(0,owner.addsAlive-1)}if(!isBoss)enemyDefeatEffect(this.visualEffects,defeated);if(isBoss){if(defeated.type==='resident')bossDefeatEffect(this.visualEffects,defeated,this.player);for(const [type,offset,r] of [['credits',-16,13],['heart',16,11]]){const p={type,x:defeated.x+offset,y:defeated.y,r,life:0,maxLife:14};room.resolve(p);this.pickups.push(p)}}}const state=this.roomStates.get(`${this.floor}:${room.id}`);if(!this.enemies.length&&!state.paid&&!['start','shop','treasure'].includes(room.config.type)){state.paid=true;if(!bossRoom)this.onSound?.('roomClear');if(bossRoom)this.credits+=this.floor===9?300:110+35*this.floor;this.message=bossRoom?'Residente derrotado · pulsa E para continuar':'Sala despejada · puertas abiertas'}
   // Subset of the source boss drops: credits and heart. The source also emits
   // a companion and handles score/overdrive at full health and shield.
