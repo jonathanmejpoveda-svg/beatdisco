@@ -6,13 +6,13 @@ export function createAnden(resident,round,id,x,y){const hp=Math.round((100+22*M
 function blocked(room,x,y,r){if(x<r||y<r||x>room.width-r||y>room.height-r||room.boundary&&!room.boundary.contains(x,y,r))return true;return room.hash.query(new Rect(x-r,y-r,2*r,2*r)).some(shape=>shape instanceof Circle?circleCircle({x,y,r},shape):circleRect({x,y,r},shape))}
 function gapSafe(room,boss,angle,player){for(let i=1;i<=16;i++)if(blocked(room,boss.x+220*Math.cos(angle)*i/16,boss.y+220*Math.sin(angle)*i/16,player.r+4))return false;return true}
 function chooseGap(room,boss,player){let best=null,score=-Infinity;for(let i=0;i<32;i++){const a=i*Math.PI/16;if(!gapSafe(room,boss,a,player))continue;const x=boss.x+220*Math.cos(a),y=boss.y+220*Math.sin(a);const clearance=Math.min(x,y,room.width-x,room.height-y);const s=clearance-.08*Math.hypot(x-player.x,y-player.y);if(s>score){score=s;best=a}}return best}
-export function updateAnden(boss,player,dt,room,definitions,emit,projectileCount=0,{directorBudget=24,projectileLimit=80,touch=false}={}){
+export function updateAnden(boss,player,dt,room,definitions,emit,projectileCount=0,{directorBudget=24,projectileLimit=80,touch=false,random=Math.random}={}){
  let currentProjectileCount=projectileCount;
  if(boss.hp/boss.maxHp<.35&&!boss.berserk){boss.berserk=true;boss.phase='berserk';boss.phaseTimer=0;boss.pattern71='';boss.patternWarn71=0;boss.attackTimer=1}
  else if(boss.hp/boss.maxHp<.68&&!boss.enteredVolley&&!boss.berserk){boss.enteredVolley=true;boss.phase='volley';boss.phaseTimer=2.4;boss.pattern71='';boss.patternWarn71=0;boss.attackTimer=1}
  if(boss.entrance>0){boss.entrance=Math.max(0,boss.entrance-dt);return}
  let dx=player.x-boss.x,dy=player.y-boss.y,d=Math.hypot(dx,dy)||.001;
- if(boss.phase!=='berserk'){boss.phaseTimer-=dt;if(boss.phaseTimer<=0&&!boss.pattern71){boss.phase=boss.phase==='volley'?'ranged':boss.phase==='chase'?'ranged':'chase';boss.phaseTimer=boss.phase==='chase'?4.2:3.5}}
+ if(boss.phase!=='berserk'){boss.phaseTimer-=dt;if(boss.phaseTimer<=0&&!boss.pattern71){boss.phase=boss.phase==='volley'?'ranged':boss.phase==='chase'?'ranged':'chase';boss.phaseTimer=boss.phase==='chase'?3.4+1.6*random():2.8+1.4*random()}}
  const speed=boss.speed*Math.min(boss.escalate.cap,1+boss.waveT*boss.escalate.per)*(boss.phase==='berserk'?1.55:1);
  if(boss.exposedT>0)boss.exposedT=Math.max(0,boss.exposedT-dt);
  else if(!boss.pattern71){const factor=boss.phase==='chase'||boss.phase==='berserk'?1:.6*(d<260?-1:d>320?1:0);boss.x+=dx/d*speed*factor*dt;boss.y+=dy/d*speed*factor*dt;room.resolve(boss)}
