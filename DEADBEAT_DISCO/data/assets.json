@@ -127,6 +127,48 @@
       "availability": "embedded-image",
       "sha256": "8269f69ae1dc4c452cba324cd67f569d5958d88e6f85dc6aed17b7fb2a9b0d99"
     },
+    "prop_potted_plant": {
+      "path": "assets/extracted/prop_potted_plant.webp",
+      "index": 358,
+      "sourceReference": "window.__DD_IMAGES_R1[358]",
+      "availability": "embedded-image",
+      "sha256": "bdd4cdf935b26fb65cbd1adfcd851e35dab64368905a70e7458309acd8e91ccd"
+    },
+    "prop_bench_neon": {
+      "path": "assets/extracted/prop_bench_neon.webp",
+      "index": 147,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/props/prop_bench_neon.png\"]",
+      "availability": "embedded-image",
+      "sha256": "fa0e99e627deaac09f322ddeb48a43ea24aaaea4e5b7e27e12490ea129adabe6"
+    },
+    "prop_speaker_tower": {
+      "path": "assets/extracted/prop_speaker_tower.webp",
+      "index": 154,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/props/prop_speaker_tower.png\"]",
+      "availability": "embedded-image",
+      "sha256": "6b35b939a36e608d1af267d34c7efde6362850d87e9f0f2a058cefce9ce8929c"
+    },
+    "prop_cooler_neon": {
+      "path": "assets/extracted/prop_cooler_neon.webp",
+      "index": 369,
+      "sourceReference": "window.__DD_IMAGES_R1[369]",
+      "availability": "embedded-image",
+      "sha256": "2316fd1bca2610a309d3f23da51e79c5cd6d44bf0df65ad434ee11b3f65b707a"
+    },
+    "prop_vending_machine": {
+      "path": "assets/extracted/prop_vending_machine.webp",
+      "index": 368,
+      "sourceReference": "window.__DD_IMAGES_R1[368]",
+      "availability": "embedded-image",
+      "sha256": "d0bd080a0abee9b583e7ac6f30187fc7cd3709a4e4a8fe2a49f25b24327386f7"
+    },
+    "enemy_dancer_windup": {
+      "path": "assets/extracted/enemy_dancer_windup.webp",
+      "index": 394,
+      "sourceReference": "window.__DD_IMAGES_R1[394]",
+      "availability": "embedded-image",
+      "sha256": "19206a6403f11f4c6fa11574f2a41a669d2410e64bd542a2c93511189f70564f"
+    },
     "npc_bartender_hub": {
       "path": "assets/extracted/npc_bartender_hub.webp",
       "index": 1,

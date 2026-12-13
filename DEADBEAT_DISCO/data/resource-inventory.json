@@ -9,10 +9,10 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 115,
-    "integrated": 83,
+    "loaded": 121,
+    "integrated": 89,
     "comparedPixels": 60,
-    "pendingIntegration": 571,
+    "pendingIntegration": 565,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -5000,11 +5000,18 @@
       ],
       "visiblePixels": 28888,
       "extractedPath": "assets/extracted/all/147.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "prop_bench_neon"
+      ],
+      "modularPaths": [
+        "assets/extracted/prop_bench_neon.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -5224,11 +5231,18 @@
       ],
       "visiblePixels": 50061,
       "extractedPath": "assets/extracted/all/154.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "prop_speaker_tower"
+      ],
+      "modularPaths": [
+        "assets/extracted/prop_speaker_tower.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -11744,11 +11758,18 @@
       ],
       "visiblePixels": 32938,
       "extractedPath": "assets/extracted/all/358.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "prop_potted_plant"
+      ],
+      "modularPaths": [
+        "assets/extracted/prop_potted_plant.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -12144,11 +12165,18 @@
       ],
       "visiblePixels": 55307,
       "extractedPath": "assets/extracted/all/368.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "prop_vending_machine"
+      ],
+      "modularPaths": [
+        "assets/extracted/prop_vending_machine.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -12184,11 +12212,18 @@
       ],
       "visiblePixels": 50846,
       "extractedPath": "assets/extracted/all/369.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "prop_cooler_neon"
+      ],
+      "modularPaths": [
+        "assets/extracted/prop_cooler_neon.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -13226,11 +13261,18 @@
       ],
       "visiblePixels": 31270,
       "extractedPath": "assets/extracted/all/394.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "enemy_dancer_windup"
+      ],
+      "modularPaths": [
+        "assets/extracted/enemy_dancer_windup.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,

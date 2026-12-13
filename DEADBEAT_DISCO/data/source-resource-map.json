@@ -4,11 +4,11 @@
   "method": "referencias estáticas y selectores identificados; candidatos no demuestran uso en ejecución",
   "counts": {
     "records": 654,
-    "originalFunctionIdentified": 72,
+    "originalFunctionIdentified": 78,
     "withSourceAlias": 636,
-    "withRuntimeMentionCandidates": 285,
-    "unresolved": 582,
-    "integrated": 83
+    "withRuntimeMentionCandidates": 286,
+    "unresolved": 576,
+    "integrated": 89
   },
   "records": [
     {
@@ -60,6 +60,12 @@
           "id": "assets/characters/npc_bartender_hub.png",
           "script": "dd-portable-assets",
           "offset": 22682933
+        },
+        {
+          "id": "hub_bartender_npc",
+          "script": "dd-engine-v88",
+          "offset": 24589877,
+          "via": "manifest.entries.npc_bartender_hub.src"
         }
       ],
       "manifestEntries": [
@@ -71,7 +77,8 @@
       ],
       "originalIdentifiers": [
         "npc_bartender_hub",
-        "assets/characters/npc_bartender_hub.png"
+        "assets/characters/npc_bartender_hub.png",
+        "hub_bartender_npc"
       ],
       "classification": [
         "HUB (candidato)"
@@ -84,6 +91,21 @@
           "script": "dd-engine-v88",
           "function": "station",
           "offset": 24813239
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24526565
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24589877
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24659807
         }
       ],
       "modularIds": [
@@ -5099,6 +5121,12 @@
           "id": "assets/props/prop_bench_neon.png",
           "script": "dd-portable-assets",
           "offset": 22693767
+        },
+        {
+          "id": "limbo_bench_prop",
+          "script": "dd-engine-v88",
+          "offset": 24588409,
+          "via": "manifest.entries.prop_bench_neon.src"
         }
       ],
       "manifestEntries": [
@@ -5110,14 +5138,15 @@
       ],
       "originalIdentifiers": [
         "prop_bench_neon",
-        "assets/props/prop_bench_neon.png"
+        "assets/props/prop_bench_neon.png",
+        "limbo_bench_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / indirect __DDM_GET_V5 alias",
+      "condition": "decoración o bailarín del HUB si su recurso está disponible; puede tener otros usos",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-world-24",
@@ -5128,14 +5157,59 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22824670
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411532
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411611
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24588409
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "classifyMasterPropLegacy81",
+          "offset": 24624680
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626546
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626570
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24628842
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24654615
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "prop_bench_neon"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[148]",
@@ -5202,6 +5276,12 @@
           "id": "assets/props/prop_chest_closed.png",
           "script": "dd-portable-assets",
           "offset": 22693896
+        },
+        {
+          "id": "campaign_loot_chest",
+          "script": "dd-engine-v88",
+          "offset": 24585983,
+          "via": "manifest.entries.prop_chest_closed.src"
         }
       ],
       "manifestEntries": [
@@ -5213,7 +5293,8 @@
       ],
       "originalIdentifiers": [
         "prop_chest_closed",
-        "assets/props/prop_chest_closed.png"
+        "assets/props/prop_chest_closed.png",
+        "campaign_loot_chest"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -5231,6 +5312,31 @@
           "script": "dd-world-24",
           "function": "drawPickup",
           "offset": 22873664
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "Uf",
+          "offset": 23571837
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24585983
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24625741
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24625768
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24654276
         }
       ],
       "modularIds": [],
@@ -5304,6 +5410,12 @@
           "id": "assets/props/prop_mirror_baroque.png",
           "script": "dd-portable-assets",
           "offset": 22694022
+        },
+        {
+          "id": "fraude_mirror_prop",
+          "script": "dd-engine-v88",
+          "offset": 24586886,
+          "via": "manifest.entries.prop_mirror_baroque.src"
         }
       ],
       "manifestEntries": [
@@ -5315,7 +5427,8 @@
       ],
       "originalIdentifiers": [
         "prop_mirror_baroque",
-        "assets/props/prop_mirror_baroque.png"
+        "assets/props/prop_mirror_baroque.png",
+        "fraude_mirror_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -5338,6 +5451,41 @@
           "script": "dd-engine-v88",
           "function": "furniture",
           "offset": 24811652
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24138675
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24155027
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24586886
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24628071
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24628260
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24628292
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24654396
         }
       ],
       "modularIds": [],
@@ -5401,6 +5549,12 @@
           "id": "assets/props/prop_sofa_magenta.png",
           "script": "dd-portable-assets",
           "offset": 22694148
+        },
+        {
+          "id": "lujuria_divan_prop",
+          "script": "dd-engine-v88",
+          "offset": 24588629,
+          "via": "manifest.entries.prop_sofa_magenta.src"
         }
       ],
       "manifestEntries": [
@@ -5412,7 +5566,8 @@
       ],
       "originalIdentifiers": [
         "prop_sofa_magenta",
-        "assets/props/prop_sofa_magenta.png"
+        "assets/props/prop_sofa_magenta.png",
+        "lujuria_divan_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -5435,6 +5590,26 @@
           "script": "dd-engine-v88",
           "function": "portrait",
           "offset": 24814233
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24588629
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626733
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626759
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24660113
         }
       ],
       "modularIds": [],
@@ -5452,6 +5627,12 @@
           "id": "assets/props/prop_speaker_tower.png",
           "script": "dd-portable-assets",
           "offset": 22694213
+        },
+        {
+          "id": "club_speaker_tower_prop",
+          "script": "dd-engine-v88",
+          "offset": 24586323,
+          "via": "manifest.entries.prop_speaker_tower.src"
         }
       ],
       "manifestEntries": [
@@ -5463,27 +5644,73 @@
       ],
       "originalIdentifiers": [
         "prop_speaker_tower",
-        "assets/props/prop_speaker_tower.png"
+        "assets/props/prop_speaker_tower.png",
+        "club_speaker_tower_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / indirect __DDM_GET_V5 alias",
+      "condition": "decoración o bailarín del HUB si su recurso está disponible; puede tener otros usos",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-world-24",
           "function": null,
           "offset": 22824772
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24135452
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24137427
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24139557
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24170719
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24171244
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411691
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411778
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24586323
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "prop_speaker_tower"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[155]",
@@ -10736,6 +10963,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22707669
+        },
+        {
+          "id": "wall_neon_club_crest",
+          "script": "dd-engine-v88",
+          "offset": 24590507,
+          "via": "manifest.entries.prop_hub_fox_neon.src"
         }
       ],
       "manifestEntries": [
@@ -10747,7 +10980,8 @@
       ],
       "originalIdentifiers": [
         "prop_hub_fox_neon",
-        "src"
+        "src",
+        "wall_neon_club_crest"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)",
@@ -10776,6 +11010,26 @@
           "script": "dd-engine-v88",
           "function": "portrait",
           "offset": 24814259
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24135524
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24405136
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "NARR_afterBuild",
+          "offset": 24500170
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24590507
         }
       ],
       "modularIds": [],
@@ -10793,6 +11047,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22708255
+        },
+        {
+          "id": "abyssal_portal_pad",
+          "script": "dd-engine-v88",
+          "offset": 24585335,
+          "via": "manifest.entries.threshold_descent_pad.src"
         }
       ],
       "manifestEntries": [
@@ -10804,7 +11064,8 @@
       ],
       "originalIdentifiers": [
         "threshold_descent_pad",
-        "src"
+        "src",
+        "abyssal_portal_pad"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -10822,6 +11083,21 @@
           "script": "dd-world-24",
           "function": "drawDescentPad",
           "offset": 22834015
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24290042
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "drawHubFloorLayer",
+          "offset": 24451756
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24585335
         }
       ],
       "modularIds": [],
@@ -10944,6 +11220,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22713149
+        },
+        {
+          "id": "wall_stained_glass_arch",
+          "script": "dd-engine-v88",
+          "offset": 24590586,
+          "via": "manifest.entries.wall_panel_vip_window.src"
         }
       ],
       "manifestEntries": [
@@ -10955,7 +11237,8 @@
       ],
       "originalIdentifiers": [
         "wall_panel_vip_window",
-        "src"
+        "src",
+        "wall_stained_glass_arch"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -10968,6 +11251,41 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22824039
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "_b",
+          "offset": 24132523
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24135963
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24136873
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24137760
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24139276
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24171278
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24590586
         }
       ],
       "modularIds": [],
@@ -10985,6 +11303,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22713434
+        },
+        {
+          "id": "nucleo_pillar_prop",
+          "script": "dd-engine-v88",
+          "offset": 24588905,
+          "via": "manifest.entries.wall_pillar_obsidian.src"
         }
       ],
       "manifestEntries": [
@@ -10996,7 +11320,8 @@
       ],
       "originalIdentifiers": [
         "wall_pillar_obsidian",
-        "src"
+        "src",
+        "nucleo_pillar_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -11044,6 +11369,26 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22824070
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24588905
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "classifyMasterPropLegacy81",
+          "offset": 24625515
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "classifyMasterPropLegacy81",
+          "offset": 24625541
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24628743
         }
       ],
       "modularIds": [
@@ -11146,6 +11491,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22714618
+        },
+        {
+          "id": "wall_traicion_glacier_panel",
+          "script": "dd-engine-v88",
+          "offset": 24590153,
+          "via": "manifest.entries.wall_ice_glacier.src"
         }
       ],
       "manifestEntries": [
@@ -11157,7 +11508,8 @@
       ],
       "originalIdentifiers": [
         "wall_ice_glacier",
-        "src"
+        "src",
+        "wall_traicion_glacier_panel"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -11170,6 +11522,21 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22824203
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24138914
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24590153
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24659919
         }
       ],
       "modularIds": [],
@@ -11187,6 +11554,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22714915
+        },
+        {
+          "id": "wall_ira_furnace_vent",
+          "script": "dd-engine-v88",
+          "offset": 24590238,
+          "via": "manifest.entries.wall_wrath_furnace.src"
         }
       ],
       "manifestEntries": [
@@ -11198,7 +11571,8 @@
       ],
       "originalIdentifiers": [
         "wall_wrath_furnace",
-        "src"
+        "src",
+        "wall_ira_furnace_vent"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -11216,6 +11590,21 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22823872
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24137200
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24590238
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24659949
         }
       ],
       "modularIds": [],
@@ -11954,6 +12343,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22719943
+        },
+        {
+          "id": "decor_potted_palm",
+          "script": "dd-engine-v88",
+          "offset": 24585262,
+          "via": "manifest.entries.prop_neon_palm.src"
         }
       ],
       "manifestEntries": [
@@ -11965,7 +12360,8 @@
       ],
       "originalIdentifiers": [
         "prop_neon_palm",
-        "src"
+        "src",
+        "decor_potted_palm"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -11983,6 +12379,21 @@
           "script": "dd-world-24",
           "function": "drawProp",
           "offset": 22835601
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24585262
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24614550
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24694534
         }
       ],
       "modularIds": [],
@@ -12087,6 +12498,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22721091
+        },
+        {
+          "id": "club_neon_planter_prop",
+          "script": "dd-engine-v88",
+          "offset": 24586161,
+          "via": "manifest.entries.prop_potted_plant.src"
         }
       ],
       "manifestEntries": [
@@ -12098,14 +12515,15 @@
       ],
       "originalIdentifiers": [
         "prop_potted_plant",
-        "src"
+        "src",
+        "club_neon_planter_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / indirect __DDM_GET_V5 alias",
+      "condition": "decoración o bailarín del HUB si su recurso está disponible; puede tener otros usos",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-world-24",
@@ -12116,14 +12534,59 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22824722
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24155048
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24171312
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411187
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411274
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411360
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411448
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24586161
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24625853
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "prop_potted_plant"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[359]",
@@ -12495,6 +12958,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22723955
+        },
+        {
+          "id": "wall_gula_bottle_rack",
+          "script": "dd-engine-v88",
+          "offset": 24590374,
+          "via": "manifest.entries.prop_bar_bottles.src"
         }
       ],
       "manifestEntries": [
@@ -12506,7 +12975,8 @@
       ],
       "originalIdentifiers": [
         "prop_bar_bottles",
-        "src"
+        "src",
+        "wall_gula_bottle_rack"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -12524,6 +12994,16 @@
           "script": "dd-engine-v88",
           "function": "furniture",
           "offset": 24811445
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24136262
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24590374
         }
       ],
       "modularIds": [],
@@ -12602,6 +13082,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22725448
+        },
+        {
+          "id": "club_vending_machine_prop",
+          "script": "dd-engine-v88",
+          "offset": 24586406,
+          "via": "manifest.entries.prop_vending_machine.src"
         }
       ],
       "manifestEntries": [
@@ -12613,14 +13099,15 @@
       ],
       "originalIdentifiers": [
         "prop_vending_machine",
-        "src"
+        "src",
+        "club_vending_machine_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / indirect __DDM_GET_V5 alias",
+      "condition": "decoración o bailarín del HUB si su recurso está disponible; puede tener otros usos",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-world-24",
@@ -12631,14 +13118,44 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22824978
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411950
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24586406
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626109
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626142
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24654080
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "prop_vending_machine"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[369]",
@@ -12648,6 +13165,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22725722
+        },
+        {
+          "id": "club_water_cooler_prop",
+          "script": "dd-engine-v88",
+          "offset": 24586596,
+          "via": "manifest.entries.prop_cooler_neon.src"
         }
       ],
       "manifestEntries": [
@@ -12659,14 +13182,15 @@
       ],
       "originalIdentifiers": [
         "prop_cooler_neon",
-        "src"
+        "src",
+        "club_water_cooler_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
+      "originalFunction": "dd-engine-v88: buildHubSpace / indirect __DDM_GET_V5 alias",
+      "condition": "decoración o bailarín del HUB si su recurso está disponible; puede tener otros usos",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
       "runtimeMentionCandidates": [
         {
           "script": "dd-world-24",
@@ -12682,14 +13206,54 @@
           "script": "dd-world-24",
           "function": "drawProp",
           "offset": 22835806
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24154948
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24411864
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24586596
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24625983
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626013
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24654044
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24654161
         }
       ],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "modularIds": [
+        "prop_cooler_neon"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[370]",
@@ -12699,6 +13263,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22726334
+        },
+        {
+          "id": "gula_banquet_table",
+          "script": "dd-engine-v88",
+          "offset": 24587062,
+          "via": "manifest.entries.prop_banquet_table.src"
         }
       ],
       "manifestEntries": [
@@ -12710,7 +13280,8 @@
       ],
       "originalIdentifiers": [
         "prop_banquet_table",
-        "src"
+        "src",
+        "gula_banquet_table"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -12738,6 +13309,21 @@
           "script": "dd-world-24",
           "function": null,
           "offset": 22825640
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24587062
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24627054
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24627086
         }
       ],
       "modularIds": [],
@@ -12755,6 +13341,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22726912
+        },
+        {
+          "id": "club_roadcase_crate_prop",
+          "script": "dd-engine-v88",
+          "offset": 24586242,
+          "via": "manifest.entries.prop_crate_club.src"
         }
       ],
       "manifestEntries": [
@@ -12766,7 +13358,8 @@
       ],
       "originalIdentifiers": [
         "prop_crate_club",
-        "src"
+        "src",
+        "club_roadcase_crate_prop"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)"
@@ -12794,6 +13387,36 @@
           "script": "dd-engine-v88",
           "function": "furniture",
           "offset": 24811602
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24154986
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24586242
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "classifyMasterPropLegacy81",
+          "offset": 24624213
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626257
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24626289
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24654238
         }
       ],
       "modularIds": [],
@@ -13736,6 +14359,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22737655
+        },
+        {
+          "id": "hub_clubber_dancer_a",
+          "script": "dd-engine-v88",
+          "offset": 24587625,
+          "via": "manifest.entries.enemy_dancer_walk.src"
         }
       ],
       "manifestEntries": [
@@ -13747,10 +14376,12 @@
       ],
       "originalIdentifiers": [
         "enemy_dancer_walk",
-        "src"
+        "src",
+        "hub_clubber_dancer_a"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)",
+        "HUB (candidato)",
         "variante de animación (candidato)"
       ],
       "originalFunction": null,
@@ -13761,6 +14392,26 @@
           "script": "dd-engine-v88",
           "function": "portrait",
           "offset": 24814081
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24172998
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24413632
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "drawFigurant",
+          "offset": 24519281
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24587625
         }
       ],
       "modularIds": [
@@ -13782,6 +14433,12 @@
           "id": "src",
           "script": "dd-assets-24",
           "offset": 22737987
+        },
+        {
+          "id": "hub_clubber_dancer_b",
+          "script": "dd-engine-v88",
+          "offset": 24587704,
+          "via": "manifest.entries.enemy_dancer_windup.src"
         }
       ],
       "manifestEntries": [
@@ -13793,22 +14450,50 @@
       ],
       "originalIdentifiers": [
         "enemy_dancer_windup",
-        "src"
+        "src",
+        "hub_clubber_dancer_b"
       ],
       "classification": [
         "campaña o jugabilidad (candidato)",
+        "HUB (candidato)",
         "variante de animación (candidato)"
       ],
-      "originalFunction": null,
-      "condition": null,
-      "frequency": null,
-      "runtimeMentionCandidates": [],
-      "modularIds": [],
-      "modularUsage": [],
-      "integrated": false,
+      "originalFunction": "dd-engine-v88: buildHubSpace / indirect __DDM_GET_V5 alias",
+      "condition": "decoración o bailarín del HUB si su recurso está disponible; puede tener otros usos",
+      "frequency": "dependiente del estado/escena; frecuencia no cuantificada",
+      "runtimeMentionCandidates": [
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24173067
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24413655
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": "drawFigurant",
+          "offset": 24519356
+        },
+        {
+          "script": "dd-engine-v88",
+          "function": null,
+          "offset": 24587704
+        }
+      ],
+      "modularIds": [
+        "enemy_dancer_windup"
+      ],
+      "modularUsage": [
+        "src/hub.js",
+        "src/renderer.js"
+      ],
+      "integrated": true,
       "observedInGame": null,
-      "mapped": false,
-      "unresolved": true
+      "mapped": true,
+      "unresolved": false
     },
     {
       "id": "__DD_IMAGES_R1[395]",
