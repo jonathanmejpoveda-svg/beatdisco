@@ -75,3 +75,17 @@ El botón **Activar audio** (menú o pausa) requiere una interacción del usuari
 ### Secuencias de apertura y descenso
 
 `dd-opening-24` se recupera con `npm run recover:opening`; solo se adapta el puente de activación/volumen de audio para respetar los controles modulares. Los 16 recursos de la secuencia se recuperan del mapa portable mediante `npm run assets`; el servidor de este proyecto sirve sus rutas originales. Nueva partida reproduce la introducción de 32 segundos y la grieta reproduce el descenso de 4,6 segundos antes de entrar en campaña. Espacio o clic permiten saltarlas tras 0,4 segundos. El tiempo de juego se detiene durante la secuencia. La conexión con el HUB modular es una adaptación; `dd-cine-24`, cinemáticas narrativas internas, residentes y transiciones restantes no están portadas.
+
+### Prueba automatizada con entradas reales
+
+La prueba opcional `tools/playthrough.mjs` usa Chromium/Playwright Core y **solo lee** el estado para planificar y verificar: actúa mediante teclado y clics, sin escribir variables del juego. Parte de un contexto limpio con la semilla predeterminada; recorre la primera planta, compra, derrota al jefe adaptado, vuelve al HUB y recarga. Requiere instalar `playwright-core` sin guardarlo como dependencia del proyecto y disponer de Chromium:
+
+```sh
+npm install --no-save --no-package-lock playwright-core
+npm start # en otra terminal
+CHROME_PATH=/ruta/a/chromium node tools/playthrough.mjs
+PLAY_VIEWPORT=mobile CHROME_PATH=/ruta/a/chromium node tools/playthrough.mjs
+CHROME_PATH=/ruta/a/chromium node tools/touch-smoke.mjs
+```
+
+`SMOKE_URL` permite cambiar el servidor (predeterminado `http://127.0.0.1:3000/`). En el recorrido móvil se usan teclado y ratón con viewport de 390×844; la prueba independiente `touch-smoke` emula pantalla táctil y cubre menú, salto de secuencias, desplazamiento e interacción hasta el descenso, no la partida completa en táctil. `browser-smoke.mjs` sigue siendo otra prueba útil pero prepara algunos estados artificialmente.
