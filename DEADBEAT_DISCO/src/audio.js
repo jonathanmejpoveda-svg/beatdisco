@@ -6,7 +6,7 @@ export const SHOT_TONES=Object.freeze({shotgun:[100,.15,'sawtooth',.055],rail:[1
 export const BOSS_TONES=Object.freeze({bossIn:[[150,.55,'sawtooth',.12,0],[96,.8,'square',.1,.14]],bossPhase:[[660,.09,'square',.08,0],[990,.12,'square',.06,.04]],gapOn:[[150,.35,'sawtooth',.07,0],[92,.5,'sine',.05,.05]],gapOut:[[330,.16,'triangle',.045,0]]});
 export class AudioManager{
  constructor({AudioContextClass=globalThis.AudioContext||globalThis.webkitAudioContext,coverFactory=createCoverMusic,volume=.8}={}){this.AudioContextClass=AudioContextClass;this.volume=Math.max(0,Math.min(1,volume));this.enabled=false;this.paused=false;this.context=null;this.gain=null;this.cover=coverFactory({vol:this.volume,muted:false,ui:true});this.events=0}
- enable(){if(!this.AudioContextClass)return false;try{if(!this.context){this.context=new this.AudioContextClass();this.gain=this.context.createGain();this.gain.gain.value=.29*this.volume;this.gain.connect(this.context.destination)}this.enabled=true;if(!this.paused)this.context.resume?.();return true}catch{return false}}
+ enable(){if(!this.AudioContextClass)return false;try{if(!this.context){this.context=new this.AudioContextClass();this.gain=this.context.createGain();this.gain.gain.value=.29*this.volume;this.gain.connect(this.context.destination)}this.enabled=true;if(this.paused)this.context.suspend?.();else this.context.resume?.();return true}catch{return false}}
  disable(){this.enabled=false;this.cover.stop(0);this.context?.suspend?.()}
  setVolume(value){if(!Number.isFinite(value))return;this.volume=Math.max(0,Math.min(1,value));this.cover.setVol(this.volume);if(this.gain)this.gain.gain.value=.29*this.volume}
  pause(){this.paused=true;if(this.enabled)this.context?.suspend?.()}
