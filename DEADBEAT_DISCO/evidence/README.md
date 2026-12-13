@@ -86,3 +86,7 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `recursos/campana-0e9e0f0.log`: salida 1, derrota legítima en MATARIFE con efectos integrados; siete capturas en `recursos/encuentros-en-pantalla/`. No se fuerza el resultado.
 - `recursos/campana-c621fd5.log`: salida 1, derrota legítima en TRAIDOR con efectos y aros; nueve capturas en `recursos/encuentros-final/`. No se atribuye causa concreta al motor sin pruebas adicionales. No se alcanzó el núcleo en esta repetición.
 - `recursos/encuentro-6d945fc.log`: prueba real hasta derrota de ANDÉN, salida 0 sobre archivos de trabajo; `recursos/encuentros-aros/anden.png`. `smoke-*.log` usan estado simulado donde indica el propio guion; no son partidas completas. `pruebas.log` registra suite y check. Varias campañas y smokes se solaparon; no constituyen mediciones de rendimiento aislado.
+
+### Comparaciones de la nueva fase
+
+`escenas/repro-47f81dd/` contiene capturas reproducibles del menú y entrada al HUB, contextos limpios a 1280×800 con controles normales. `escenas/menu-*-baseline.png` y `hub-modular-139e72a.png` son referencias anteriores a las mejoras. `escenas/smoke-2127aed.log` contiene smoke con estado simulado explícito; `escenas/campana-139e72a.log` y `residentes-139e72a/` son encuentro parcial con entradas reales, sin inyección. No confundir con una comparación de combate original/modular ni con campaña completa. El proceso `tools/compare-scenes.mjs` no calcula fidelidad ni sincroniza animaciones.

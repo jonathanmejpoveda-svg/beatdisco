@@ -49,3 +49,21 @@ La columna de imagen describe la selección real del adaptador `resolveBossArt`,
 | NÚCLEO FINAL | fan, ring, burst, spiral | 5 · electro/fuego por fase | boss_09_nucleo_idle (fallback) |
 
 Las transiciones de `src/anden.js` y `src/resident-hunters.js` incluyen persecución, distancia, barrido según variante, entrada a descarga/furia y fases de núcleo; `src/boss-patterns.js`, `src/resident-minions.js` y `src/boss-corridor.js` conectan parcialmente patrones, avisos y escenario. Las pruebas controladas no establecen equivalencia temporal ni de todos los ataques. Las láminas comparan los 40 ficheros (reposo, ataque, impacto y derrota), aunque 26 de sus variantes no sean seleccionadas por el wrapper.
+
+## Fase de mapeo y comparación de escenas (47f81dd)
+
+El archivo reproducible `data/source-resource-map.json` complementa, no sustituye, `data/resource-inventory.json`. Se genera con `node tools/map-source-resources.mjs` después de regenerar el inventario; sus offsets corresponden al HTML con continuaciones de línea eliminadas. Extrae referencias a índices, aliases y entradas del manifiesto, y busca menciones literales candidatas en scripts. Las coincidencias no resuelven por sí mismas concatenaciones, referencias indirectas, ni prueban que una rama se ejecute. Las categorías «candidato» tampoco son una clasificación funcional validada. Un alias o una mención no es integración.
+
+| Estado | Cantidad | Alcance |
+|---|---:|---|
+| Encontrados, extraídos e integridad | 654 | Auditoría previa; 651 imágenes y 3 fuentes |
+| Con alguna referencia directa o ficha de manifiesto | 636 | Referencias estáticas; no 636 usos demostrados |
+| Con menciones literales candidatas en scripts de ejecución | 285 | No todas se han resuelto funcionalmente |
+| Con selector/función original identificada en este mapa | 63 | Subconjunto explícito, incluye estados condicionales y recursos ya conectados previamente |
+| Sin función original resuelta en este mapa | 591 | Pendientes de investigación; no significa que el original no los utilice |
+| Con ruta modular en manifiesto/apertura | 106 | No equivale a carga real de todas las rutas |
+| Con conexión estática modular identificada | 74 | Incluye apertura; no equivale a visibilidad ni fidelidad |
+| Sin conexión estática identificada | 580 | No conectar de forma indiscriminada |
+| Comparados antes píxel a píxel | 60 | Auditoría anterior, sin equivalencia de escena |
+
+Reproducir la auditoría anterior de recursos requiere `npm run assets -- --all` cuando no esté el directorio ignorado; no es necesario para el arranque normal. `observedInGame:null` sigue indicando que el inventario general no evalúa observación. El nuevo fondo de menú 636, logo y medallón/escudo/cabina del HUB se ven en las capturas de escena; los dos nuevos fotogramas de marcha 63 y 64 están conectados al selector, pero no se ha instrumentado una campaña para demostrar individualmente su visibilidad. La función original de las variantes de residentes permanece condicionada por revisión/anclajes; no se han forzado variantes incompatibles.
