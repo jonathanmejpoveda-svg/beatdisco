@@ -31,6 +31,19 @@ Esta tabla actualiza las afirmaciones históricas posteriores. «Integración» 
 | Derrota, reinicio, persistencia | Guardado modular, limpieza al entrar y cancelación de anuncios. | Pruebas de derrota/reintento previas; cien transiciones controladas sin pago duplicado ni restos. | Guardado y final originales no portados; faltan estrés de sesiones largas y hardware real. |
 
 
+
+## Integridad y recuperación de recursos — actualización vigente
+
+Línea base `ee2fe49`: 234 pruebas; extractor activo `tools/extract-assets.js`; HTML original intacto. El inventario detallado y reproducible está en [`INVENTARIO_RECURSOS.md`](INVENTARIO_RECURSOS.md) y `data/resource-inventory.json`. Se encontraron **654 registros incrustados**, se reconstruyeron y decodificaron **654**, con un duplicado legítimo de contenido; **69** están conectados estáticamente al motor o apertura, **585** sin conexión identificada. Son 100 índices precargados y 60 imágenes comparadas por píxel; precarga, comparación o conexión condicional no prueban visibilidad ni paridad.
+
+| Área | Encontrado / extraído / integridad | Conexión y validación | Diferencia pendiente |
+|---|---|---|---|
+| Atlas y suelos | Atlas 550 y 10 suelos prioritarios: bytes y píxeles coinciden con HTML, atlas 1024×1323. | El atlas y suelos se usan; capas y escala de suelo siguen adaptadas. | Comparación de escenas completas, cámara y geometría originales no terminada. |
+| Diez residentes | Sus 40 imágenes idle/attack/hit/death se extraen y comparan píxel a píxel. | Reposo conectado para los diez; ataques dedicados compatibles para ANDÉN, MAGNETA, BUFÉ y POGO; los demás estados usan fallback del wrapper final fuente. Aros de protección/exposición recuperados. | Un recurso alternativo extraído no equivale a animación usada: las fichas sin anclajes/revisión compatibles se descartan en el wrapper original. Faltan movimiento, brillo, timing y comparación visual completa de cada encuentro. |
+| Recogibles, proyectiles, efectos | Créditos, corazón, proyectil y perdigón, chispa, plasma y explosión extraídos y comparados. | Nuevas rutas de dibujo conectadas; pruebas controladas. La explosión es condicional y no se ha demostrado visible en juego. | Sombras/glow y sucesos originales completos pendientes; el adaptador no modifica geometría jugable. |
+| Música / sonidos / fuentes / interfaz | Código de síntesis y tres fuentes inventariados; no se han supuesto pistas binarias. | Música y señales parciales; sprites de menú y apertura conectados. | No hay escucha física ni paridad de mezcla, ni integración de todos los iconos y fuentes. |
+
+
 ## Identidad específica de cada cámara en la fuente
 
 Los patrones siguientes son datos originales; los cinco están conectados parcialmente a los residentes correspondientes. La implementación no reproduce todas las interacciones con el director y el entorno.

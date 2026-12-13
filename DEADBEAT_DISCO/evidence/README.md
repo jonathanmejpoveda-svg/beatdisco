@@ -78,3 +78,11 @@ No se realizó una partida completa con eventos táctiles; la prueba táctil de 
 - `cruzada-campana-3-459c322.log`: salida 0, diez residentes y victoria persistente sobre build fija con las nuevas señales musicales `xi`, sin escribir estado. No hubo respuesta ni hueco registrado.
 - `cruzada-campana-4-b4d9184.log`: salida 0, diez residentes y victoria persistente sobre build fija que incluye la corrección de cupos, sin escribir estado. No hubo respuesta ni hueco registrado.
 - Las cuatro campañas se solaparon en parte y usan bot y Chromium headless de escritorio; el número de repeticiones no verifica tacto físico, escucha, paridad, ni rendimiento aislado. La prueba de colisión es separada y no debe atribuirse a estas campañas.
+
+## Integridad de recursos y recuperación visual
+
+- `recursos/decodificacion.json`: auditoría reproducible de **654** registros incrustados comparados con la fuente y decodificados por Chromium; 60 comparaciones exactas de píxeles. `atlas-nativo.png`, `atlas.png`, `suelos.png`, `residentes-idle.png`, `residentes-estados.png`, `efectos.png` e `interfaz.png` comparan fuente / extracción, no escenas completas de ambos motores.
+- `recursos/campana-bd79eed.log`: salida 0, diez residentes y victoria persistente sin escritura de estado sobre copia fijada `bd79eed`; `recursos/encuentros/` contiene diez capturas naturales. Algunas quedan recortadas o tapadas por interfaz.
+- `recursos/campana-0e9e0f0.log`: salida 1, derrota legítima en MATARIFE con efectos integrados; siete capturas en `recursos/encuentros-en-pantalla/`. No se fuerza el resultado.
+- `recursos/campana-c621fd5.log`: salida 1, derrota legítima en TRAIDOR con efectos y aros; nueve capturas en `recursos/encuentros-final/`. No se atribuye causa concreta al motor sin pruebas adicionales. No se alcanzó el núcleo en esta repetición.
+- `recursos/encuentro-6d945fc.log`: prueba real hasta derrota de ANDÉN, salida 0 sobre archivos de trabajo; `recursos/encuentros-aros/anden.png`. `smoke-*.log` usan estado simulado donde indica el propio guion; no son partidas completas. `pruebas.log` registra suite y check. Varias campañas y smokes se solaparon; no constituyen mediciones de rendimiento aislado.
