@@ -10,7 +10,8 @@
     "check": "node tools/check.js",
     "pretest": "npm run assets",
     "precheck": "npm run assets",
-    "recover": "node tools/recover-catalog.js"
+    "recover": "node tools/recover-catalog.js",
+    "recover:audio": "node tools/recover-audio.js"
   },
   "engines": {
     "node": ">=18"

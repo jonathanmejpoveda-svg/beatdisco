@@ -35,3 +35,7 @@ Nueva partida empieza en el refugio: forma octogonal y seis posiciones de `build
 ## Siguiente fase — tienda y progresión (avance parcial)
 
 En la sala de tienda se ofrece una interfaz funcional para dos armas ya conectadas; se usa su coste `ja` y la fórmula de `Dg`, se comprueban créditos, límite de dos, sustitución y stock, y se conserva el inventario en guardado modular. Las partidas nuevas empiezan con M1911; los guardados previos conservan su inventario. El surtido fijo de dos armas y los premios de sala no son el sistema original: faltan el surtido completo, pasivos, progresión permanente, economía y moneda de neón. `npm test` 38/38 y `npm run check` correctos. Chromium comprobó abrir y comprar en una tienda real del grafo con sala y créditos colocados por el test; no se probó ganar esos créditos jugando.
+
+## Siguiente fase — audio (avance parcial)
+
+Se recuperó literalmente el sintetizador procedural de portada de `dd-cover-audio-24` con una herramienta reproducible y se conectó al menú, activación explícita y volumen. Los disparos, compra y daño emplean parámetros de tonos originales, con una mezcla modular adaptada; el motor de música y mezcla de campaña y el resto de eventos no están portados. No se encontraron URIs embebidas `data:audio/` ni `data:video/` al inspeccionar el HTML, lo que no descarta otros métodos o fuentes externas. `npm test` 40/40 y `npm run check` pasaron. Chromium verificó activación de Web Audio, parada de la portada al iniciar y evento de disparo; no se realizó escucha física ni se comprobó calidad sonora.
