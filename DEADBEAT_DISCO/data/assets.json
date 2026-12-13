@@ -218,6 +218,27 @@
       "availability": "embedded-image",
       "sha256": "29445caf4bfe5069acd073342f9dd9ad0f41227e462a5880d1e30cb55a29a188"
     },
+    "enemy_drone_walk": {
+      "path": "assets/extracted/enemy_drone_walk.webp",
+      "index": 397,
+      "sourceReference": "window.__DD_IMAGES_R1[397]",
+      "availability": "embedded-image",
+      "sha256": "184f9648d910d9860af9f67952821ca58a2b0af95560a922c209d8bbc737819e"
+    },
+    "enemy_drone_windup": {
+      "path": "assets/extracted/enemy_drone_windup.webp",
+      "index": 398,
+      "sourceReference": "window.__DD_IMAGES_R1[398]",
+      "availability": "embedded-image",
+      "sha256": "a8722d91ec3e89f0e3ccaad6048d397b63f2a851684850c84c9a5feab5b454b3"
+    },
+    "enemy_drone_attack": {
+      "path": "assets/extracted/enemy_drone_attack.webp",
+      "index": 399,
+      "sourceReference": "window.__DD_IMAGES_R1[399]",
+      "availability": "embedded-image",
+      "sha256": "ff7d042d13b022ec2e231a55c0103caba7a31e3c245ec10dcc9970292476bc3e"
+    },
     "atlas_pixel_v5": {
       "path": "assets/extracted/atlas_pixel_v5.png",
       "index": 550,

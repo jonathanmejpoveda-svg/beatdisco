@@ -57,3 +57,22 @@ export function updateTank(e,player,dt,clearPath){
  }
  return {x:vx*speed*dt,y:vy*speed*dt};
 }
+
+// Partial adaptation of the dancer branch of eu. Source sectors, target
+// prediction, random feint cooldowns and the slot scheduler remain absent.
+export function updateDancer(e,player,dt,pursue){
+ const dx=player.x-e.x,dy=player.y-e.y,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d,dir=e.strafeDir||1;
+ e.feintCd=Math.max(0,(e.feintCd||0)-dt);e.slotT=(e.slotT||0)+dt;
+ if((e.feintT||0)>0){e.feintT=Math.max(0,e.feintT-dt);e.feinting=e.feintT>0;if(!e.feinting)e.feintCd=2.7;return {x:(-uy*(e.feintDir||-dir)-.28*ux)*1.08*e.speed*dt,y:(ux*(e.feintDir||-dir)-.28*uy)*1.08*e.speed*dt}}
+ const mv=pursue(e,player,dt,e.speed);if(d>135){mv.x+=(-uy*dir)*.28*e.speed*dt;mv.y+=(ux*dir)*.28*e.speed*dt}
+ if(d>155&&d<235&&e.feintCd<=0&&e.slotT>.45){e.feintT=.32;e.feintDir=-dir;e.feinting=true}return mv;
+}
+// Partial kite/windup/recover speaker branch of eu; no source sector/slot
+// scheduler or predictive aiming, and obstructed lanes use modular pursuit.
+export function updateSpeaker(e,player,dt,pursue,clearPath,emit){
+ const dx=player.x-e.x,dy=player.y-e.y,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d;let mv={x:0,y:0};
+ const aim=()=>{e.aimX=ux;e.aimY=uy};if(!e.st)e.st='kite';
+ if(e.st==='kite'){e.shotCd-=dt;const clear=clearPath(e,ux,uy,d);if(!clear)mv=pursue(e,player,dt,1.06*e.speed);else if(d<215)mv={x:-ux*.9*e.speed*dt,y:-uy*.9*e.speed*dt};else if(d>325)mv=pursue(e,player,dt,.72*e.speed);else mv={x:-uy*(e.strafeDir||1)*.48*e.speed*dt,y:ux*(e.strafeDir||1)*.48*e.speed*dt};if(clear&&e.shotCd<=0&&d<440){e.st='windup';e.stT=.82;e.aimLocked=false;aim();e.shotCd=2.6}}
+ else if(e.st==='windup'){e.stT-=dt;if(!e.aimLocked)aim();if(e.stT<=.24)e.aimLocked=true;if(e.stT<=0){const a=Math.atan2(e.aimY,e.aimX);if(clearPath(e,ux,uy,d))for(let i=-1;i<=1;i++){const angle=a+.22*i;emit({x:e.x+Math.cos(angle)*(e.r+6),y:e.y+Math.sin(angle)*(e.r+6),vx:190*Math.cos(angle),vy:190*Math.sin(angle),r:6,life:0,maxLife:3.6,color:'#2dd4bf',pattern:'speaker'})}e.st='recover';e.stT=.35;e.aimLocked=false}}
+ else{mv={x:-e.aimX*.3*e.speed*dt,y:-e.aimY*.3*e.speed*dt};e.stT-=dt;if(e.stT<=0)e.st='kite'}return mv;
+}
