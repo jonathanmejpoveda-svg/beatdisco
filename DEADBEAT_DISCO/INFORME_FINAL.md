@@ -23,3 +23,7 @@ La fuente suministrada `../index.html` (build identificada como v8.8.24.1) perma
 No están portados íntegramente la IA original, oleadas, residentes y patrones, combate y rasgos de las 121 armas, cuerpo a cuerpo, proyectiles y estados especiales, mejoras, economía y tienda, HUB, objetivos, audio, diálogos, cinemáticas ni progreso/guardados originales. La vida, IA, recompensas, daño, avance, mezcla visual y selección de armas actuales son aproximaciones. El original normaliza `damage/23` antes de aplicar otras fórmulas, mientras que el adaptador usa el valor directo con vidas distintas. Las pruebas no demuestran fidelidad, equilibrio, accesibilidad completa ni una partida humana completa. Este proyecto sigue siendo una **reconstrucción parcial**, no la finalización integral solicitada.
 
 Para ejecutar, controles, recuperación y pruebas, consultar [README.md](README.md).
+
+## Siguiente fase — IA (avance parcial)
+
+Se integró en campaña una adaptación del sprinter basada en las fórmulas base de `iu` y los estados de `eu`, con recursos `enemy_fanatic_*`, persistencia y comprobaciones automatizadas. La vida usa escala ×23 para coexistir con el daño modular aún sin normalizar. La asignación determinista, navegación y contacto son adaptaciones; selección por director, slots, anticipación, variantes, élites, otros tipos y residentes siguen pendientes. No es la IA original completa. En esta fase: `npm test` 34/34 y `npm run check` correctos; el smoke integrado se repetirá al cerrar las fases restantes.

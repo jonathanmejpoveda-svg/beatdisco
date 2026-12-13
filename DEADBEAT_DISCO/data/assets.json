@@ -155,6 +155,27 @@
       "availability": "embedded-image",
       "sha256": "aae61a026563ac3be0137b797f0f0ebaca0ea4df754d85093f476e326960353e"
     },
+    "enemy_fanatic_walk": {
+      "path": "assets/extracted/enemy_fanatic_walk.webp",
+      "index": 385,
+      "sourceReference": "window.__DD_IMAGES_R1[385]",
+      "availability": "embedded-image",
+      "sha256": "07d4cb4ccc5fe2e333bdbc215f0dbfe25a0cb5ee329ea66bfbb88d927acaaadf"
+    },
+    "enemy_fanatic_windup": {
+      "path": "assets/extracted/enemy_fanatic_windup.webp",
+      "index": 386,
+      "sourceReference": "window.__DD_IMAGES_R1[386]",
+      "availability": "embedded-image",
+      "sha256": "01e3b427bd3470fb44ff5fe6f31cded52f16d941a6aaa24d6fadfa3153255242"
+    },
+    "enemy_fanatic_attack": {
+      "path": "assets/extracted/enemy_fanatic_attack.webp",
+      "index": 387,
+      "sourceReference": "window.__DD_IMAGES_R1[387]",
+      "availability": "embedded-image",
+      "sha256": "27a9ec110954162fd919a8d2f4759fc0aa5b516b0cee5c4dbbb3a18ed3056ade"
+    },
     "atlas_pixel_v5": {
       "path": "assets/extracted/atlas_pixel_v5.png",
       "index": 550,

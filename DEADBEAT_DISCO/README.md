@@ -55,3 +55,7 @@ CHROME_PATH=/ruta/a/chromium node tools/browser-smoke.mjs
 ```
 
 Ver `INFORME_FINAL.md` para resultados y límites de validación. El smoke headless no sustituye una partida completa, validación táctil real ni una comparación visual con la build fuente.
+
+### IA recuperada parcialmente (siguiente fase)
+
+`src/enemy-ai.js` conserva las fórmulas base y probabilidades estándar de `iu` para los cuatro tipos. En campaña se usa esa elección, con una semilla determinista de adaptación y sin el director ni el filtro por planta original, **solo para seleccionar sprinters**; los demás tipos siguen siendo el perseguidor anterior. El sprinter usa radio/velocidad y vida base originales (vida multiplicada por 23 para compensar la escala actual de armas), y una adaptación de las fases `stalk`, `windup`, `dash` y `recover` de `eu`. Usa las imágenes `fanatic` del manifiesto original. Se simplificaron navegación, selección de turnos, predicción y colisión; no se portaron élites, guardianes, variantes, patrones de los otros tipos ni director. La composición y número de enemigos por sala siguen siendo aproximados.
