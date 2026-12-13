@@ -33,3 +33,5 @@ test('NÚCLEO FINAL: Th invoca esbirros en patrón final cuando corresponde (sim
 });
 
 test('sr: temporizador de esbirros se congela durante entrada y freezeTimer (controlado)',()=>{const g=new CampaignState(c,{floor:1});g.world.room=g.world.rooms.get('r21');g.enterRoom();const b=g.enemies[0];b.addTimer=.5;b.entrance=1;g.update(.1,{});assert.equal(b.addTimer,.5);b.entrance=0;b.freezeTimer=.2;g.update(.1,{});assert.equal(b.addTimer,.5);g.update(.1,{});assert.equal(b.addTimer,.5);g.update(.1,{});assert.ok(b.addTimer<.5)});
+
+test('sr: esbirro programado consume cupo antes del patrón summon (controlado)',()=>{const g=new CampaignState(c,{floor:5});g.world.room=g.world.rooms.get('r65');g.enterRoom();const b=g.enemies[0];g.player.x=80;g.player.y=80;g.world.room.resolve(g.player);Object.assign(b,{entrance:0,phase:'chase',phaseTimer:99,exposedT:99,addTimer:0,addsMax:1,addsSpawned:0,pattern71:'summon',patternWarn71:0,patternExec71:0,patternShot71:0,patternStep71:0,patternGap71:0});g.update(.01,{});assert.equal(b.pendingAdds.length,1);assert.equal(b.pendingAdds[0].type,'dancer');assert.equal(b.addsSpawned,1);assert.equal(b.pattern71,'')});
