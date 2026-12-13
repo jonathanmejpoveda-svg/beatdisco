@@ -3,7 +3,7 @@ import {createCoverMusic} from './cover-audio.js';
 export const SHOT_TONES=Object.freeze({shotgun:[100,.15,'sawtooth',.055],rail:[1180,.12,'square',.05],energy:[760,.1,'sine',.04],flame:[95,.04,'sawtooth',.018],heavy:[145,.07,'square',.035],ballistic:[660,.045,'square',.025]});
 // Source Ai() (boss entry) and Mi() (non-final phase / sweep). These are
 // only the discrete SFX; xi's music sting and sidechain are not yet ported.
-export const BOSS_TONES=Object.freeze({bossIn:[[150,.55,'sawtooth',.12,0],[96,.8,'square',.1,.14]],bossPhase:[[660,.09,'square',.08,0],[990,.12,'square',.06,.04]]});
+export const BOSS_TONES=Object.freeze({bossIn:[[150,.55,'sawtooth',.12,0],[96,.8,'square',.1,.14]],bossPhase:[[660,.09,'square',.08,0],[990,.12,'square',.06,.04]],gapOn:[[150,.35,'sawtooth',.07,0],[92,.5,'sine',.05,.05]],gapOut:[[330,.16,'triangle',.045,0]]});
 export class AudioManager{
  constructor({AudioContextClass=globalThis.AudioContext||globalThis.webkitAudioContext,coverFactory=createCoverMusic,volume=.8}={}){this.AudioContextClass=AudioContextClass;this.volume=Math.max(0,Math.min(1,volume));this.enabled=false;this.paused=false;this.context=null;this.gain=null;this.cover=coverFactory({vol:this.volume,muted:false,ui:true});this.events=0}
  enable(){if(!this.AudioContextClass)return false;try{if(!this.context){this.context=new this.AudioContextClass();this.gain=this.context.createGain();this.gain.gain.value=.29*this.volume;this.gain.connect(this.context.destination)}this.enabled=true;if(!this.paused)this.context.resume?.();return true}catch{return false}}
