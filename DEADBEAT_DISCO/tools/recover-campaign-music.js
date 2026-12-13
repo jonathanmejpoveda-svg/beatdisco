@@ -10,7 +10,14 @@ for(const [name,marker] of [['Ue','Ue='],['vi','const vi='],['Ei',',Ei='],['ki',
 out+=`export const sourceMusicStates=${states};\n`;
 out+='Object.assign(vi,Ei,Ii);Object.assign(wi,ki,Ri);\n';
 writeFileSync(resolve(root,'src/source-music-data.js'),out);
-const Bi=section('function Bi(','function Li('),Fi=section('function Fi(','function Qi('),Qi=section('function Qi(','const zi='),Ti=section('function Ti(','function Si(');
+const Xi=section('function xi(','function Mi('),Bi=section('function Bi(','function Li('),Fi=section('function Fi(','function Qi('),Qi=section('function Qi(','const zi='),Ti=section('function Ti(','function Si(');
 const prefix=`// Generated from dd-engine-v88 by tools/recover-campaign-music.js.\n// Bi, Fi, Qi and Ti are copied verbatim; ui/di and game state are adapters.\nimport {vi,wi,Di,si} from './source-music-data.js';\nexport function scheduleSourceStep(env,time,index){\nconst {jl,Fl,Zl,Vl,Oi,De,we,Wo,_p,Gr,ir,rn,Ar,ri}=env;const Xl={music:Fl};const zl=Fl;const ie=false;let ni=env.ni||0;const Bp=()=>!!env.lowHealth;const ti=()=>Zl[Oi.floorIndex()]||Zl[0];\nfunction di(freq,duration,type,level,delay,node){const at=jl.currentTime+(delay||0),osc=jl.createOscillator(),gain=jl.createGain();osc.type=type||'sine';osc.frequency.setValueAtTime(freq,at);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(level,at+.01);gain.gain.exponentialRampToValueAtTime(.0001,at+duration);osc.connect(gain);gain.connect(node||Fl);osc.start(at);osc.stop(at+duration+.02)}\nfunction ui(...args){di(...args);return true}\n`;
 writeFileSync(resolve(root,'src/source-music-step.js'),prefix+Ti+'\n'+Fi+'\n'+Qi+'\n'+Bi+'\nBi(time,index);env.ni=ni;\n}\n');
-console.log('Datos y cuatro funciones musicales fuente recuperados; conductor modular separado.');
+const cuePrefix=`// Generated from dd-engine-v88; xi/Fi/Qi/Ti are source code.
+export function scheduleSourceBossCue(env,event){
+if(event!=='bossIn'&&event!=='bossPhase')return;const {jl,Fl,chord,duck}=env;const ie=false;const Xl={music:Fl,duck};const gi=()=>chord;
+function di(freq,duration,type,level,delay,node){const at=jl.currentTime+(delay||0),osc=jl.createOscillator(),gain=jl.createGain();osc.type=type||'sine';osc.frequency.setValueAtTime(freq,at);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(level,at+.01);gain.gain.exponentialRampToValueAtTime(.0001,at+duration);osc.connect(gain);gain.connect(node||Fl);osc.start(at);osc.stop(at+duration+.02)}
+function ui(...args){di(...args);return true}
+`;
+writeFileSync(resolve(root,'src/source-music-cue.js'),cuePrefix+Ti+'\n'+Fi+'\n'+Qi+'\n'+Xi+'\nxi(event);\n}\n');
+console.log('Datos y funciones musicales fuente recuperados; conductor modular separado.');
