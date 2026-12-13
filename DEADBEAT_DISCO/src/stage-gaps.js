@@ -1,5 +1,4 @@
-// K2 / jc.inGap from dd-engine-v88. Gap creation, scheduling, rendering,
-// expiry and player ejection remain part of the unported stage director.
+// K2 / jc.inGap from dd-engine-v88; director and geometry are partial adapters.
 export function activeStageGap(gaps,x,y,r){for(const gap of gaps){if(gap.state!=='on')continue;const px=Math.max(gap.x-gap.hw,Math.min(x,gap.x+gap.hw)),py=Math.max(gap.y-gap.hh,Math.min(y,gap.y+gap.hh));if(Math.hypot(x-px,y-py)<r)return gap}return null}
 
 // jc.update: warn -> on -> out -> removal. Time is reset on activation;
@@ -14,14 +13,14 @@ export function resolvePlayerStageGaps(room,player){if(!room.inGap(player.x,play
 // Partial adapter for jc/L2 -> te2 -> ne2. It only proposes a candidate;
 // the source Gr scheduler and its announce/revalidation/commit are not ported.
 // Room's polygon and spatial hash replace the original Ps/tc/ec geometry.
-export function validateStageGap(room,player,gap,{pickups=[],turrets=[]}={}){
+export function validateStageGap(room,player,gap,{pickups=[],turrets=[],revalidate=false}={}){
  const {x,y,hw,hh}=gap,w=2*hw,h=2*hh;
- if(x-hw<70||x+hw>room.width-70||y-hh<70||y+hh>room.height-70)return {ok:false,reason:'margen'};
- if(Math.hypot(player.x-x,player.y-y)<Math.max(hw,hh)+110)return {ok:false,reason:'jugador'};
+ if(!revalidate&&(x-hw<70||x+hw>room.width-70||y-hh<70||y+hh>room.height-70))return {ok:false,reason:'margen'};
+ if(!revalidate&&Math.hypot(player.x-x,player.y-y)<Math.max(hw,hh)+110)return {ok:false,reason:'jugador'};
  const overlaps=(a,m)=>a.x>x-hw-m&&a.x<x+hw+m&&a.y>y-hh-m&&a.y<y+hh+m;
- if(pickups.some(a=>overlaps(a,26)))return {ok:false,reason:'pickup'};
- if(turrets.some(a=>overlaps(a,30)))return {ok:false,reason:'torreta'};
- if(w*h>room.width*room.height*.22)return {ok:false,reason:'área'};
+ if(!revalidate&&pickups.some(a=>overlaps(a,26)))return {ok:false,reason:'pickup'};
+ if(!revalidate&&turrets.some(a=>overlaps(a,30)))return {ok:false,reason:'torreta'};
+ if(!revalidate&&w*h>room.width*room.height*.22)return {ok:false,reason:'área'};
  const cell=28,cols=Math.ceil(room.width/cell),rows=Math.ceil(room.height/cell),total=cols*rows,blocked=new Uint8Array(total);
  for(let row=0;row<rows;row++)for(let col=0;col<cols;col++){
   const px=(col+.5)*cell,py=(row+.5)*cell,p={x:px,y:py,r:14};let hit=px<22||px>room.width-22||py<22||py>room.height-22||(room.boundary&&!room.boundary.contains(px,py,14));
@@ -38,4 +37,19 @@ export function proposeStageGap(room,player,{zoneCount=0,pickups=[],turrets=[],r
  if(room.gaps.length>=2||room.gaps.length+zoneCount>=3)return null;const positions=[];for(let y=110;y<=room.height-110;y+=60)for(let x=110;x<=room.width-110;x+=60)positions.push({x,y});
  for(let i=positions.length-1;i>0;i--){const j=Math.floor(random()*(i+1))%(i+1);[positions[i],positions[j]]=[positions[j],positions[i]]}
  for(const p of positions.slice(0,10)){const w=170+random()*150,h=130+random()*130,gap={kind:'gap',x:p.x,y:p.y,w,h,hw:w/2,hh:h/2,life:7+random()*5,warn:2.2*warnMul,t:0,state:'warn',outT:0,col:'#22d3ee'};if(validateStageGap(room,player,gap,{pickups,turrets}).ok)return gap}return null;
+}
+
+// Adapted gap-only portion of jc/D2, R2 and the pending commit. The source
+// scheduler owns many other arena events and checks laser/cone hazards too.
+export function createGapDirector(){return {pending:null,lastSpatial:-99,nextId:1,lastResult:null}}
+export function requestStageGap(stage,room,player,{time,roundTime,boss=false,active=true,zoneCount=0,pickups=[],turrets=[],random=Math.random}={}){
+ if(!active||boss||stage.pending||roundTime<6||time-stage.lastSpatial<9)return false;
+ const gap=proposeStageGap(room,player,{zoneCount,pickups,turrets,random});if(!gap)return false;
+ stage.pending={gap,t:1.15,tries:0};stage.lastSpatial=time;stage.lastResult='announced';return true;
+}
+export function updateGapDirector(stage,room,player,dt,{dead=false,active=true,boss=false}={}){
+ const p=stage.pending;if(!p)return null;if(dead||!active||boss){stage.pending=null;stage.lastResult='cancelled';return 'cancelled'}p.t-=dt;if(p.t>0)return null;
+ const invalid=activeStageGap(room.gaps,player.x,player.y,player.r+4)?'jugador dentro':validateStageGap(room,player,p.gap,{revalidate:true}).reason;
+ if(invalid){p.tries++;if(p.tries>4||dead){stage.pending=null;stage.lastResult=invalid;return 'cancelled'}p.t=.22;return 'retry'}
+ const gap=p.gap;gap.id=`GAP-${stage.nextId++}`;gap.state='warn';gap.t=0;gap.outT=0;room.gaps.push(gap);stage.pending=null;stage.lastResult='committed';return 'committed';
 }
