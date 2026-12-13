@@ -1,0 +1,56 @@
+# DEADBEAT DISCO — reconstrucción modular
+
+El proyecto arranca una **campaña adaptada**, no una migración completa ni una reproducción fiel del juego. La build monolítica suministrada sigue intacta en `../index.html`; se desconoce si es la versión primigenia. El directorio modular, los tests originales de las fases 1 y 2 y las auditorías enumeradas en la primera solicitud no estaban en esta rama. La búsqueda por nombre en el Drive conectado no los encontró.
+
+## Ejecución
+
+Node.js 18 o superior. No hay dependencias obligatorias de instalación para el juego o los tests. Conservar `../index.html` junto a este directorio: al arrancar se extraen de él las imágenes utilizadas.
+
+```sh
+cd DEADBEAT_DISCO
+npm start
+# http://localhost:3000
+```
+
+- **WASD/flechas**: moverse; cruzar las puertas para ir a otra sala. Las puertas se bloquean mientras haya enemigos.
+- **Ratón**: apuntar y mantener pulsado para disparar; **espacio**: disparar automáticamente hacia el enemigo más cercano si no se ha apuntado con el ratón. **Q** cambia entre tres armas; **E** avanza de planta después de derrotar al enemigo de la sala del residente. **R** reinicia tras morir o completar el núcleo.
+- Los botones táctiles aparecen en dispositivos de puntero grueso. El mapa muestra el grafo entero y sus tipos, no el sistema de descubrimiento original.
+- Un guardado independiente `deadbeat_modular_v1` almacena planta, sala, posición, enemigos y progreso en `localStorage`, aproximadamente una vez por segundo. No toca ni importa los guardados de la build conservada. El último intervalo puede perderse al cerrar bruscamente o si el navegador suspende el bucle; si el almacenamiento no está disponible no se guarda. Para empezar desde cero, borrar esa clave del almacenamiento local.
+- `?demo=1` conserva la demostración anterior de dos salas. El enlace «Abrir build HTML conservada» sirve la build monolítica en `/legacy`. Esta contiene un script inyectado al final que solicita `/cdn-cgi/challenge-platform/scripts/jsd/main.js` (404 en el servidor local); no se ha alterado la fuente.
+
+## Recuperación y procedencia
+
+`npm run recover` analiza literales de `dd-engine-v88` **sin ejecutar el HTML** y regenera `data/source-catalog.json`, con la huella SHA-256 de la fuente:
+
+- `Co`: 100 descriptores de sala, con sus nombres, categorías, posiciones `p`, decoración y demás campos originales sin reinterpretar.
+- `ja`: 121 definiciones de armas completas como datos; solo tres están conectadas al combate adaptado, y no se han implementado sus rasgos especiales.
+- `Is` y `Ft`: 17 perfiles geométricos; `Go`: seis definiciones de props.
+- `src/dungeon.js` conserva literalmente el algoritmo autónomo de generación y auditoría de grafos v8.6 de la build. Para cada semilla genera las nueve plantas de 11 salas de campaña más tienda y una planta final de núcleo. No existe una conexión fija universal entre las 100 salas: el grafo depende de la semilla.
+- `src/source-geometry.js` adapta `ng` y el ajuste del generador v8.6 para obtener perfil, puntos y dimensiones con `__PW77` desactivado. Los polígonos alimentan `RoomBoundary`, el recorte del suelo y la selección de puertas mediante un puerto de `cg`; la transición utiliza proximidad y dirección hacia fuera. Las posiciones `p` se escalan según la relación 910×630 encontrada en la fuente y se filtran cerca de cuatro puntos cardinales. Las reglas originales de colocación, validación y física son más complejas; no se afirma equivalencia exacta.
+- Las dos imágenes `floor_00_limbo_marble` y `floor_01_lust_dancefloor` del mapa embebido y las muestras de suelo del atlas son transparentes. `src/materials.js` recupera la función de materiales procedurales v8.4 de la build y la utiliza para dibujar los diez suelos; no se presentan esas imágenes transparentes como texturas recuperadas. `atlas_pixel_v5` se extrae del índice 550 y se usa para sprites. Su autoría anterior a la build no está verificada.
+
+## Implementación y limitaciones
+
+`src/campaign.js` conecta catálogos, grafo, salas, cámara, movimiento, disparos, enemigos, créditos, avance de planta y guardado. La IA es una persecución sencilla, no la IA original; las oleadas, valores de vida, daño de contacto, premios, selección libre de tres armas, condiciones de avance, tienda y combate de residente son **adaptaciones**. El disparo usa daño, cadencia, velocidad y número de proyectiles recuperados, pero no reproduce todas las fórmulas, mejoras ni efectos. Las 121 armas están en datos, no son 121 armas jugables. No están portados jefes y patrones originales, combate cuerpo a cuerpo, estados especiales, animaciones completas, audio, economía, tiendas, objetivos, pactos, diálogos, cinemáticas, integración del HUB o guardados de la build.
+
+El render sigue siendo Canvas 2D con Y-sort, sprites y materiales recuperados, cámara y sombras aproximadas. No reproduce toda la composición ni iluminación. El contorno de sala admite polígonos cóncavos y convexos con resolución por candidatos; los props usan círculos y rectángulos alineados. Los anclajes de puerta siguen la selección de aristas de la fuente, pero sus representaciones visuales y transición son aproximadas. Hay huecos de funcionalidad geométrica: no hay SAT polígono-polígono, resolución dinámica general ni detección continua exacta. El generador de grafo está recuperado, pero la generación integral y validación de geometría y colocación del juego no lo están. El proyecto no es independiente del HTML padre para extraer las imágenes.
+
+## Pruebas
+
+```sh
+npm test
+npm run check
+node tools/extract-assets.js --all
+node tools/extract-structures.js
+```
+
+Los archivos generados se guardan en `assets/extracted/`, excluido de Git. `--all` extrae la primera imagen de cada una de las 641 asignaciones indexadas de esta build y conserva alias portables; no garantiza recuperar todas las animaciones, relaciones o recursos de la build. `npm run check` comprueba sintaxis, JSON, manifiesto, huella de la fuente y construcción de las diez plantas con semilla 1.
+
+Smoke opcional de Chromium, con el servidor en marcha y un ejecutable Chromium ya instalado:
+
+```sh
+npm install --no-save --no-package-lock playwright-core
+CHROME_PATH=/ruta/a/chromium node tools/browser-smoke.mjs
+```
+
+Ver `INFORME.md` para resultados y límites de validación. El smoke headless no sustituye una partida completa, validación táctil real ni una comparación visual con la build fuente.

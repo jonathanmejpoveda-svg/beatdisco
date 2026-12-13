@@ -1,0 +1,65 @@
+{
+  "source": "../index.html",
+  "assets": {
+    "floor_00_limbo_marble": {
+      "path": "assets/extracted/floor_00_limbo_marble.webp",
+      "index": 95,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_00_limbo_marble.png\"]",
+      "availability": "transparent-placeholder"
+    },
+    "floor_01_lust_dancefloor": {
+      "path": "assets/extracted/floor_01_lust_dancefloor.webp",
+      "index": 96,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/floors/floor_01_lust_dancefloor.png\"]",
+      "availability": "transparent-placeholder"
+    },
+    "wall_panel_gothic_niche": {
+      "path": "assets/extracted/wall_panel_gothic_niche.webp",
+      "index": 330,
+      "sourceReference": "window.__DD_IMAGES_R1[330]",
+      "availability": "embedded-image"
+    },
+    "wall_panel_neon_crown": {
+      "path": "assets/extracted/wall_panel_neon_crown.webp",
+      "index": 331,
+      "sourceReference": "window.__DD_IMAGES_R1[331]",
+      "availability": "embedded-image"
+    },
+    "wall_pillar_obsidian": {
+      "path": "assets/extracted/wall_pillar_obsidian.webp",
+      "index": 333,
+      "sourceReference": "window.__DD_IMAGES_R1[333]",
+      "availability": "embedded-image"
+    },
+    "player_idle_00": {
+      "path": "assets/extracted/player_idle_00.webp",
+      "index": 59,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_idle_00.png\"]",
+      "availability": "embedded-image"
+    },
+    "player_walk_00": {
+      "path": "assets/extracted/player_walk_00.webp",
+      "index": 61,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_walk_00.png\"]",
+      "availability": "embedded-image"
+    },
+    "player_walk_01": {
+      "path": "assets/extracted/player_walk_01.webp",
+      "index": 62,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/player_walk_01.png\"]",
+      "availability": "embedded-image"
+    },
+    "npc_bartender_hub": {
+      "path": "assets/extracted/npc_bartender_hub.webp",
+      "index": 1,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/characters/npc_bartender_hub.png\"]",
+      "availability": "embedded-image"
+    },
+    "atlas_pixel_v5": {
+      "path": "assets/extracted/atlas_pixel_v5.png",
+      "index": 550,
+      "sourceReference": "dd-engine-v88: d.atlas.src = window.__DD_IMAGES_R1[550]",
+      "availability": "embedded-image"
+    }
+  }
+}
