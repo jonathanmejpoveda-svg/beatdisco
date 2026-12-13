@@ -1,0 +1,87 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] combate r2: dancer, sprinter, dancer
+[1280x800] daño observado: 3 → 2, audio de daño emitido
+[1280x800] sala r2 despejada; vida 2, créditos 54; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r2 → r5
+[1280x800] combate r5: dancer, dancer, dancer
+[1280x800] sala r5 despejada; vida 2, créditos 108; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance
+[1280x800] puerta r5 → r7
+[1280x800] combate r7: dancer, dancer, dancer
+[1280x800] sala r7 despejada; vida 2, créditos 162; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance
+[1280x800] puerta r7 → r9
+[1280x800] combate r9: dancer, sprinter, dancer
+[1280x800] sala r9 despejada; vida 2, créditos 216; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance, sprinter:stalk
+[1280x800] puerta r9 → r7
+[1280x800] puerta r7 → r5
+[1280x800] puerta r5 → r2
+[1280x800] puerta r2 → r0
+[1280x800] puerta r0 → r1
+[1280x800] combate r1: dancer, dancer, dancer
+[1280x800] sala r1 despejada; vida 2, créditos 270; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance
+[1280x800] puerta r1 → r3
+[1280x800] combate r3: tank, sprinter, dancer
+[1280x800] sala r3 despejada; vida 2, créditos 324; proyectiles hostiles máximos observados: 0; estados observados: tank:advance, sprinter:stalk, dancer:dance
+[1280x800] puerta r3 → r1
+[1280x800] puerta r1 → r0
+[1280x800] puerta r0 → r2
+[1280x800] puerta r2 → r5
+[1280x800] puerta r5 → r7
+[1280x800] puerta r7 → s0
+[1280x800] compra real MP-40 324 → 64
+[1280x800] puerta s0 → r7
+[1280x800] puerta r7 → r9
+[1280x800] puerta r9 → r10
+[1280x800] combate r10: resident
+[1280x800] sala r10 despejada; vida 2, créditos 304; proyectiles hostiles máximos observados: 9; estados observados: resident:chase, resident:fan, resident:ranged, resident:volley, resident:burst, resident:berserk
+[1280x800] corazón recogido: vida 3, escudo 0
+[1280x800] bono de créditos recogido: 404
+[1280x800] residente derrotado; regreso a HUB y círculo II desbloqueado
+[1280x800] recarga conserva progreso e inventario
+[1280x800] inicio círculo 2
+[1280x800] puerta r11 → r12
+[1280x800] combate r12: dancer, dancer, dancer
+[1280x800] sala r12 despejada; vida 3, créditos 458; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance
+[1280x800] puerta r12 → r14
+[1280x800] combate r14: tank, dancer, dancer
+[1280x800] sala r14 despejada; vida 3, créditos 512; proyectiles hostiles máximos observados: 0; estados observados: tank:advance, dancer:dance
+[1280x800] puerta r14 → r19
+[1280x800] combate r19: tank, speaker, tank
+[1280x800] sala r19 despejada; vida 3, créditos 566; proyectiles hostiles máximos observados: 0; estados observados: tank:advance, speaker:kite
+[1280x800] puerta r19 → r20
+[1280x800] combate r20: dancer, sprinter, sprinter
+[1280x800] sala r20 despejada; vida 3, créditos 620; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r20 → r21
+[1280x800] encuentro magneta original parcial, sin inyección
+[1280x800] combate r21: resident
+[1280x800] sala r21 despejada; vida 3, créditos 967; proyectiles hostiles máximos observados: 16; estados observados: resident:chase, resident:burst, resident:ranged, resident:volley, dancer:dance, resident:fan, resident:ring, speaker:kite, resident:berserk, resident:spiral
+[1280x800] círculo 2 superado; HUB desbloquea 3
+[1280x800] inicio círculo 3
+[1280x800] puerta r22 → r24
+[1280x800] combate r24: sprinter, dancer, speaker
+[1280x800] sala r24 despejada; vida 3, créditos 1021; proyectiles hostiles máximos observados: 0; estados observados: sprinter:stalk, dancer:dance, speaker:kite, speaker:windup
+[1280x800] puerta r24 → r25
+[1280x800] combate r25: sprinter, dancer, tank
+[1280x800] sala r25 despejada; vida 3, créditos 1075; proyectiles hostiles máximos observados: 0; estados observados: sprinter:stalk, dancer:dance, tank:advance, sprinter:windup
+[1280x800] puerta r25 → r28
+[1280x800] combate r28: dancer, sprinter, sprinter
+[1280x800] sala r28 despejada; vida 3, créditos 1129; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance, sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r28 → r31
+[1280x800] combate r31: tank, tank, sprinter
+[1280x800] sala r31 despejada; vida 3, créditos 1183; proyectiles hostiles máximos observados: 0; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r31 → r32
+[1280x800] encuentro bufe original parcial, sin inyección
+[1280x800] combate r32: resident
+file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:22
+ async function combat({takeDamage=false}={}){let s=await state();if(!s.enemies.length)return s;log(`combate ${s.room}: ${s.enemies.map(e=>e.type).join(', ')}`);const initialHealth=s.health,initialAudio=s.audio,seenStates=new Set(),hasResident=s.enemies.some(e=>e.type==='resident'),deadline=Date.now()+55000;let lastProgress=Date.now(),previous=s.enemies.length,stalled=0,hostilePeak=0;while(Date.now()<deadline){s=await state();if(s.dead)throw Error('Derrota durante combate '+JSON.stringify(s));hostilePeak=Math.max(hostilePeak,s.hostiles.length);for(const e of s.enemies){if(e.st)seenStates.add(e.type+':'+e.st);if(e.phase)seenStates.add(e.type+':'+e.phase);if(e.pattern)seenStates.add(e.type+':'+e.pattern)}if(!s.enemies.length){await setKeys([]);if(hasResident)assert.ok(hostilePeak>0,'no se observaron proyectiles del residente');log(`sala ${s.room} despejada; vida ${s.health}, créditos ${s.credits}; proyectiles hostiles máximos observados: ${hostilePeak}; estados observados: ${[...seenStates].join(', ')||'persecución'}`);return s}if(s.enemies.length!==previous){previous=s.enemies.length;lastProgress=Date.now()}const nearest=[...s.enemies].sort((a,b)=>Math.hypot(a.x-s.player.x,a.y-s.player.y)-Math.hypot(b.x-s.player.x,b.y-s.player.y))[0];const dist=Math.hypot(nearest.x-s.player.x,nearest.y-s.player.y);if(takeDamage&&s.health===initialHealth){if(dist>150)await navigate({x:nearest.x,y:nearest.y},100,{timeout:8000,roomExpected:s.room});else {await setKeys([]);await sleep(160)}continue}if(takeDamage){assert.ok(s.audio>initialAudio,'sin audio de daño');log(`daño observado: ${initialHealth} → ${s.health}, audio de daño emitido`);takeDamage=false}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                              ^
+
+Error: Derrota durante combate {"room":"r32","location":"campaign","floor":2,"health":0,"shield":0,"dead":true,"credits":1237,"defeated":51,"unlocked":2,"finished":false,"weaponIds":["m1911","mp40"],"player":{"x":420.93910407771745,"y":703.2566205647349},"hostiles":[{"x":163.76615184886853,"y":872.8774557976645,"vx":-173.84313484539305,"vy":63.27372651524874,"pattern":"ring"},{"x":43.46937893032081,"y":633.5551878781849,"vx":-207,"vy":2.535018874235021e-14,"pattern":"ring"},{"x":1357.324106180637,"y":183.77644957080614,"vx":141.7182219770109,"vy":-118.91570779200983,"pattern":"ring"}],"pickups":[],"enemies":[{"id":"2:r32:0","x":646.077877129239,"y":590.8820937762155,"hp":1174.999999999999,"type":"resident","resident":"bufe","phase":"berserk","pattern":"burst","r":34},{"id":"2:r32:0:add:4","x":637.960435681339,"y":792.7683451006817,"hp":46,"type":"speaker","st":"kite","r":12}],"doors":[{"to":"r31","side":"north","x":674.3885522372896,"y":20.8,"nx":0,"ny":1}],"message":"Has caído · recarga la página para reiniciar","time":103.34900000001075,"shopOpen":false,"audio":0,"graph":[{"key":"r22","kind":"start","links":["r24","r23"]},{"key":"r23","kind":"combat","links":["r22","r26"]},{"key":"r24","kind":"combat","links":["r22","r25","s2"]},{"key":"r25","kind":"combat","links":["r24","r28","r29"]},{"key":"r26","kind":"combat","links":["r23","r27"]},{"key":"r27","kind":"combat","links":["r26","r30"]},{"key":"r28","kind":"combat","links":["r25","r31"]},{"key":"r29","kind":"treasure","links":["r25"]},{"key":"r30","kind":"combat","links":["r27"]},{"key":"r31","kind":"combat","links":["r28","r32"]},{"key":"r32","kind":"boss","links":["r31"]},{"key":"s2","kind":"shop","links":["r24"]}]}
+    at combat (file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:22:447)
+    at async file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:64:416
+
+Node.js v22.22.3
