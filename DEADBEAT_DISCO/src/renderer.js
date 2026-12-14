@@ -1,7 +1,7 @@
 import {drawCircleFloor} from './circle-floor.js';
 import {paintSourceMaterial} from './source-material82.js';
 import {walkSprite} from './player-animation.js';
-import {drawBossTelegraph} from './boss-telegraph.js';
+import {drawBossTelegraph,drawBossSweep} from './boss-telegraph.js';
 import {HUB_STATIONS,nearestHubStation} from './hub.js';
 import {materialTile} from './materials.js';
 import {BOSS_ART,drawBossArt} from './boss-art.js';
@@ -51,7 +51,7 @@ export class Renderer {
   for(const p of game.pickups||[]){if(!drawSourcePickup(ctx,assets,p,game.time)){ctx.fillStyle=p.type==='heart'?'#ef4444':'#fde68a';ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();ctx.fillStyle='#160d1c';ctx.font='bold 15px sans-serif';ctx.textAlign='center';ctx.fillText(p.type==='heart'?'♥':'C',p.x,p.y+5)}}
   // Simplified telegraph from Ch: the pattern and cyan escape sector remain visible.
   for(const b of game.enemies||[])if(b.type==='resident'&&b.entrance>0){const progress=1-b.entrance/1.3;ctx.save();ctx.strokeStyle='#fca5a5';ctx.lineWidth=3;for(let i=0;i<3;i++){const v=(progress+i/3)%1;ctx.globalAlpha=.55*(1-v);ctx.beginPath();ctx.arc(b.x,b.y,b.r*(.7+2.4*v),0,2*Math.PI);ctx.stroke()}ctx.restore()}
-  for(const b of game.enemies||[])if(b.phase==='sweep'&&b.sweep){const sw=b.sweep,a=sw.a0+sw.dir*Math.min(1,Math.max(0,(sw.t-sw.warn)/sw.fire))*sw.arc;ctx.save();ctx.strokeStyle='#fb7185';ctx.globalAlpha=sw.t<sw.warn?.45:.85;ctx.lineWidth=sw.t<sw.warn?3:14;if(sw.t<sw.warn)ctx.setLineDash([12,8]);ctx.beginPath();ctx.moveTo(b.x,b.y);ctx.lineTo(b.x+720*Math.cos(a),b.y+720*Math.sin(a));ctx.stroke();ctx.restore()}
+  for(const b of game.enemies||[])if(b.type==='resident'&&b.sweep)drawBossSweep(ctx,b,game.time)
   for(const b of game.enemies||[])for(const z of b.zones||[]){ctx.save();ctx.globalAlpha=z.state==='warn'?.2:.35;ctx.fillStyle=z.type==='fire'?'#f97316':'#facc15';ctx.beginPath();ctx.arc(z.x,z.y,z.r,0,Math.PI*2);ctx.fill();ctx.globalAlpha=.85;ctx.lineWidth=3;ctx.strokeStyle=z.type==='fire'?'#fb923c':'#fde68a';if(z.state==='warn')ctx.setLineDash([10,8]);ctx.stroke();ctx.restore()}
   for(const b of game.enemies||[])for(const p of b.pendingAdds||[]){ctx.save();ctx.strokeStyle='#fbbf24';ctx.setLineDash([8,6]);ctx.lineWidth=3;ctx.beginPath();ctx.arc(p.x,p.y,24,0,Math.PI*2);ctx.stroke();ctx.restore()}
   for(const b of game.enemies||[])if(b.type==='resident'&&b.pattern71)drawBossTelegraph(ctx,b,game.catalog.bossPatterns[b.pattern71]);
