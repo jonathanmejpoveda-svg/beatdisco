@@ -2,7 +2,9 @@ import {clamp} from './geometry.js';
 // computeAdaptiveCameraZoom and DD_STAGE24.frameZoom, in CSS pixels.
 export function adaptiveCameraZoom(width,height,room,hub=false){const w=Math.max(320,Number(width)||1280),h=Math.max(240,Number(height)||720),targetH=clamp(h/.8,740,960);let z=h/targetH;if(w/z<656)z=Math.max(w/656,h/1420);z=+Math.max(z,w/2280,h/1760).toFixed(4);if(hub)return w/h<.83?Math.min(z,Math.max(w/970,h/1760)):Math.min(z,Math.max(h/1370,w/2760,Math.min(h/1265,w/2090)));if(w/h>1.12&&room?.width>0)return Math.min(z,Math.max(.84*z,Math.min(w/(room.width+122),h/(room.height+206))));return z}
 export class Camera {
- constructor(width=800,height=520){this.width=width;this.height=height;this.x=0;this.y=0;this.deadzone={x:90,y:65};this.smoothing=6;this.sourceMode=false;this.look={x:0,y:0}}
+ constructor(width=800,height=520){this.width=width;this.height=height;this.x=0;this.y=0;this.deadzone={x:90,y:65};this.smoothing=6;this.sourceMode=false;this.look={x:0,y:0};this.arrivalZoom=1}
+ beginArrival(finalFloor=false){this.arrivalZoom=finalFloor?1.16:1.08}
+ advanceArrival(dt){this.arrivalZoom+=(1-this.arrivalZoom)*Math.min(1,Math.max(0,dt)*4.2);if(this.arrivalZoom-1<.001)this.arrivalZoom=1}
  snap(target,room){this.x=target.x-this.width/2;this.y=target.y-this.height/2;this.look={x:0,y:0};if(this.sourceMode)this.sourceClamp(room,true);else this.clamp(room)}
  sourceTarget(x,y,room){const dead=90,axis=(v,size,view)=>view>=size-2*dead?size/2:clamp(v,Math.max(0,view/2-dead),size-Math.max(0,view/2-dead));return {x:axis(x,room.width,this.width),y:axis(y,room.height,this.height)}}
  // Q clamps to the source world (2500 x 1850), centered on the local room.

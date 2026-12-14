@@ -9,10 +9,10 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 148,
-    "integrated": 116,
+    "loaded": 152,
+    "integrated": 120,
     "comparedPixels": 60,
-    "pendingIntegration": 538,
+    "pendingIntegration": 534,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -11687,11 +11687,20 @@
       ],
       "visiblePixels": 23649,
       "extractedPath": "assets/extracted/all/355.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "prop_neon_palm",
+        "decor_potted_palm"
+      ],
+      "modularPaths": [
+        "assets/extracted/prop_neon_palm.webp",
+        "assets/extracted/decor_potted_palm.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-decor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20065,11 +20074,18 @@
       ],
       "visiblePixels": 76384,
       "extractedPath": "assets/extracted/all/558.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "decor_neon_rug"
+      ],
+      "modularPaths": [
+        "assets/extracted/decor_neon_rug.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-decor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20095,11 +20111,18 @@
       ],
       "visiblePixels": 12974,
       "extractedPath": "assets/extracted/all/559.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "decor_neon_painting"
+      ],
+      "modularPaths": [
+        "assets/extracted/decor_neon_painting.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-decor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20125,11 +20148,18 @@
       ],
       "visiblePixels": 2849,
       "extractedPath": "assets/extracted/all/560.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "decor_chrome_railing"
+      ],
+      "modularPaths": [
+        "assets/extracted/decor_chrome_railing.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-decor.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,

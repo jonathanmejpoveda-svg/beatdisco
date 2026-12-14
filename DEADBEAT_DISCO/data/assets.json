@@ -183,6 +183,13 @@
       "availability": "embedded-image",
       "sha256": "bdd4cdf935b26fb65cbd1adfcd851e35dab64368905a70e7458309acd8e91ccd"
     },
+    "prop_neon_palm": {
+      "path": "assets/extracted/prop_neon_palm.webp",
+      "index": 355,
+      "sourceReference": "window.__DD_IMAGES_R1[355]",
+      "availability": "embedded-image",
+      "sha256": "2b43e1279ddb8c51389ad362e957eb56b226dfda2295828e335eba83b5ec45bd"
+    },
     "prop_bench_neon": {
       "path": "assets/extracted/prop_bench_neon.webp",
       "index": 147,
@@ -1048,6 +1055,34 @@
       "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.nucleo_cathedral_stage",
       "availability": "embedded-image",
       "sha256": "ec806d0be22f2b7279b86511cc0d05fba8301b99e22bb63396d9297963e8a7e8"
+    },
+    "decor_neon_rug": {
+      "path": "assets/extracted/decor_neon_rug.webp",
+      "index": 558,
+      "sourceReference": "dd-engine-v88: DDM_V5_ASSET_DATA.decor_neon_rug",
+      "availability": "embedded-image",
+      "sha256": "fc4d6c4fd751bbfa0b30638250a29c232c364287e6e0188a54b194551d5c8f0b"
+    },
+    "decor_neon_painting": {
+      "path": "assets/extracted/decor_neon_painting.webp",
+      "index": 559,
+      "sourceReference": "dd-engine-v88: DDM_V5_ASSET_DATA.decor_neon_painting",
+      "availability": "embedded-image",
+      "sha256": "33431001c7f84b581b60be6d4eb41ab6201af02b8d5dd5cd40ea693323e10f0e"
+    },
+    "decor_chrome_railing": {
+      "path": "assets/extracted/decor_chrome_railing.webp",
+      "index": 560,
+      "sourceReference": "dd-engine-v88: DDM_V5_ASSET_DATA.decor_chrome_railing",
+      "availability": "embedded-image",
+      "sha256": "f80792ceae2c69ba864ec40a58a6d1a4fde5872cceb16699d9caba42e3012e96"
+    },
+    "decor_potted_palm": {
+      "path": "assets/extracted/decor_potted_palm.webp",
+      "index": 355,
+      "sourceReference": "dd-engine-v88: DDM_V5_ASSET_DATA.decor_potted_palm",
+      "availability": "embedded-image",
+      "sha256": "2b43e1279ddb8c51389ad362e957eb56b226dfda2295828e335eba83b5ec45bd"
     },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",
