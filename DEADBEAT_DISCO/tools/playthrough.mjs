@@ -1,6 +1,7 @@
 // Real-input integration run. page.evaluate is used exclusively for observation:
 // no player/game/storage state is assigned or game methods invoked by the test.
 import {chromium} from 'playwright-core';
+import {installAndenFrameRecorder,saveAndenFrames} from './anden-frame-recorder.mjs';
 import assert from 'node:assert/strict';
 import {mkdirSync} from 'node:fs';
 import {installGapObserver} from './gap-observer.mjs';
@@ -11,6 +12,7 @@ const browser=await chromium.launch({headless:true,executablePath:process.env.CH
 const sleep=(ms)=>new Promise(r=>setTimeout(r,ms));
 for(const viewport of sizes){
  const page=await browser.newPage({viewport});
+ if(process.env.PLAY_ANDEN_FRAME_DIR)await page.addInitScript(installAndenFrameRecorder,'modular');
  await page.addInitScript(installGapObserver);
  // Telemetry is separate from game state: read-only samples on animation frames.
  // FPS is headless rAF cadence, not a hardware benchmark. JS heap is Chromium's
@@ -132,7 +134,7 @@ for(const viewport of sizes){
   // Visit enough naturally generated rooms to earn the actual price, then shop.
   for(const target of ['r5','r7','r9','r1','r3','s0']){await travelTo(target);await combat()}
   s=await state();assert.ok(s.credits>=260,`créditos insuficientes: ${s.credits}`);await press('e');assert.equal(await page.locator('#shop-menu').isVisible(),true);const before=s.credits,audioBefore=s.audio;await page.getByRole('button',{name:'MP-40 · 260 CR'}).click();s=await state();assert.equal(s.credits,before-260);assert.ok(s.weaponIds.includes('mp40'));assert.ok(s.audio>audioBefore,'sin audio de compra');log('compra real MP-40',before,'→',s.credits);await page.locator('#shop-close').click();
-  await travelTo('r10');const creditsBeforeBoss=(await state()).credits;await combat();s=await state();let drop=s.pickups.find(p=>p.type==='heart');if(drop){await navigate(drop,18,{untilPickupGone:drop.type});s=await state()}log(s.health===3||s.shield>0?`corazón recogido: vida ${s.health}, escudo ${s.shield}`:'corazón no recogido (puede haber caducado)');drop=s.pickups.find(p=>p.type==='credits');if(drop){await navigate(drop,18,{untilPickupGone:drop.type});s=await state()}log(s.credits>=creditsBeforeBoss+340?`bono de créditos recogido: ${s.credits}`:'bono no recogido (puede haber caducado)');await press('e');s=await state();assert.equal(s.location,'hub');assert.equal(s.unlocked,1);log('residente derrotado; regreso a HUB y círculo II desbloqueado');
+  await travelTo('r10');const creditsBeforeBoss=(await state()).credits;await combat();s=await state();if(process.env.PLAY_ANDEN_FRAME_DIR){await sleep(1500);log('ráfagas de lectura ANDÉN:',JSON.stringify(await saveAndenFrames(page,process.env.PLAY_ANDEN_FRAME_DIR)))}let drop=s.pickups.find(p=>p.type==='heart');if(drop){await navigate(drop,18,{untilPickupGone:drop.type});s=await state()}log(s.health===3||s.shield>0?`corazón recogido: vida ${s.health}, escudo ${s.shield}`:'corazón no recogido (puede haber caducado)');drop=s.pickups.find(p=>p.type==='credits');if(drop){await navigate(drop,18,{untilPickupGone:drop.type});s=await state()}log(s.credits>=creditsBeforeBoss+340?`bono de créditos recogido: ${s.credits}`:'bono no recogido (puede haber caducado)');await press('e');s=await state();assert.equal(s.location,'hub');assert.equal(s.unlocked,1);log('residente derrotado; regreso a HUB y círculo II desbloqueado');
   await press('Escape');await collectGapTrace();await page.reload({waitUntil:'networkidle'});await page.waitForFunction(()=>window.DEADBEAT?.game);await enableAudioAfterReload();await page.locator('#continue-game').click();s=await state();assert.equal(s.location,'hub');assert.equal(s.unlocked,1);assert.ok(s.weaponIds.includes('mp40'));log('recarga conserva progreso e inventario');
   if(process.env.PLAY_SPEAKER==='1'){
    await navigate({x:1250,y:1365},120);await press('e');await page.waitForFunction(()=>DD_OPENING.isActive());await sleep(600);await press('Space');await page.waitForFunction(()=>!DD_OPENING.isActive());s=await state();assert.equal(s.floor,1);await travelTo('r19');s=await state();assert.ok(s.enemies.some(e=>e.type==='speaker'),'speaker no apareció en r19');log('speaker observado en sala real r19');
