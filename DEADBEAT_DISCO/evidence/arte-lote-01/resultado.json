@@ -1,0 +1,71 @@
+{
+  "start": {
+    "x": 1250,
+    "y": 965,
+    "r": 18,
+    "time": 0.6206000000029803,
+    "location": "hub"
+  },
+  "frames": [
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1280,
+    1536,
+    1792
+  ],
+  "alpha": [
+    {
+      "corner": 0,
+      "count": 27881,
+      "bottom": 333
+    },
+    {
+      "corner": 0,
+      "count": 28796,
+      "bottom": 333
+    },
+    {
+      "corner": 0,
+      "count": 28535,
+      "bottom": 333
+    },
+    {
+      "corner": 0,
+      "count": 27730,
+      "bottom": 333
+    },
+    {
+      "corner": 0,
+      "count": 25899,
+      "bottom": 333
+    },
+    {
+      "corner": 0,
+      "count": 26673,
+      "bottom": 333
+    },
+    {
+      "corner": 0,
+      "count": 26652,
+      "bottom": 333
+    },
+    {
+      "corner": 0,
+      "count": 27498,
+      "bottom": 333
+    }
+  ],
+  "moved": {
+    "x": 1323.500000000001,
+    "y": 965,
+    "r": 18
+  },
+  "walkingFallback": true,
+  "pauseFrozen": true,
+  "reversion": true,
+  "errors": [],
+  "method": "Inputs reales; observador de drawImage delega en Canvas nativo"
+}

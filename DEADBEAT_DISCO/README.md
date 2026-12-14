@@ -106,3 +106,11 @@ conservado mediante `npm run assets` y se cargan únicamente al abrir la galerí
 no se han cambiado los sprites ni las mecánicas del jugador. Consultar
 [`docs/arte/fase-02-protagonista-atuendos.md`](docs/arte/fase-02-protagonista-atuendos.md)
 para las fichas, discrepancias entre poses, matriz y límites de integración.
+
+### Reposo clásico experimental
+
+El menú permite activar **REPOSO NUEVO** como vista de prueba reversible. Solo
+cambia el dibujo en reposo; al caminar sigue el sprite original, no cambia el
+guardado y vuelve a desactivarse al recargar. Las cuatro poses aportadas y sus
+cuatro interpolaciones aún precisan limpieza; no son arte final aprobado.
+Rutas, limitaciones y prueba de navegador: [lote 01](docs/arte/lote-01-reposo.md).
