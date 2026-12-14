@@ -1,0 +1,38 @@
+[
+  {
+    "name": "escritorio",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "images": 56,
+    "close": "Escape con retorno de foco",
+    "stateUnchanged": true,
+    "gameStart": true,
+    "errors": []
+  },
+  {
+    "name": "movil",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "images": 56,
+    "close": "Escape con retorno de foco",
+    "stateUnchanged": true,
+    "gameStart": true,
+    "errors": []
+  },
+  {
+    "name": "horizontal",
+    "viewport": {
+      "width": 667,
+      "height": 375
+    },
+    "images": 56,
+    "close": "Escape con retorno de foco",
+    "stateUnchanged": true,
+    "gameStart": true,
+    "errors": []
+  }
+]

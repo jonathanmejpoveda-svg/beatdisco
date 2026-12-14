@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "classic-idle-experimental",
+  "sheet": "assets/production/classic/idle.png",
+  "cellWidth": 256,
+  "cellHeight": 352,
+  "frames": 8,
+  "fps": 6,
+  "pivot": [128, 334],
+  "figureHeight": 319,
+  "orientation": "right-three-quarter",
+  "source": "art/referencias/poses.png",
+  "provenance": "Four supplied poses interleaved with four optical-flow interpolations; not eight independently authored drawings."
+}

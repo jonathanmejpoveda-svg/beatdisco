@@ -1,0 +1,5 @@
+assets/extracted/
+node_modules/
+
+# Generated shareable review bundle; rebuild with node tools/build-review.mjs.
+revision/exportacion.zip

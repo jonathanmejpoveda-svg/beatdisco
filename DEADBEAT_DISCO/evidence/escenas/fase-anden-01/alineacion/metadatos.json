@@ -1,0 +1,2304 @@
+{
+  "purpose": "Mismo encuadre de 440 × 480 unidades de mundo alrededor de la posición observada del jefe; escala uniforme; no sincroniza animación ni extrae capas.",
+  "original": {
+    "dialogs": [],
+    "stats": {
+      "damageTotal": 1,
+      "damageByCause": {
+        "contact": 1
+      },
+      "absorbed": 11,
+      "shotsFired": 928,
+      "shotsHit": 218,
+      "bossDamage": 0,
+      "bombsUsed": 2,
+      "boostsUsed": 1,
+      "bossLog": []
+    },
+    "o": {
+      "t": 230.755,
+      "view": {
+        "camX": 1250,
+        "camY": 925,
+        "zoom": 0.709,
+        "w": 1280,
+        "h": 800,
+        "left": 347.3,
+        "top": 360.8,
+        "right": 2152.7,
+        "bottom": 1489.2
+      },
+      "arena": {
+        "x": 490,
+        "y": 405,
+        "w": 1520,
+        "h": 1040
+      },
+      "me": {
+        "x": 1756.7,
+        "y": 909.1,
+        "r": 14,
+        "aim": -3.076,
+        "boosting": false,
+        "blink": false
+      },
+      "hud": {
+        "running": true,
+        "paused": false,
+        "dying": false,
+        "lives": 3,
+        "maxLives": 3,
+        "shield": 2,
+        "bombs": 2,
+        "boosts": 2,
+        "round": 11,
+        "kills": 197,
+        "score": 30559,
+        "combo": 10,
+        "hype": 36,
+        "rave": false,
+        "weapon": "M1911",
+        "level": 8,
+        "bossBar": 1,
+        "interlude": false,
+        "riskModal": false,
+        "overlay": false
+      },
+      "enemies": [],
+      "boss": {
+        "x": 1428.6,
+        "y": 908.3,
+        "r": 34,
+        "entering": false
+      },
+      "bullets": [],
+      "rings": [],
+      "telegraphs": [],
+      "windups": [],
+      "laser": null,
+      "sweep": null,
+      "pickups": [
+        {
+          "x": 1710.3,
+          "y": 1136.4,
+          "r": 11,
+          "type": "heart",
+          "offer": false,
+          "blinking": false
+        },
+        {
+          "x": 1693.2,
+          "y": 1137.7,
+          "r": 11,
+          "type": "heart",
+          "offer": false,
+          "blinking": false
+        }
+      ],
+      "props": [
+        {
+          "kind": "rect",
+          "x": 1250,
+          "y": 227,
+          "br": 446.3,
+          "tall": true,
+          "rot": 0,
+          "hw": 440,
+          "hh": 75
+        },
+        {
+          "kind": "rect",
+          "x": 1250,
+          "y": 161,
+          "br": 182.6,
+          "tall": true,
+          "rot": 0,
+          "hw": 175,
+          "hh": 52
+        },
+        {
+          "kind": "rect",
+          "x": 198,
+          "y": 773,
+          "br": 224.7,
+          "tall": true,
+          "rot": 0.02,
+          "hw": 80,
+          "hh": 210
+        },
+        {
+          "kind": "rect",
+          "x": 198,
+          "y": 1163,
+          "br": 148.4,
+          "tall": true,
+          "rot": -0.02,
+          "hw": 80,
+          "hh": 125
+        },
+        {
+          "kind": "capsule",
+          "x": 2224,
+          "y": 1307,
+          "br": 126,
+          "tall": false,
+          "rot": 0,
+          "r": 26,
+          "ax": 2124,
+          "ay": 1307,
+          "bx": 2324,
+          "by": 1307
+        },
+        {
+          "kind": "capsule",
+          "x": 2162,
+          "y": 1173,
+          "br": 94,
+          "tall": false,
+          "rot": 0,
+          "r": 24,
+          "ax": 2162,
+          "ay": 1103,
+          "bx": 2162,
+          "by": 1243
+        },
+        {
+          "kind": "rect",
+          "x": 234,
+          "y": 1587,
+          "br": 98.2,
+          "tall": false,
+          "rot": 0,
+          "hw": 95,
+          "hh": 25
+        },
+        {
+          "kind": "capsule",
+          "x": 550,
+          "y": 1641,
+          "br": 162,
+          "tall": false,
+          "rot": 0,
+          "r": 12,
+          "ax": 400,
+          "ay": 1641,
+          "bx": 700,
+          "by": 1641
+        },
+        {
+          "kind": "rect",
+          "x": 745,
+          "y": 1187,
+          "br": 41,
+          "tall": true,
+          "rot": -0.09,
+          "hw": 29,
+          "hh": 29
+        },
+        {
+          "kind": "rect",
+          "x": 1755,
+          "y": 1187,
+          "br": 41,
+          "tall": true,
+          "rot": 0.13,
+          "hw": 29,
+          "hh": 29
+        },
+        {
+          "kind": "rect",
+          "x": 859.1,
+          "y": 925,
+          "br": 42.8,
+          "tall": true,
+          "rot": 0,
+          "hw": 26,
+          "hh": 34
+        },
+        {
+          "kind": "rect",
+          "x": 1640.9,
+          "y": 925,
+          "br": 42.8,
+          "tall": true,
+          "rot": 0,
+          "hw": 26,
+          "hh": 34
+        },
+        {
+          "kind": "rect",
+          "x": 796.2,
+          "y": 746,
+          "br": 38.2,
+          "tall": true,
+          "rot": 0,
+          "hw": 27,
+          "hh": 27
+        },
+        {
+          "kind": "rect",
+          "x": 1564.9,
+          "y": 792.2,
+          "br": 38.2,
+          "tall": true,
+          "rot": 0,
+          "hw": 27,
+          "hh": 27
+        },
+        {
+          "kind": "rect",
+          "x": 1066.8,
+          "y": 664.8,
+          "br": 70.6,
+          "tall": false,
+          "rot": 0.022,
+          "hw": 67.80279999999999,
+          "hh": 19.5585
+        },
+        {
+          "kind": "rect",
+          "x": 1542,
+          "y": 1060,
+          "br": 39.9,
+          "tall": false,
+          "rot": -0.004,
+          "hw": 32.4025,
+          "hh": 23.3298
+        },
+        {
+          "kind": "rect",
+          "x": 996,
+          "y": 1204,
+          "br": 37.6,
+          "tall": false,
+          "rot": -0.026,
+          "hw": 30.485,
+          "hh": 21.9492
+        }
+      ],
+      "edge": [],
+      "zones": [
+        {
+          "x": 1620,
+          "y": 765,
+          "r": 145,
+          "type": "speed",
+          "state": "on",
+          "left": 6.3
+        }
+      ],
+      "gaps": []
+    },
+    "d": {
+      "version": "2.72.0",
+      "enabled": true,
+      "floor": 1,
+      "key": "r10",
+      "shop": false,
+      "cleared": false,
+      "floorCompleted": 5,
+      "completedRooms": [
+        3,
+        7,
+        9,
+        10
+      ],
+      "visited": [
+        "r0",
+        "r2",
+        "r6",
+        "r8",
+        "r9",
+        "r10"
+      ],
+      "snapshots": 5,
+      "shape": {
+        "id": "octagon",
+        "width": 1520,
+        "height": 1040,
+        "convex": true,
+        "poly": [
+          {
+            "x": 702.8,
+            "y": 425.8
+          },
+          {
+            "x": 1797.2,
+            "y": 425.8
+          },
+          {
+            "x": 1994.8,
+            "y": 592.2
+          },
+          {
+            "x": 1994.8,
+            "y": 1257.8
+          },
+          {
+            "x": 1797.2,
+            "y": 1424.1999999999998
+          },
+          {
+            "x": 702.8,
+            "y": 1424.1999999999998
+          },
+          {
+            "x": 505.2,
+            "y": 1257.8
+          },
+          {
+            "x": 505.2,
+            "y": 592.2
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "key": "r0",
+          "room": 1,
+          "shop": false,
+          "x": 0,
+          "y": 0,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "top",
+              "to": "r2"
+            },
+            {
+              "side": "bottom",
+              "to": "r3"
+            },
+            {
+              "side": "left",
+              "to": "r1"
+            }
+          ]
+        },
+        {
+          "key": "r1",
+          "room": 2,
+          "shop": false,
+          "x": -1,
+          "y": 0,
+          "visited": false,
+          "known": true,
+          "cleared": false,
+          "links": [
+            {
+              "side": "right",
+              "to": "r0"
+            },
+            {
+              "side": "bottom",
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r2",
+          "room": 3,
+          "shop": false,
+          "x": 0,
+          "y": -1,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "bottom",
+              "to": "r0"
+            },
+            {
+              "side": "right",
+              "to": "r6"
+            },
+            {
+              "side": "top",
+              "to": "r4"
+            }
+          ]
+        },
+        {
+          "key": "r3",
+          "room": 4,
+          "shop": false,
+          "x": 0,
+          "y": 1,
+          "visited": false,
+          "known": true,
+          "cleared": false,
+          "links": [
+            {
+              "side": "top",
+              "to": "r0"
+            },
+            {
+              "side": "left",
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r4",
+          "room": 5,
+          "shop": false,
+          "x": 0,
+          "y": -2,
+          "visited": false,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "bottom",
+              "to": "r2"
+            }
+          ]
+        },
+        {
+          "key": "r5",
+          "room": 6,
+          "shop": false,
+          "x": -1,
+          "y": 1,
+          "visited": false,
+          "known": false,
+          "cleared": false,
+          "links": [
+            {
+              "side": "right",
+              "to": "r3"
+            },
+            {
+              "side": "top",
+              "to": "r1"
+            },
+            {
+              "side": "bottom",
+              "to": "r7"
+            }
+          ]
+        },
+        {
+          "key": "r6",
+          "room": 7,
+          "shop": false,
+          "x": 1,
+          "y": -1,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "left",
+              "to": "r2"
+            },
+            {
+              "side": "right",
+              "to": "r8"
+            }
+          ]
+        },
+        {
+          "key": "r7",
+          "room": 8,
+          "shop": false,
+          "x": -1,
+          "y": 2,
+          "visited": false,
+          "known": false,
+          "cleared": false,
+          "links": [
+            {
+              "side": "top",
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r8",
+          "room": 9,
+          "shop": false,
+          "x": 2,
+          "y": -1,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "left",
+              "to": "r6"
+            },
+            {
+              "side": "top",
+              "to": "r9"
+            },
+            {
+              "side": "bottom",
+              "to": "s0"
+            }
+          ]
+        },
+        {
+          "key": "r9",
+          "room": 10,
+          "shop": false,
+          "x": 2,
+          "y": -2,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "bottom",
+              "to": "r8"
+            },
+            {
+              "side": "right",
+              "to": "r10"
+            }
+          ]
+        },
+        {
+          "key": "r10",
+          "room": 11,
+          "shop": false,
+          "x": 3,
+          "y": -2,
+          "visited": true,
+          "known": true,
+          "cleared": false,
+          "links": [
+            {
+              "side": "left",
+              "to": "r9"
+            }
+          ]
+        },
+        {
+          "key": "s0",
+          "room": null,
+          "shop": true,
+          "x": 2,
+          "y": 0,
+          "visited": false,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "top",
+              "to": "r8"
+            }
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "to": "r9",
+          "side": "left",
+          "x": 505.2,
+          "y": 966.866405460637,
+          "landing": {
+            "x": 655.2,
+            "y": 966.866405460637
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "open": false,
+          "lift": false,
+          "shop": false,
+          "label": "SALA 10"
+        },
+        {
+          "to": "floor1",
+          "side": "top",
+          "x": 1315.6181808646406,
+          "y": 425.8,
+          "landing": {
+            "x": 1315.6181808646406,
+            "y": 575.8
+          },
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "open": false,
+          "lift": true,
+          "shop": false,
+          "label": "DESCENSO · CÍRCULO II · LUJURIA"
+        }
+      ],
+      "stock": [],
+      "log": [
+        {
+          "t": 0,
+          "kind": "anchor",
+          "text": "1 standard none"
+        },
+        {
+          "t": 4,
+          "kind": "enter",
+          "text": "r0"
+        },
+        {
+          "t": 9.95,
+          "kind": "enter",
+          "text": "r2"
+        },
+        {
+          "t": 60.53,
+          "kind": "clear",
+          "text": "r2"
+        },
+        {
+          "t": 75.08,
+          "kind": "enter",
+          "text": "r6"
+        },
+        {
+          "t": 130.31,
+          "kind": "clear",
+          "text": "r6"
+        },
+        {
+          "t": 134.34,
+          "kind": "enter",
+          "text": "r8"
+        },
+        {
+          "t": 159.41,
+          "kind": "clear",
+          "text": "r8"
+        },
+        {
+          "t": 162.04,
+          "kind": "enter",
+          "text": "r9"
+        },
+        {
+          "t": 184.56,
+          "kind": "clear",
+          "text": "r9"
+        },
+        {
+          "t": 189.81,
+          "kind": "enter",
+          "text": "r10"
+        }
+      ],
+      "errors": []
+    },
+    "wave": {
+      "cleared": false,
+      "combat": true,
+      "interlude": 0,
+      "interludeKind": "",
+      "toSpawn": 43,
+      "spawned": 43,
+      "alive": 0,
+      "tg": 0,
+      "dying": false,
+      "lives": 3,
+      "djBeat": "JEFE",
+      "djRate": 1,
+      "bossPending": false,
+      "miniPending": false,
+      "phase": "BOSS",
+      "intent": "BUILD",
+      "hold": false
+    },
+    "snap": {
+      "running": true,
+      "paused": false,
+      "dead": false,
+      "circle": 0,
+      "room": 10,
+      "globalRoom": 11,
+      "roomName": "Residente 11",
+      "roomBanner": "Residente 11 · CÍRCULO I · LIMBO",
+      "hp": 3,
+      "maxHp": 3,
+      "shield": 2,
+      "rave": 0,
+      "raveDuration": 9.152104441708406,
+      "raveMeter": 36,
+      "credits": 5093,
+      "level": 8,
+      "bombs": 2,
+      "boosts": 2,
+      "rollKey": "Space",
+      "weapon": "m1911",
+      "weaponName": "M1911",
+      "owned": [
+        "m1911"
+      ],
+      "bossActive": true,
+      "boss": {
+        "name": "ANDÉN",
+        "hp": 147,
+        "maxHp": 147,
+        "x": 1428.6001034289632,
+        "y": 908.3030676726958,
+        "slug": "boss_00_anden",
+        "subtitle": "EL PORTERO",
+        "color": "#9fb3c8"
+      },
+      "player": {
+        "x": 1756.6500932343122,
+        "y": 909.1420883479256,
+        "aimAngle": -3.0761888254693948
+      },
+      "roomRect": {
+        "x": 490,
+        "y": 405,
+        "w": 1520,
+        "h": 1040
+      },
+      "doors": [
+        {
+          "x": 505.2,
+          "y": 966.866405460637,
+          "open": false
+        },
+        {
+          "x": 1315.6181808646406,
+          "y": 425.8,
+          "open": false
+        }
+      ],
+      "enemies": []
+    },
+    "pattern": {
+      "id": "fan",
+      "gap": 4.712,
+      "warn": 0.58,
+      "shots": 0,
+      "index": 1
+    },
+    "resident": {
+      "name": "ANDÉN",
+      "resident": "anden",
+      "variant": "hunter",
+      "adds": 0,
+      "addsMax": 0,
+      "noAdds": true,
+      "escalate": {
+        "per": 0.012,
+        "cap": 1.5
+      },
+      "zones": null,
+      "speedMul": 1.027,
+      "patterns": [
+        "fan",
+        "burst",
+        "ring"
+      ],
+      "rule": "REGLA · No tiene esbirros: nunca se blinda. A cambio acelera mientras sigas dentro. El portero no negocia, cuenta."
+    },
+    "survey": {
+      "key": "r10",
+      "floor": 0,
+      "encounter": "Residente 11",
+      "elite": false,
+      "poly": [
+        {
+          "x": 702.8,
+          "y": 425.8
+        },
+        {
+          "x": 1797.2,
+          "y": 425.8
+        },
+        {
+          "x": 1994.8,
+          "y": 592.2
+        },
+        {
+          "x": 1994.8,
+          "y": 1257.8
+        },
+        {
+          "x": 1797.2,
+          "y": 1424.1999999999998
+        },
+        {
+          "x": 702.8,
+          "y": 1424.1999999999998
+        },
+        {
+          "x": 505.2,
+          "y": 1257.8
+        },
+        {
+          "x": 505.2,
+          "y": 592.2
+        }
+      ],
+      "player": {
+        "x": 1756.6500932343122,
+        "y": 909.1420883479256
+      },
+      "nodes": [
+        {
+          "key": "r0",
+          "x": 0,
+          "y": 0,
+          "room": 1,
+          "shop": false,
+          "kind": "start",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r2"
+            },
+            {
+              "to": "r3"
+            },
+            {
+              "to": "r1"
+            }
+          ]
+        },
+        {
+          "key": "r1",
+          "x": -1,
+          "y": 0,
+          "room": 2,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": false,
+          "cleared": false,
+          "links": [
+            {
+              "to": "r0"
+            },
+            {
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r2",
+          "x": 0,
+          "y": -1,
+          "room": 3,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r0"
+            },
+            {
+              "to": "r6"
+            },
+            {
+              "to": "r4"
+            }
+          ]
+        },
+        {
+          "key": "r3",
+          "x": 0,
+          "y": 1,
+          "room": 4,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": false,
+          "cleared": false,
+          "links": [
+            {
+              "to": "r0"
+            },
+            {
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r4",
+          "x": 0,
+          "y": -2,
+          "room": 5,
+          "shop": false,
+          "kind": "treasure",
+          "boss": false,
+          "visited": false,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r2"
+            }
+          ]
+        },
+        {
+          "key": "r6",
+          "x": 1,
+          "y": -1,
+          "room": 7,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r2"
+            },
+            {
+              "to": "r8"
+            }
+          ]
+        },
+        {
+          "key": "r8",
+          "x": 2,
+          "y": -1,
+          "room": 9,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r6"
+            },
+            {
+              "to": "r9"
+            },
+            {
+              "to": "s0"
+            }
+          ]
+        },
+        {
+          "key": "r9",
+          "x": 2,
+          "y": -2,
+          "room": 10,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r8"
+            },
+            {
+              "to": "r10"
+            }
+          ]
+        },
+        {
+          "key": "r10",
+          "x": 3,
+          "y": -2,
+          "room": 11,
+          "shop": false,
+          "kind": "boss",
+          "boss": true,
+          "visited": true,
+          "cleared": false,
+          "links": [
+            {
+              "to": "r9"
+            }
+          ]
+        },
+        {
+          "key": "s0",
+          "x": 2,
+          "y": 0,
+          "room": 12,
+          "shop": true,
+          "kind": "shop",
+          "boss": false,
+          "visited": false,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r8"
+            }
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "to": "r9",
+          "x": 505.2,
+          "y": 966.866405460637,
+          "label": "SALA 10",
+          "lift": false,
+          "open": false
+        },
+        {
+          "to": "floor1",
+          "x": 1315.6181808646406,
+          "y": 425.8,
+          "label": "DESCENSO · CÍRCULO II · LUJURIA",
+          "lift": true,
+          "open": false
+        }
+      ],
+      "props": [
+        {
+          "x": 745,
+          "y": 1187.0000000000002
+        },
+        {
+          "x": 1755,
+          "y": 1187.0000000000002
+        },
+        {
+          "x": 859.1428571428571,
+          "y": 925.0000000000001
+        },
+        {
+          "x": 1640.857142857143,
+          "y": 925.0000000000001
+        },
+        {
+          "x": 796.1869065701961,
+          "y": 745.9869026875126
+        },
+        {
+          "x": 1564.8689642328768,
+          "y": 792.2090941883625
+        },
+        {
+          "x": 1066.8156537050002,
+          "y": 664.7690051755264
+        },
+        {
+          "x": 1542,
+          "y": 1060
+        },
+        {
+          "x": 996,
+          "y": 1204
+        }
+      ],
+      "enemies": [],
+      "boss": {
+        "x": 1428.6001034289632,
+        "y": 908.3030676726958
+      },
+      "rewards": [
+        {
+          "x": 1710.3188350231044,
+          "y": 1136.4155933676207
+        },
+        {
+          "x": 1693.2488423779796,
+          "y": 1137.705854661602
+        }
+      ],
+      "marks": [
+        {
+          "x": 1620,
+          "y": 765
+        }
+      ],
+      "objectives": [],
+      "completed": 5,
+      "total": 11
+    },
+    "cine": null,
+    "wall": 253209.29999999702
+  },
+  "originalAfter": {
+    "dialogs": [],
+    "stats": {
+      "damageTotal": 1,
+      "damageByCause": {
+        "contact": 1
+      },
+      "absorbed": 11,
+      "shotsFired": 930,
+      "shotsHit": 218,
+      "bossDamage": 0,
+      "bombsUsed": 2,
+      "boostsUsed": 1,
+      "bossLog": []
+    },
+    "o": {
+      "t": 231.138,
+      "view": {
+        "camX": 1250,
+        "camY": 925,
+        "zoom": 0.7,
+        "w": 1280,
+        "h": 800,
+        "left": 335.7,
+        "top": 353.5,
+        "right": 2164.3,
+        "bottom": 1496.5
+      },
+      "arena": {
+        "x": 490,
+        "y": 405,
+        "w": 1520,
+        "h": 1040
+      },
+      "me": {
+        "x": 1756.7,
+        "y": 827.1,
+        "r": 14,
+        "aim": -3.076,
+        "boosting": false,
+        "blink": false
+      },
+      "hud": {
+        "running": true,
+        "paused": false,
+        "dying": false,
+        "lives": 3,
+        "maxLives": 3,
+        "shield": 2,
+        "bombs": 2,
+        "boosts": 2,
+        "round": 11,
+        "kills": 197,
+        "score": 30559,
+        "combo": 9,
+        "hype": 36,
+        "rave": false,
+        "weapon": "M1911",
+        "level": 8,
+        "bossBar": 1,
+        "interlude": false,
+        "riskModal": false,
+        "overlay": false
+      },
+      "enemies": [],
+      "boss": {
+        "x": 1428.6,
+        "y": 908.3,
+        "r": 34,
+        "entering": false
+      },
+      "bullets": [],
+      "rings": [],
+      "telegraphs": [],
+      "windups": [],
+      "laser": null,
+      "sweep": null,
+      "pickups": [
+        {
+          "x": 1710.3,
+          "y": 1136.4,
+          "r": 11,
+          "type": "heart",
+          "offer": false,
+          "blinking": true
+        },
+        {
+          "x": 1693.2,
+          "y": 1137.7,
+          "r": 11,
+          "type": "heart",
+          "offer": false,
+          "blinking": false
+        }
+      ],
+      "props": [
+        {
+          "kind": "rect",
+          "x": 1250,
+          "y": 227,
+          "br": 446.3,
+          "tall": true,
+          "rot": 0,
+          "hw": 440,
+          "hh": 75
+        },
+        {
+          "kind": "rect",
+          "x": 1250,
+          "y": 161,
+          "br": 182.6,
+          "tall": true,
+          "rot": 0,
+          "hw": 175,
+          "hh": 52
+        },
+        {
+          "kind": "rect",
+          "x": 198,
+          "y": 773,
+          "br": 224.7,
+          "tall": true,
+          "rot": 0.02,
+          "hw": 80,
+          "hh": 210
+        },
+        {
+          "kind": "rect",
+          "x": 198,
+          "y": 1163,
+          "br": 148.4,
+          "tall": true,
+          "rot": -0.02,
+          "hw": 80,
+          "hh": 125
+        },
+        {
+          "kind": "capsule",
+          "x": 2224,
+          "y": 1307,
+          "br": 126,
+          "tall": false,
+          "rot": 0,
+          "r": 26,
+          "ax": 2124,
+          "ay": 1307,
+          "bx": 2324,
+          "by": 1307
+        },
+        {
+          "kind": "capsule",
+          "x": 2162,
+          "y": 1173,
+          "br": 94,
+          "tall": false,
+          "rot": 0,
+          "r": 24,
+          "ax": 2162,
+          "ay": 1103,
+          "bx": 2162,
+          "by": 1243
+        },
+        {
+          "kind": "rect",
+          "x": 234,
+          "y": 1587,
+          "br": 98.2,
+          "tall": false,
+          "rot": 0,
+          "hw": 95,
+          "hh": 25
+        },
+        {
+          "kind": "capsule",
+          "x": 550,
+          "y": 1641,
+          "br": 162,
+          "tall": false,
+          "rot": 0,
+          "r": 12,
+          "ax": 400,
+          "ay": 1641,
+          "bx": 700,
+          "by": 1641
+        },
+        {
+          "kind": "rect",
+          "x": 745,
+          "y": 1187,
+          "br": 41,
+          "tall": true,
+          "rot": -0.09,
+          "hw": 29,
+          "hh": 29
+        },
+        {
+          "kind": "rect",
+          "x": 1755,
+          "y": 1187,
+          "br": 41,
+          "tall": true,
+          "rot": 0.13,
+          "hw": 29,
+          "hh": 29
+        },
+        {
+          "kind": "rect",
+          "x": 859.1,
+          "y": 925,
+          "br": 42.8,
+          "tall": true,
+          "rot": 0,
+          "hw": 26,
+          "hh": 34
+        },
+        {
+          "kind": "rect",
+          "x": 1640.9,
+          "y": 925,
+          "br": 42.8,
+          "tall": true,
+          "rot": 0,
+          "hw": 26,
+          "hh": 34
+        },
+        {
+          "kind": "rect",
+          "x": 796.2,
+          "y": 746,
+          "br": 38.2,
+          "tall": true,
+          "rot": 0,
+          "hw": 27,
+          "hh": 27
+        },
+        {
+          "kind": "rect",
+          "x": 1564.9,
+          "y": 792.2,
+          "br": 38.2,
+          "tall": true,
+          "rot": 0,
+          "hw": 27,
+          "hh": 27
+        },
+        {
+          "kind": "rect",
+          "x": 1066.8,
+          "y": 664.8,
+          "br": 70.6,
+          "tall": false,
+          "rot": 0.022,
+          "hw": 67.80279999999999,
+          "hh": 19.5585
+        },
+        {
+          "kind": "rect",
+          "x": 1542,
+          "y": 1060,
+          "br": 39.9,
+          "tall": false,
+          "rot": -0.004,
+          "hw": 32.4025,
+          "hh": 23.3298
+        },
+        {
+          "kind": "rect",
+          "x": 996,
+          "y": 1204,
+          "br": 37.6,
+          "tall": false,
+          "rot": -0.026,
+          "hw": 30.485,
+          "hh": 21.9492
+        }
+      ],
+      "edge": [],
+      "zones": [
+        {
+          "x": 1620,
+          "y": 765,
+          "r": 145,
+          "type": "speed",
+          "state": "on",
+          "left": 5.9
+        }
+      ],
+      "gaps": []
+    },
+    "d": {
+      "version": "2.72.0",
+      "enabled": true,
+      "floor": 1,
+      "key": "r10",
+      "shop": false,
+      "cleared": false,
+      "floorCompleted": 5,
+      "completedRooms": [
+        3,
+        7,
+        9,
+        10
+      ],
+      "visited": [
+        "r0",
+        "r2",
+        "r6",
+        "r8",
+        "r9",
+        "r10"
+      ],
+      "snapshots": 5,
+      "shape": {
+        "id": "octagon",
+        "width": 1520,
+        "height": 1040,
+        "convex": true,
+        "poly": [
+          {
+            "x": 702.8,
+            "y": 425.8
+          },
+          {
+            "x": 1797.2,
+            "y": 425.8
+          },
+          {
+            "x": 1994.8,
+            "y": 592.2
+          },
+          {
+            "x": 1994.8,
+            "y": 1257.8
+          },
+          {
+            "x": 1797.2,
+            "y": 1424.1999999999998
+          },
+          {
+            "x": 702.8,
+            "y": 1424.1999999999998
+          },
+          {
+            "x": 505.2,
+            "y": 1257.8
+          },
+          {
+            "x": 505.2,
+            "y": 592.2
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "key": "r0",
+          "room": 1,
+          "shop": false,
+          "x": 0,
+          "y": 0,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "top",
+              "to": "r2"
+            },
+            {
+              "side": "bottom",
+              "to": "r3"
+            },
+            {
+              "side": "left",
+              "to": "r1"
+            }
+          ]
+        },
+        {
+          "key": "r1",
+          "room": 2,
+          "shop": false,
+          "x": -1,
+          "y": 0,
+          "visited": false,
+          "known": true,
+          "cleared": false,
+          "links": [
+            {
+              "side": "right",
+              "to": "r0"
+            },
+            {
+              "side": "bottom",
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r2",
+          "room": 3,
+          "shop": false,
+          "x": 0,
+          "y": -1,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "bottom",
+              "to": "r0"
+            },
+            {
+              "side": "right",
+              "to": "r6"
+            },
+            {
+              "side": "top",
+              "to": "r4"
+            }
+          ]
+        },
+        {
+          "key": "r3",
+          "room": 4,
+          "shop": false,
+          "x": 0,
+          "y": 1,
+          "visited": false,
+          "known": true,
+          "cleared": false,
+          "links": [
+            {
+              "side": "top",
+              "to": "r0"
+            },
+            {
+              "side": "left",
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r4",
+          "room": 5,
+          "shop": false,
+          "x": 0,
+          "y": -2,
+          "visited": false,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "bottom",
+              "to": "r2"
+            }
+          ]
+        },
+        {
+          "key": "r5",
+          "room": 6,
+          "shop": false,
+          "x": -1,
+          "y": 1,
+          "visited": false,
+          "known": false,
+          "cleared": false,
+          "links": [
+            {
+              "side": "right",
+              "to": "r3"
+            },
+            {
+              "side": "top",
+              "to": "r1"
+            },
+            {
+              "side": "bottom",
+              "to": "r7"
+            }
+          ]
+        },
+        {
+          "key": "r6",
+          "room": 7,
+          "shop": false,
+          "x": 1,
+          "y": -1,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "left",
+              "to": "r2"
+            },
+            {
+              "side": "right",
+              "to": "r8"
+            }
+          ]
+        },
+        {
+          "key": "r7",
+          "room": 8,
+          "shop": false,
+          "x": -1,
+          "y": 2,
+          "visited": false,
+          "known": false,
+          "cleared": false,
+          "links": [
+            {
+              "side": "top",
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r8",
+          "room": 9,
+          "shop": false,
+          "x": 2,
+          "y": -1,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "left",
+              "to": "r6"
+            },
+            {
+              "side": "top",
+              "to": "r9"
+            },
+            {
+              "side": "bottom",
+              "to": "s0"
+            }
+          ]
+        },
+        {
+          "key": "r9",
+          "room": 10,
+          "shop": false,
+          "x": 2,
+          "y": -2,
+          "visited": true,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "bottom",
+              "to": "r8"
+            },
+            {
+              "side": "right",
+              "to": "r10"
+            }
+          ]
+        },
+        {
+          "key": "r10",
+          "room": 11,
+          "shop": false,
+          "x": 3,
+          "y": -2,
+          "visited": true,
+          "known": true,
+          "cleared": false,
+          "links": [
+            {
+              "side": "left",
+              "to": "r9"
+            }
+          ]
+        },
+        {
+          "key": "s0",
+          "room": null,
+          "shop": true,
+          "x": 2,
+          "y": 0,
+          "visited": false,
+          "known": true,
+          "cleared": true,
+          "links": [
+            {
+              "side": "top",
+              "to": "r8"
+            }
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "to": "r9",
+          "side": "left",
+          "x": 505.2,
+          "y": 966.866405460637,
+          "landing": {
+            "x": 655.2,
+            "y": 966.866405460637
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "open": false,
+          "lift": false,
+          "shop": false,
+          "label": "SALA 10"
+        },
+        {
+          "to": "floor1",
+          "side": "top",
+          "x": 1315.6181808646406,
+          "y": 425.8,
+          "landing": {
+            "x": 1315.6181808646406,
+            "y": 575.8
+          },
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "open": false,
+          "lift": true,
+          "shop": false,
+          "label": "DESCENSO · CÍRCULO II · LUJURIA"
+        }
+      ],
+      "stock": [],
+      "log": [
+        {
+          "t": 0,
+          "kind": "anchor",
+          "text": "1 standard none"
+        },
+        {
+          "t": 4,
+          "kind": "enter",
+          "text": "r0"
+        },
+        {
+          "t": 9.95,
+          "kind": "enter",
+          "text": "r2"
+        },
+        {
+          "t": 60.53,
+          "kind": "clear",
+          "text": "r2"
+        },
+        {
+          "t": 75.08,
+          "kind": "enter",
+          "text": "r6"
+        },
+        {
+          "t": 130.31,
+          "kind": "clear",
+          "text": "r6"
+        },
+        {
+          "t": 134.34,
+          "kind": "enter",
+          "text": "r8"
+        },
+        {
+          "t": 159.41,
+          "kind": "clear",
+          "text": "r8"
+        },
+        {
+          "t": 162.04,
+          "kind": "enter",
+          "text": "r9"
+        },
+        {
+          "t": 184.56,
+          "kind": "clear",
+          "text": "r9"
+        },
+        {
+          "t": 189.81,
+          "kind": "enter",
+          "text": "r10"
+        }
+      ],
+      "errors": []
+    },
+    "wave": {
+      "cleared": false,
+      "combat": true,
+      "interlude": 0,
+      "interludeKind": "",
+      "toSpawn": 43,
+      "spawned": 43,
+      "alive": 0,
+      "tg": 0,
+      "dying": false,
+      "lives": 3,
+      "djBeat": "JEFE",
+      "djRate": 1,
+      "bossPending": false,
+      "miniPending": false,
+      "phase": "BOSS",
+      "intent": "BUILD",
+      "hold": false
+    },
+    "snap": {
+      "running": true,
+      "paused": false,
+      "dead": false,
+      "circle": 0,
+      "room": 10,
+      "globalRoom": 11,
+      "roomName": "Residente 11",
+      "roomBanner": "Residente 11 · CÍRCULO I · LIMBO",
+      "hp": 3,
+      "maxHp": 3,
+      "shield": 2,
+      "rave": 0,
+      "raveDuration": 9.152104441708406,
+      "raveMeter": 36,
+      "credits": 5093,
+      "level": 8,
+      "bombs": 2,
+      "boosts": 2,
+      "rollKey": "Space",
+      "weapon": "m1911",
+      "weaponName": "M1911",
+      "owned": [
+        "m1911"
+      ],
+      "bossActive": true,
+      "boss": {
+        "name": "ANDÉN",
+        "hp": 147,
+        "maxHp": 147,
+        "x": 1428.6001034289632,
+        "y": 908.3030676726958,
+        "slug": "boss_00_anden",
+        "subtitle": "EL PORTERO",
+        "color": "#9fb3c8"
+      },
+      "player": {
+        "x": 1756.6500932343122,
+        "y": 827.0944883479194,
+        "aimAngle": -3.0761888254693948
+      },
+      "roomRect": {
+        "x": 490,
+        "y": 405,
+        "w": 1520,
+        "h": 1040
+      },
+      "doors": [
+        {
+          "x": 505.2,
+          "y": 966.866405460637,
+          "open": false
+        },
+        {
+          "x": 1315.6181808646406,
+          "y": 425.8,
+          "open": false
+        }
+      ],
+      "enemies": []
+    },
+    "pattern": {
+      "id": "fan",
+      "gap": 4.712,
+      "warn": 0.2,
+      "shots": 0,
+      "index": 1
+    },
+    "resident": {
+      "name": "ANDÉN",
+      "resident": "anden",
+      "variant": "hunter",
+      "adds": 0,
+      "addsMax": 0,
+      "noAdds": true,
+      "escalate": {
+        "per": 0.012,
+        "cap": 1.5
+      },
+      "zones": null,
+      "speedMul": 1.031,
+      "patterns": [
+        "fan",
+        "burst",
+        "ring"
+      ],
+      "rule": "REGLA · No tiene esbirros: nunca se blinda. A cambio acelera mientras sigas dentro. El portero no negocia, cuenta."
+    },
+    "survey": {
+      "key": "r10",
+      "floor": 0,
+      "encounter": "Residente 11",
+      "elite": false,
+      "poly": [
+        {
+          "x": 702.8,
+          "y": 425.8
+        },
+        {
+          "x": 1797.2,
+          "y": 425.8
+        },
+        {
+          "x": 1994.8,
+          "y": 592.2
+        },
+        {
+          "x": 1994.8,
+          "y": 1257.8
+        },
+        {
+          "x": 1797.2,
+          "y": 1424.1999999999998
+        },
+        {
+          "x": 702.8,
+          "y": 1424.1999999999998
+        },
+        {
+          "x": 505.2,
+          "y": 1257.8
+        },
+        {
+          "x": 505.2,
+          "y": 592.2
+        }
+      ],
+      "player": {
+        "x": 1756.6500932343122,
+        "y": 827.0944883479194
+      },
+      "nodes": [
+        {
+          "key": "r0",
+          "x": 0,
+          "y": 0,
+          "room": 1,
+          "shop": false,
+          "kind": "start",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r2"
+            },
+            {
+              "to": "r3"
+            },
+            {
+              "to": "r1"
+            }
+          ]
+        },
+        {
+          "key": "r1",
+          "x": -1,
+          "y": 0,
+          "room": 2,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": false,
+          "cleared": false,
+          "links": [
+            {
+              "to": "r0"
+            },
+            {
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r2",
+          "x": 0,
+          "y": -1,
+          "room": 3,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r0"
+            },
+            {
+              "to": "r6"
+            },
+            {
+              "to": "r4"
+            }
+          ]
+        },
+        {
+          "key": "r3",
+          "x": 0,
+          "y": 1,
+          "room": 4,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": false,
+          "cleared": false,
+          "links": [
+            {
+              "to": "r0"
+            },
+            {
+              "to": "r5"
+            }
+          ]
+        },
+        {
+          "key": "r4",
+          "x": 0,
+          "y": -2,
+          "room": 5,
+          "shop": false,
+          "kind": "treasure",
+          "boss": false,
+          "visited": false,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r2"
+            }
+          ]
+        },
+        {
+          "key": "r6",
+          "x": 1,
+          "y": -1,
+          "room": 7,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r2"
+            },
+            {
+              "to": "r8"
+            }
+          ]
+        },
+        {
+          "key": "r8",
+          "x": 2,
+          "y": -1,
+          "room": 9,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r6"
+            },
+            {
+              "to": "r9"
+            },
+            {
+              "to": "s0"
+            }
+          ]
+        },
+        {
+          "key": "r9",
+          "x": 2,
+          "y": -2,
+          "room": 10,
+          "shop": false,
+          "kind": "combat",
+          "boss": false,
+          "visited": true,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r8"
+            },
+            {
+              "to": "r10"
+            }
+          ]
+        },
+        {
+          "key": "r10",
+          "x": 3,
+          "y": -2,
+          "room": 11,
+          "shop": false,
+          "kind": "boss",
+          "boss": true,
+          "visited": true,
+          "cleared": false,
+          "links": [
+            {
+              "to": "r9"
+            }
+          ]
+        },
+        {
+          "key": "s0",
+          "x": 2,
+          "y": 0,
+          "room": 12,
+          "shop": true,
+          "kind": "shop",
+          "boss": false,
+          "visited": false,
+          "cleared": true,
+          "links": [
+            {
+              "to": "r8"
+            }
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "to": "r9",
+          "x": 505.2,
+          "y": 966.866405460637,
+          "label": "SALA 10",
+          "lift": false,
+          "open": false
+        },
+        {
+          "to": "floor1",
+          "x": 1315.6181808646406,
+          "y": 425.8,
+          "label": "DESCENSO · CÍRCULO II · LUJURIA",
+          "lift": true,
+          "open": false
+        }
+      ],
+      "props": [
+        {
+          "x": 745,
+          "y": 1187.0000000000002
+        },
+        {
+          "x": 1755,
+          "y": 1187.0000000000002
+        },
+        {
+          "x": 859.1428571428571,
+          "y": 925.0000000000001
+        },
+        {
+          "x": 1640.857142857143,
+          "y": 925.0000000000001
+        },
+        {
+          "x": 796.1869065701961,
+          "y": 745.9869026875126
+        },
+        {
+          "x": 1564.8689642328768,
+          "y": 792.2090941883625
+        },
+        {
+          "x": 1066.8156537050002,
+          "y": 664.7690051755264
+        },
+        {
+          "x": 1542,
+          "y": 1060
+        },
+        {
+          "x": 996,
+          "y": 1204
+        }
+      ],
+      "enemies": [],
+      "boss": {
+        "x": 1428.6001034289632,
+        "y": 908.3030676726958
+      },
+      "rewards": [
+        {
+          "x": 1710.3188350231044,
+          "y": 1136.4155933676207
+        },
+        {
+          "x": 1693.2488423779796,
+          "y": 1137.705854661602
+        }
+      ],
+      "marks": [
+        {
+          "x": 1620,
+          "y": 765
+        }
+      ],
+      "objectives": [],
+      "completed": 5,
+      "total": 11
+    },
+    "cine": null,
+    "wall": 253665.5
+  },
+  "modular": {
+    "before": {
+      "resident": "anden",
+      "label": "preparacion",
+      "x": 909.8926645006959,
+      "y": 540.9538780083432,
+      "hp": 3381,
+      "phase": "chase",
+      "pattern": "fan",
+      "warn": 0.5333000000000031,
+      "hitFlash": 0,
+      "exposedT": 0.5333000000000031,
+      "game": 95.24620000000749,
+      "wall": 1797223257347,
+      "camera": {
+        "x": -160,
+        "y": -42.5,
+        "width": 1800,
+        "height": 1125
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+      }
+    },
+    "after": {
+      "resident": "anden",
+      "label": "preparacion",
+      "x": 909.8926645006959,
+      "y": 540.9538780083432,
+      "hp": 3381,
+      "phase": "chase",
+      "pattern": "fan",
+      "warn": 0.4167000000000118,
+      "hitFlash": 0,
+      "exposedT": 0.4167000000000118,
+      "game": 95.36280000000751,
+      "wall": 1797223257459,
+      "camera": {
+        "x": -160,
+        "y": -42.5,
+        "width": 1800,
+        "height": 1125
+      }
+    },
+    "stable": true
+  },
+  "transform": [
+    {
+      "name": "original",
+      "file": "evidence/escenas/fase-acceso/original-E/boss_00_anden/preparacion.jpg",
+      "x": 766.6417733311349,
+      "y": 388.1796749799413,
+      "scale": 0.709
+    },
+    {
+      "name": "modular",
+      "file": "evidence/escenas/fase-anden-01/modular/anden/preparacion.jpg",
+      "x": 760.8125614227171,
+      "y": 414.9005354725996,
+      "scale": 0.7111111111111111
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] sondeo real de huecos: aviso=false, activo=false, salida=false, retirada=false, vida=3, derrota=false
+[1280x800] traza de director/huecos (solo lectura): [{"time":0,"floor":0,"room":"r0","intent":"BUILD","response":null,"result":null,"pending":false,"gaps":[]},{"time":12.15,"floor":0,"room":"r2","intent":"BUILD","response":null,"result":null,"pending":false,"gaps":[]},{"time":14.88,"floor":0,"room":"r2","intent":"BUILD","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":16.15,"floor":0,"room":"r2","intent":"TRAP","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":23.17,"floor":0,"room":"r2","intent":"FLANK","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":30.18,"floor":0,"room":"r2","intent":"TRAP","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":37.2,"floor":0,"room":"r2","intent":"BREATHER","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":38.2,"floor":0,"room":"r2","intent":"BREATHER","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":41.71,"floor":0,"room":"r2","intent":"PRESSURE","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":48.73,"floor":0,"room":"r2","intent":"CROWD","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":55.75,"floor":0,"room":"r2","intent":"BUILD","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":56.75,"floor":0,"room":"r2","intent":"INTERCEPT","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":62.76,"floor":0,"room":"r2","intent":"BREATHER","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":64.76,"floor":0,"room":"r2","intent":"BREATHER","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":67.28,"floor":0,"room":"r2","intent":"TRAP","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":74.3,"floor":0,"room":"r2","intent":"CROWD","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":81.31,"floor":0,"room":"r2","intent":"FLANK","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":88.33,"floor":0,"room":"r2","intent":"BREATHER","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":89.33,"floor":0,"room":"r2","intent":"PRESSURE","response":"STANCE_PRESSURE","result":null,"pending":false,"gaps":[]}]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: No se observó ciclo completo de hueco con entradas reales
+    at file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:56:173 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v22.22.3

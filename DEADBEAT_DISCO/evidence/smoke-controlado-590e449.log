@@ -1,0 +1,18 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+77 !== 37
+
+    at file:///home/user/beatdisco/DEADBEAT_DISCO/tools/browser-smoke.mjs:9:87 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 77,
+  expected: 37,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.3

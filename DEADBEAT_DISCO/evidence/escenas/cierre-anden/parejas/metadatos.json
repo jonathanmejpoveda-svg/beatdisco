@@ -1,0 +1,383 @@
+[
+  {
+    "label": "impacto-fan",
+    "mode": "original",
+    "source": "evidence/escenas/cierre-anden/original-rafagas/frames/00065.jpg",
+    "output": "evidence/escenas/cierre-anden/parejas/impacto-fan-original.png",
+    "worldAnchor": {
+      "name": "ANDÉN",
+      "hp": 137.7552,
+      "maxHp": 147,
+      "x": 1088.5425416682065,
+      "y": 847.3692259207565,
+      "slug": "boss_00_anden",
+      "subtitle": "EL PORTERO",
+      "color": "#9fb3c8"
+    },
+    "projection": {
+      "x": 525.5377277885915,
+      "y": 344.9289242552243,
+      "scale": 0.7089
+    },
+    "sample": {
+      "wall": 261511.79999999702,
+      "game": 238.91,
+      "boss": {
+        "name": "ANDÉN",
+        "hp": 137.7552,
+        "maxHp": 147,
+        "x": 1088.5425416682065,
+        "y": 847.3692259207565,
+        "slug": "boss_00_anden",
+        "subtitle": "EL PORTERO",
+        "color": "#9fb3c8"
+      },
+      "pattern": {
+        "id": "fan",
+        "gap": 1.963,
+        "warn": 0.32,
+        "shots": 0,
+        "index": 1
+      },
+      "phase": "chase",
+      "view": {
+        "camX": 1250,
+        "camY": 925,
+        "zoom": 0.7089,
+        "w": 1280,
+        "h": 800,
+        "left": 347.2,
+        "top": 360.8,
+        "right": 2152.8,
+        "bottom": 1489.2
+      },
+      "cine": null,
+      "player": {
+        "lives": 3,
+        "damageTotal": 3
+      },
+      "death": {
+        "bossLog": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800,
+        "bufferWidth": 1280,
+        "bufferHeight": 800
+      }
+    },
+    "warning": "fan warnings similar, flash intensity and orientation not synchronized"
+  },
+  {
+    "label": "impacto-fan",
+    "mode": "modular",
+    "source": "evidence/escenas/cierre-anden/modular-rafagas/frames/00071.jpg",
+    "output": "evidence/escenas/cierre-anden/parejas/impacto-fan-modular.png",
+    "worldAnchor": {
+      "x": 906.5015538122295,
+      "y": 546.2173224897073,
+      "r": 34,
+      "hp": 2815.5,
+      "maxHp": 3381,
+      "hitFlash": 0.08659999999999127,
+      "exposedT": 0.3331999999999973,
+      "entrance": 0
+    },
+    "projection": {
+      "x": 758.401104933141,
+      "y": 418.6434293260141,
+      "scale": 0.7111111111111111
+    },
+    "sample": {
+      "wall": 98963.59999999404,
+      "game": 95.56290000000807,
+      "boss": {
+        "x": 906.5015538122295,
+        "y": 546.2173224897073,
+        "r": 34,
+        "hp": 2815.5,
+        "maxHp": 3381,
+        "hitFlash": 0.08659999999999127,
+        "exposedT": 0.3331999999999973,
+        "entrance": 0
+      },
+      "pattern": {
+        "id": "fan",
+        "warn": 0.3331999999999973
+      },
+      "phase": "chase",
+      "view": {
+        "x": -160,
+        "y": -42.5,
+        "width": 1800,
+        "height": 1125
+      },
+      "cine": null,
+      "player": {
+        "lives": 3,
+        "shield": 0
+      },
+      "death": {
+        "records": []
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800,
+        "bufferWidth": 1280,
+        "bufferHeight": 800
+      },
+      "room": "r10"
+    },
+    "warning": "fan warnings similar, flash intensity and orientation not synchronized"
+  },
+  {
+    "label": "recuperacion-candidata",
+    "mode": "original",
+    "source": "evidence/escenas/cierre-anden/original-rafagas/frames/00136.jpg",
+    "output": "evidence/escenas/cierre-anden/parejas/recuperacion-candidata-original.png",
+    "worldAnchor": {
+      "name": "ANDÉN",
+      "hp": 119.96520000000001,
+      "maxHp": 147,
+      "x": 1010.1838971642312,
+      "y": 814.1415661436625,
+      "slug": "boss_00_anden",
+      "subtitle": "EL PORTERO",
+      "color": "#9fb3c8"
+    },
+    "projection": {
+      "x": 472.13872801496177,
+      "y": 322.4490963005638,
+      "scale": 0.7
+    },
+    "sample": {
+      "wall": 266039.69999999553,
+      "game": 242.977,
+      "boss": {
+        "name": "ANDÉN",
+        "hp": 119.96520000000001,
+        "maxHp": 147,
+        "x": 1010.1838971642312,
+        "y": 814.1415661436625,
+        "slug": "boss_00_anden",
+        "subtitle": "EL PORTERO",
+        "color": "#9fb3c8"
+      },
+      "pattern": {
+        "id": "",
+        "gap": 3.534,
+        "warn": 0,
+        "shots": 9,
+        "index": 2
+      },
+      "phase": "ranged",
+      "view": {
+        "camX": 1250,
+        "camY": 925,
+        "zoom": 0.7,
+        "w": 1280,
+        "h": 800,
+        "left": 335.7,
+        "top": 353.5,
+        "right": 2164.3,
+        "bottom": 1496.5
+      },
+      "cine": null,
+      "player": {
+        "lives": 3,
+        "damageTotal": 3
+      },
+      "death": {
+        "bossLog": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800,
+        "bufferWidth": 1280,
+        "bufferHeight": 800
+      }
+    },
+    "warning": "burst original versus fan modular; no matched execution timing"
+  },
+  {
+    "label": "recuperacion-candidata",
+    "mode": "modular",
+    "source": "evidence/escenas/cierre-anden/modular-rafagas/frames/00080.jpg",
+    "output": "evidence/escenas/cierre-anden/parejas/recuperacion-candidata-modular.png",
+    "worldAnchor": {
+      "x": 906.5015538122295,
+      "y": 546.2173224897073,
+      "r": 34,
+      "hp": 2685,
+      "maxHp": 3381,
+      "hitFlash": 0.01999999999999999,
+      "exposedT": 0.8,
+      "entrance": 0
+    },
+    "projection": {
+      "x": 758.401104933141,
+      "y": 418.6434293260141,
+      "scale": 0.7111111111111111
+    },
+    "sample": {
+      "wall": 99411.89999999851,
+      "game": 95.97950000000809,
+      "boss": {
+        "x": 906.5015538122295,
+        "y": 546.2173224897073,
+        "r": 34,
+        "hp": 2685,
+        "maxHp": 3381,
+        "hitFlash": 0.01999999999999999,
+        "exposedT": 0.8,
+        "entrance": 0
+      },
+      "pattern": {
+        "id": "",
+        "warn": 0
+      },
+      "phase": "chase",
+      "view": {
+        "x": -160,
+        "y": -42.5,
+        "width": 1800,
+        "height": 1125
+      },
+      "cine": null,
+      "player": {
+        "lives": 3,
+        "shield": 0
+      },
+      "death": {
+        "records": []
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800,
+        "bufferWidth": 1280,
+        "bufferHeight": 800
+      },
+      "room": "r10"
+    },
+    "warning": "burst original versus fan modular; no matched execution timing"
+  },
+  {
+    "label": "inicio-derrota",
+    "mode": "original",
+    "source": "evidence/escenas/cierre-anden/original-rafagas/frames/00654.jpg",
+    "output": "evidence/escenas/cierre-anden/parejas/inicio-derrota-original.png",
+    "worldAnchor": {
+      "name": "ANDÉN",
+      "hp": 0.6143999999999616,
+      "maxHp": 147,
+      "x": 861.5641188691144,
+      "y": 797.7990227958904,
+      "slug": "boss_00_anden",
+      "subtitle": "EL PORTERO",
+      "color": "#9fb3c8"
+    },
+    "projection": {
+      "x": 315.6835392557105,
+      "y": 293.83568403456854,
+      "scale": 0.835
+    },
+    "sample": {
+      "wall": 297388.09999999404,
+      "game": 271.675,
+      "boss": null,
+      "pattern": null,
+      "phase": null,
+      "view": {
+        "camX": 1250,
+        "camY": 925,
+        "zoom": 0.835,
+        "w": 1280,
+        "h": 800,
+        "left": 483.5,
+        "top": 445.9,
+        "right": 2016.5,
+        "bottom": 1404.1
+      },
+      "cine": null,
+      "player": {
+        "lives": 1,
+        "damageTotal": 5
+      },
+      "death": {
+        "bossLog": 1
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800,
+        "bufferWidth": 1280,
+        "bufferHeight": 800
+      }
+    },
+    "warning": "original death age not exposed, position from previous live frame; not synchronized"
+  },
+  {
+    "label": "inicio-derrota",
+    "mode": "modular",
+    "source": "evidence/escenas/cierre-anden/modular-rafagas/frames/00254.jpg",
+    "output": "evidence/escenas/cierre-anden/parejas/inicio-derrota-modular.png",
+    "worldAnchor": {
+      "x": 955.5011952657128,
+      "y": 622.2062095670013,
+      "age": 0.03330000000000291,
+      "duration": 1
+    },
+    "projection": {
+      "x": 793.2452944111735,
+      "y": 472.6799712476454,
+      "scale": 0.7111111111111111
+    },
+    "sample": {
+      "wall": 108658.09999999404,
+      "game": 105.26240000000948,
+      "boss": null,
+      "pattern": null,
+      "phase": null,
+      "view": {
+        "x": -160,
+        "y": -42.5,
+        "width": 1800,
+        "height": 1125
+      },
+      "cine": null,
+      "player": {
+        "lives": 3,
+        "shield": 0
+      },
+      "death": {
+        "records": [
+          {
+            "x": 955.5011952657128,
+            "y": 622.2062095670013,
+            "age": 0.03330000000000291,
+            "duration": 1
+          }
+        ]
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800,
+        "bufferWidth": 1280,
+        "bufferHeight": 800
+      },
+      "room": "r10"
+    },
+    "warning": "original death age not exposed, position from previous live frame; not synchronized"
+  }
+]

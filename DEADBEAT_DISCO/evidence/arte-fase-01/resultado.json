@@ -1,0 +1,62 @@
+[
+  {
+    "name": "escritorio",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "keyboard": "opciones → audio → volumen",
+    "startPauseResumeReturnContinue": "ok",
+    "layout": {
+      "scrollWidth": 1280,
+      "viewport": 1280,
+      "disabled": [
+        "PERSONALIZAR",
+        "PROGRESIÓN",
+        "EXTRAS",
+        "SALIR"
+      ]
+    },
+    "errors": []
+  },
+  {
+    "name": "movil",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "keyboard": "opciones → audio → volumen",
+    "startPauseResumeReturnContinue": "ok",
+    "layout": {
+      "scrollWidth": 390,
+      "viewport": 390,
+      "disabled": [
+        "PERSONALIZAR",
+        "PROGRESIÓN",
+        "EXTRAS",
+        "SALIR"
+      ]
+    },
+    "errors": []
+  },
+  {
+    "name": "horizontal",
+    "viewport": {
+      "width": 667,
+      "height": 375
+    },
+    "keyboard": "opciones → audio → volumen",
+    "startPauseResumeReturnContinue": "ok",
+    "layout": {
+      "scrollWidth": 667,
+      "viewport": 667,
+      "disabled": [
+        "PERSONALIZAR",
+        "PROGRESIÓN",
+        "EXTRAS",
+        "SALIR"
+      ]
+    },
+    "errors": []
+  }
+]

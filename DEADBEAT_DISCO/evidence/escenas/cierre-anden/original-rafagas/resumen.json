@@ -1,0 +1,6875 @@
+{
+  "seen": true,
+  "error": null,
+  "events": {
+    "impacto": {
+      "trigger": 65,
+      "frames": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    "recuperacion": {
+      "trigger": 136,
+      "frames": [
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ]
+    },
+    "derrota": {
+      "trigger": 654,
+      "frames": [
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675
+      ]
+    }
+  },
+  "frames": [
+    {
+      "id": 53,
+      "sample": {
+        "wall": 260795.09999999404,
+        "game": 238.21,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1106.0852933949584,
+          "y": 854.811987783325,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": null,
+          "warn": 0,
+          "shots": 0,
+          "index": 0
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.800000004470348
+    },
+    {
+      "id": 54,
+      "sample": {
+        "wall": 260850.09999999404,
+        "game": 238.26,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1102.1261866968703,
+          "y": 852.9032216920248,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": null,
+          "warn": 0,
+          "shots": 0,
+          "index": 0
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.600000001490116
+    },
+    {
+      "id": 55,
+      "sample": {
+        "wall": 260900.19999999553,
+        "game": 238.31,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1098.1106634653397,
+          "y": 851.1095107896746,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": null,
+          "warn": 0,
+          "shots": 0,
+          "index": 0
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.702,
+          "w": 1280,
+          "h": 800,
+          "left": 338.3,
+          "top": 355.2,
+          "right": 2161.7,
+          "bottom": 1494.8
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.5
+    },
+    {
+      "id": 56,
+      "sample": {
+        "wall": 260961.79999999702,
+        "game": 238.377,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1092.6745202353375,
+          "y": 848.8925279318343,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": null,
+          "warn": 0,
+          "shots": 0,
+          "index": 0
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.73,
+          "w": 1280,
+          "h": 800,
+          "left": 373.3,
+          "top": 377.1,
+          "right": 2126.7,
+          "bottom": 1472.9
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8
+    },
+    {
+      "id": 57,
+      "sample": {
+        "wall": 261023.79999999702,
+        "game": 238.427,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.8,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.899999998509884
+    },
+    {
+      "id": 58,
+      "sample": {
+        "wall": 261083.5,
+        "game": 238.493,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.73,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.5
+    },
+    {
+      "id": 59,
+      "sample": {
+        "wall": 261137.5,
+        "game": 238.543,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.68,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.899999998509884
+    },
+    {
+      "id": 60,
+      "sample": {
+        "wall": 261210,
+        "game": 238.61,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.62,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.399999998509884
+    },
+    {
+      "id": 61,
+      "sample": {
+        "wall": 261278.3999999985,
+        "game": 238.677,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.55,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9
+    },
+    {
+      "id": 62,
+      "sample": {
+        "wall": 261328.29999999702,
+        "game": 238.71,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.52,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7194,
+          "w": 1280,
+          "h": 800,
+          "left": 360.4,
+          "top": 369,
+          "right": 2139.6,
+          "bottom": 1481
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.200000002980232
+    },
+    {
+      "id": 63,
+      "sample": {
+        "wall": 261389.8999999985,
+        "game": 238.793,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.43,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7194,
+          "w": 1280,
+          "h": 800,
+          "left": 360.4,
+          "top": 369,
+          "right": 2139.6,
+          "bottom": 1481
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.799999997019768
+    },
+    {
+      "id": 64,
+      "sample": {
+        "wall": 261445.8999999985,
+        "game": 238.86,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 147,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.37,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.299999997019768
+    },
+    {
+      "id": 65,
+      "sample": {
+        "wall": 261511.79999999702,
+        "game": 238.91,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.32,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7089,
+          "w": 1280,
+          "h": 800,
+          "left": 347.2,
+          "top": 360.8,
+          "right": 2152.8,
+          "bottom": 1489.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.799999997019768
+    },
+    {
+      "id": 66,
+      "sample": {
+        "wall": 261578.5,
+        "game": 238.977,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.25,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.199999995529652
+    },
+    {
+      "id": 67,
+      "sample": {
+        "wall": 261650.5,
+        "game": 239.043,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.18,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.100000001490116
+    },
+    {
+      "id": 68,
+      "sample": {
+        "wall": 261709.5,
+        "game": 239.077,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.15,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.699999995529652
+    },
+    {
+      "id": 69,
+      "sample": {
+        "wall": 261787.19999999553,
+        "game": 239.16,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.07,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7195,
+          "w": 1280,
+          "h": 800,
+          "left": 360.5,
+          "top": 369.1,
+          "right": 2139.5,
+          "bottom": 1480.9
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 12.600000001490116
+    },
+    {
+      "id": 70,
+      "sample": {
+        "wall": 261838.69999999553,
+        "game": 239.193,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "fan",
+          "gap": 1.963,
+          "warn": 0.03,
+          "shots": 0,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 18.399999998509884
+    },
+    {
+      "id": 71,
+      "sample": {
+        "wall": 261920.69999999553,
+        "game": 239.277,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 23.5
+    },
+    {
+      "id": 72,
+      "sample": {
+        "wall": 261974,
+        "game": 239.31,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 24.30000000447035
+    },
+    {
+      "id": 73,
+      "sample": {
+        "wall": 262050.29999999702,
+        "game": 239.36,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.200000002980232
+    },
+    {
+      "id": 74,
+      "sample": {
+        "wall": 262144.59999999404,
+        "game": 239.46,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 20.600000001490116
+    },
+    {
+      "id": 75,
+      "sample": {
+        "wall": 262192.69999999553,
+        "game": 239.51,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 13.800000004470348
+    },
+    {
+      "id": 76,
+      "sample": {
+        "wall": 262238.59999999404,
+        "game": 239.56,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 18.200000002980232
+    },
+    {
+      "id": 77,
+      "sample": {
+        "wall": 262290.59999999404,
+        "game": 239.61,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 20.200000002980232
+    },
+    {
+      "id": 78,
+      "sample": {
+        "wall": 262369.19999999553,
+        "game": 239.66,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 19.200000002980232
+    },
+    {
+      "id": 79,
+      "sample": {
+        "wall": 262411.19999999553,
+        "game": 239.71,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.600000001490116
+    },
+    {
+      "id": 80,
+      "sample": {
+        "wall": 262481.59999999404,
+        "game": 239.81,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 137.7552,
+          "maxHp": 147,
+          "x": 1088.5425416682065,
+          "y": 847.3692259207565,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 1.963,
+          "warn": 0,
+          "shots": 5,
+          "index": 1
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.5
+    },
+    {
+      "id": 124,
+      "sample": {
+        "wall": 265154.299999997,
+        "game": 242.327,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 122.6652,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0.17,
+          "shots": 0,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.399999998509884
+    },
+    {
+      "id": 125,
+      "sample": {
+        "wall": 265207.799999997,
+        "game": 242.377,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0.12,
+          "shots": 0,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.600000001490116
+    },
+    {
+      "id": 126,
+      "sample": {
+        "wall": 265261.69999999553,
+        "game": 242.427,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0.07,
+          "shots": 0,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.399999998509884
+    },
+    {
+      "id": 127,
+      "sample": {
+        "wall": 265323.299999997,
+        "game": 242.477,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0.02,
+          "shots": 0,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.5
+    },
+    {
+      "id": 128,
+      "sample": {
+        "wall": 265410.299999997,
+        "game": 242.543,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 3,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 24.600000001490116
+    },
+    {
+      "id": 129,
+      "sample": {
+        "wall": 265484.5,
+        "game": 242.593,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 3,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 22
+    },
+    {
+      "id": 130,
+      "sample": {
+        "wall": 265570.299999997,
+        "game": 242.643,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 3,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 28.799999997019768
+    },
+    {
+      "id": 131,
+      "sample": {
+        "wall": 265651.19999999553,
+        "game": 242.693,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 3,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 23.399999998509884
+    },
+    {
+      "id": 132,
+      "sample": {
+        "wall": 265738.3999999985,
+        "game": 242.743,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 6,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 21.399999998509884
+    },
+    {
+      "id": 133,
+      "sample": {
+        "wall": 265822.09999999404,
+        "game": 242.793,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 6,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 21.30000000447035
+    },
+    {
+      "id": 134,
+      "sample": {
+        "wall": 265899.59999999404,
+        "game": 242.843,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 6,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 25.80000000447035
+    },
+    {
+      "id": 135,
+      "sample": {
+        "wall": 265969,
+        "game": 242.893,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 121.3152,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "burst",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 6,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.300000004470348
+    },
+    {
+      "id": 136,
+      "sample": {
+        "wall": 266039.69999999553,
+        "game": 242.977,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.700000002980232
+    },
+    {
+      "id": 137,
+      "sample": {
+        "wall": 266120.09999999404,
+        "game": 243.06,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.5
+    },
+    {
+      "id": 138,
+      "sample": {
+        "wall": 266153.8999999985,
+        "game": 243.077,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.100000001490116
+    },
+    {
+      "id": 139,
+      "sample": {
+        "wall": 266198.59999999404,
+        "game": 243.16,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.9000000059604645
+    },
+    {
+      "id": 140,
+      "sample": {
+        "wall": 266261.799999997,
+        "game": 243.21,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.899999998509884
+    },
+    {
+      "id": 141,
+      "sample": {
+        "wall": 266310.299999997,
+        "game": 243.26,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8
+    },
+    {
+      "id": 142,
+      "sample": {
+        "wall": 266375.299999997,
+        "game": 243.327,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.299999997019768
+    },
+    {
+      "id": 143,
+      "sample": {
+        "wall": 266417.59999999404,
+        "game": 243.377,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.800000004470348
+    },
+    {
+      "id": 144,
+      "sample": {
+        "wall": 266482.3999999985,
+        "game": 243.427,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 119.96520000000001,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.799999997019768
+    },
+    {
+      "id": 145,
+      "sample": {
+        "wall": 266556.799999997,
+        "game": 243.493,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.600000001490116
+    },
+    {
+      "id": 146,
+      "sample": {
+        "wall": 266607.09999999404,
+        "game": 243.56,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.200000002980232
+    },
+    {
+      "id": 147,
+      "sample": {
+        "wall": 266661,
+        "game": 243.61,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11
+    },
+    {
+      "id": 148,
+      "sample": {
+        "wall": 266710.3999999985,
+        "game": 243.66,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10
+    },
+    {
+      "id": 149,
+      "sample": {
+        "wall": 266761.69999999553,
+        "game": 243.71,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "ranged",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.200000002980232
+    },
+    {
+      "id": 150,
+      "sample": {
+        "wall": 266806,
+        "game": 243.76,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.099999994039536
+    },
+    {
+      "id": 151,
+      "sample": {
+        "wall": 266859.69999999553,
+        "game": 243.81,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.300000004470348
+    },
+    {
+      "id": 152,
+      "sample": {
+        "wall": 266908.8999999985,
+        "game": 243.86,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.799999997019768
+    },
+    {
+      "id": 153,
+      "sample": {
+        "wall": 266958.19999999553,
+        "game": 243.91,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1010.1838971642312,
+          "y": 814.1415661436625,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.600000001490116
+    },
+    {
+      "id": 154,
+      "sample": {
+        "wall": 267006.3999999985,
+        "game": 243.96,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1006.0458324844855,
+          "y": 816.327826006245,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.699999995529652
+    },
+    {
+      "id": 155,
+      "sample": {
+        "wall": 267048.69999999553,
+        "game": 244.01,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 118.61520000000002,
+          "maxHp": 147,
+          "x": 1001.9563612517932,
+          "y": 818.6276265053206,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.300000004470348
+    },
+    {
+      "id": 156,
+      "sample": {
+        "wall": 267109.8999999985,
+        "game": 244.043,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 999.2702870270004,
+          "y": 820.227582749808,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.600000001490116
+    },
+    {
+      "id": 157,
+      "sample": {
+        "wall": 267175.8999999985,
+        "game": 244.11,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 994.0260110446819,
+          "y": 823.6548260583643,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.699999995529652
+    },
+    {
+      "id": 158,
+      "sample": {
+        "wall": 267241.19999999553,
+        "game": 244.177,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 988.9537396761497,
+          "y": 827.339598103173,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 15.899999998509884
+    },
+    {
+      "id": 159,
+      "sample": {
+        "wall": 267392.09999999404,
+        "game": 244.26,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 982.9112604677478,
+          "y": 832.3270047025383,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 16.80000000447035
+    },
+    {
+      "id": 160,
+      "sample": {
+        "wall": 267442.799999997,
+        "game": 244.31,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 979.4541189904186,
+          "y": 835.5213148922611,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 14.5
+    },
+    {
+      "id": 161,
+      "sample": {
+        "wall": 267518.59999999404,
+        "game": 244.41,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 972.7311943022983,
+          "y": 842.1086007023414,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 21
+    },
+    {
+      "id": 162,
+      "sample": {
+        "wall": 267577,
+        "game": 244.443,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 970.4472571786986,
+          "y": 844.2633933093596,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 16.5
+    },
+    {
+      "id": 163,
+      "sample": {
+        "wall": 267638.09999999404,
+        "game": 244.493,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 966.8870856483097,
+          "y": 847.3568850157665,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9
+    },
+    {
+      "id": 164,
+      "sample": {
+        "wall": 267673.69999999553,
+        "game": 244.543,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 963.1997712933394,
+          "y": 850.3018069091135,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.600000001490116
+    },
+    {
+      "id": 165,
+      "sample": {
+        "wall": 267753.5,
+        "game": 244.626,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 956.7929218927992,
+          "y": 854.8835413396129,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.699999995529652
+    },
+    {
+      "id": 166,
+      "sample": {
+        "wall": 267791.3999999985,
+        "game": 244.66,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 954.1529356321091,
+          "y": 856.5972473676522,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 15.799999997019768
+    },
+    {
+      "id": 167,
+      "sample": {
+        "wall": 267837.299999997,
+        "game": 244.71,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 950.0825722647738,
+          "y": 859.0018761066049,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 16
+    },
+    {
+      "id": 168,
+      "sample": {
+        "wall": 267883.19999999553,
+        "game": 244.76,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 945.9124218133774,
+          "y": 861.2344396678802,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.5
+    },
+    {
+      "id": 169,
+      "sample": {
+        "wall": 267932.19999999553,
+        "game": 244.826,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 940.2251172235858,
+          "y": 863.9555801892518,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.200000002980232
+    },
+    {
+      "id": 170,
+      "sample": {
+        "wall": 267997.5,
+        "game": 244.893,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 934.390703805986,
+          "y": 866.4071905549762,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.799999997019768
+    },
+    {
+      "id": 171,
+      "sample": {
+        "wall": 268065.799999997,
+        "game": 244.96,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 928.4451720355446,
+          "y": 868.5332417653793,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.600000001490116
+    },
+    {
+      "id": 172,
+      "sample": {
+        "wall": 268148.799999997,
+        "game": 245.043,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 920.8592207705319,
+          "y": 870.7514556758208,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.600000001490116
+    },
+    {
+      "id": 173,
+      "sample": {
+        "wall": 268193.19999999553,
+        "game": 245.093,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 922.7601474025888,
+          "y": 871.8106096407367,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.5
+    },
+    {
+      "id": 174,
+      "sample": {
+        "wall": 268241.59999999404,
+        "game": 245.143,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 922.7208620026801,
+          "y": 872.6483521994915,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.200000002980232
+    },
+    {
+      "id": 175,
+      "sample": {
+        "wall": 268283.19999999553,
+        "game": 245.193,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 922.7074049690856,
+          "y": 873.2620063217486,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.100000001490116
+    },
+    {
+      "id": 176,
+      "sample": {
+        "wall": 268345,
+        "game": 245.243,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 873.6789957770029,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.799999997019768
+    },
+    {
+      "id": 177,
+      "sample": {
+        "wall": 268404.69999999553,
+        "game": 245.31,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 924.2704553382587,
+          "y": 873.8688975249503,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.300000004470348
+    },
+    {
+      "id": 178,
+      "sample": {
+        "wall": 268452.299999997,
+        "game": 245.36,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 873.8489237156289,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.100000001490116
+    },
+    {
+      "id": 179,
+      "sample": {
+        "wall": 268510.3999999985,
+        "game": 245.41,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 924.2604234567867,
+          "y": 873.9715903523149,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.199999995529652
+    },
+    {
+      "id": 180,
+      "sample": {
+        "wall": 268555.8999999985,
+        "game": 245.46,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.3270342374868,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 3.534,
+          "warn": 0,
+          "shots": 9,
+          "index": 2
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.299999997019768
+    },
+    {
+      "id": 181,
+      "sample": {
+        "wall": 268624.8999999985,
+        "game": 245.526,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 1.03,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.799999997019768
+    },
+    {
+      "id": 182,
+      "sample": {
+        "wall": 268680.5,
+        "game": 245.576,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.98,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.199999995529652
+    },
+    {
+      "id": 183,
+      "sample": {
+        "wall": 268745,
+        "game": 245.643,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.92,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.399999998509884
+    },
+    {
+      "id": 184,
+      "sample": {
+        "wall": 268789.299999997,
+        "game": 245.693,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.87,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9.899999998509884
+    },
+    {
+      "id": 185,
+      "sample": {
+        "wall": 268839.3999999985,
+        "game": 245.743,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.82,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.799999997019768
+    },
+    {
+      "id": 186,
+      "sample": {
+        "wall": 268912.5,
+        "game": 245.81,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.75,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11
+    },
+    {
+      "id": 187,
+      "sample": {
+        "wall": 268973.299999997,
+        "game": 245.876,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 117.71520000000001,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.68,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.700000002980232
+    },
+    {
+      "id": 188,
+      "sample": {
+        "wall": 269069.19999999553,
+        "game": 245.926,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 111.552,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.63,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 20.200000002980232
+    },
+    {
+      "id": 189,
+      "sample": {
+        "wall": 269138.8999999985,
+        "game": 245.976,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 111.552,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.58,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 20.5
+    },
+    {
+      "id": 190,
+      "sample": {
+        "wall": 269219.19999999553,
+        "game": 246.026,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 111.552,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.53,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 17.80000000447035
+    },
+    {
+      "id": 191,
+      "sample": {
+        "wall": 269294.5,
+        "game": 246.076,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 111.552,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.48,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 17.899999998509884
+    },
+    {
+      "id": 192,
+      "sample": {
+        "wall": 269362.19999999553,
+        "game": 246.126,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 111.552,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.43,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 17.600000001490116
+    },
+    {
+      "id": 193,
+      "sample": {
+        "wall": 269434.299999997,
+        "game": 246.176,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 111.552,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.38,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 19.399999998509884
+    },
+    {
+      "id": 194,
+      "sample": {
+        "wall": 269508.3999999985,
+        "game": 246.226,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 111.552,
+          "maxHp": 147,
+          "x": 925.8507692307693,
+          "y": 874.8898439568939,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "ring",
+          "gap": 3.338,
+          "warn": 0.33,
+          "shots": 0,
+          "index": 3
+        },
+        "phase": "chase",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 3,
+          "damageTotal": 3
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 22.799999997019768
+    },
+    {
+      "id": 642,
+      "sample": {
+        "wall": 296580,
+        "game": 271.041,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 10.886399999999963,
+          "maxHp": 147,
+          "x": 830.7817198517015,
+          "y": 753.8785017084423,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.099999994039536
+    },
+    {
+      "id": 643,
+      "sample": {
+        "wall": 296658.09999999404,
+        "game": 271.075,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 10.886399999999963,
+          "maxHp": 147,
+          "x": 830.7817198517015,
+          "y": 753.8785017084423,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.200000002980232
+    },
+    {
+      "id": 644,
+      "sample": {
+        "wall": 296716.59999999404,
+        "game": 271.125,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 10.886399999999963,
+          "maxHp": 147,
+          "x": 830.7817198517015,
+          "y": 753.8785017084423,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.5
+    },
+    {
+      "id": 645,
+      "sample": {
+        "wall": 296792.5,
+        "game": 271.224,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 4.723199999999962,
+          "maxHp": 147,
+          "x": 830.7817198517015,
+          "y": 753.8785017084423,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7125,
+          "w": 1280,
+          "h": 800,
+          "left": 351.8,
+          "top": 363.6,
+          "right": 2148.2,
+          "bottom": 1486.4
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 14.599999994039536
+    },
+    {
+      "id": 646,
+      "sample": {
+        "wall": 296884.3999999985,
+        "game": 271.241,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 4.723199999999962,
+          "maxHp": 147,
+          "x": 830.7817198517015,
+          "y": 753.8785017084423,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7019,
+          "w": 1280,
+          "h": 800,
+          "left": 338.2,
+          "top": 355.2,
+          "right": 2161.8,
+          "bottom": 1494.8
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 25.600000001490116
+    },
+    {
+      "id": 647,
+      "sample": {
+        "wall": 296955,
+        "game": 271.291,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 4.723199999999962,
+          "maxHp": 147,
+          "x": 830.7817198517015,
+          "y": 753.8785017084423,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 20.899999998509884
+    },
+    {
+      "id": 648,
+      "sample": {
+        "wall": 297009.299999997,
+        "game": 271.341,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 4.723199999999962,
+          "maxHp": 147,
+          "x": 830.7817198517015,
+          "y": 753.8785017084423,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 13.299999997019768
+    },
+    {
+      "id": 649,
+      "sample": {
+        "wall": 297051.19999999553,
+        "game": 271.391,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 4.723199999999962,
+          "maxHp": 147,
+          "x": 836.641635663064,
+          "y": 761.3068471385884,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 12.200000002980232
+    },
+    {
+      "id": 650,
+      "sample": {
+        "wall": 297120.09999999404,
+        "game": 271.475,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 0.6143999999999616,
+          "maxHp": 147,
+          "x": 845.8532577857778,
+          "y": 774.1080772619279,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.900000005960464
+    },
+    {
+      "id": 651,
+      "sample": {
+        "wall": 297192.3999999985,
+        "game": 271.541,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 0.6143999999999616,
+          "maxHp": 147,
+          "x": 852.7663131264545,
+          "y": 784.6868533029626,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 16.799999997019768
+    },
+    {
+      "id": 652,
+      "sample": {
+        "wall": 297252.5,
+        "game": 271.575,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 0.6143999999999616,
+          "maxHp": 147,
+          "x": 856.1835097997551,
+          "y": 789.9938090696976,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 15.199999995529652
+    },
+    {
+      "id": 653,
+      "sample": {
+        "wall": 297305,
+        "game": 271.625,
+        "boss": {
+          "name": "ANDÉN",
+          "hp": 0.6143999999999616,
+          "maxHp": 147,
+          "x": 861.5641188691144,
+          "y": 797.7990227958904,
+          "slug": "boss_00_anden",
+          "subtitle": "EL PORTERO",
+          "color": "#9fb3c8"
+        },
+        "pattern": {
+          "id": "",
+          "gap": 0.393,
+          "warn": 0,
+          "shots": 20,
+          "index": 10
+        },
+        "phase": "berserk",
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.7,
+          "w": 1280,
+          "h": 800,
+          "left": 335.7,
+          "top": 353.5,
+          "right": 2164.3,
+          "bottom": 1496.5
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 14.799999997019768
+    },
+    {
+      "id": 654,
+      "sample": {
+        "wall": 297388.09999999404,
+        "game": 271.675,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.835,
+          "w": 1280,
+          "h": 800,
+          "left": 483.5,
+          "top": 445.9,
+          "right": 2016.5,
+          "bottom": 1404.1
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 35.600000001490116
+    },
+    {
+      "id": 655,
+      "sample": {
+        "wall": 297491.799999997,
+        "game": 271.675,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.835,
+          "w": 1280,
+          "h": 800,
+          "left": 483.5,
+          "top": 445.9,
+          "right": 2016.5,
+          "bottom": 1404.1
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 11.399999998509884
+    },
+    {
+      "id": 656,
+      "sample": {
+        "wall": 297543.09999999404,
+        "game": 271.675,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.835,
+          "w": 1280,
+          "h": 800,
+          "left": 483.5,
+          "top": 445.9,
+          "right": 2016.5,
+          "bottom": 1404.1
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.700000002980232
+    },
+    {
+      "id": 657,
+      "sample": {
+        "wall": 297589.8999999985,
+        "game": 271.675,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.835,
+          "w": 1280,
+          "h": 800,
+          "left": 483.5,
+          "top": 445.9,
+          "right": 2016.5,
+          "bottom": 1404.1
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 10.600000001490116
+    },
+    {
+      "id": 658,
+      "sample": {
+        "wall": 297635.5,
+        "game": 271.675,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.835,
+          "w": 1280,
+          "h": 800,
+          "left": 483.5,
+          "top": 445.9,
+          "right": 2016.5,
+          "bottom": 1404.1
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.5
+    },
+    {
+      "id": 659,
+      "sample": {
+        "wall": 297738.8999999985,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 14
+    },
+    {
+      "id": 660,
+      "sample": {
+        "wall": 297800.09999999404,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.200000002980232
+    },
+    {
+      "id": 661,
+      "sample": {
+        "wall": 297854.799999997,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 13.799999997019768
+    },
+    {
+      "id": 662,
+      "sample": {
+        "wall": 297908.59999999404,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 13.600000001490116
+    },
+    {
+      "id": 663,
+      "sample": {
+        "wall": 297983.59999999404,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8
+    },
+    {
+      "id": 664,
+      "sample": {
+        "wall": 298036.5,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 15.699999995529652
+    },
+    {
+      "id": 665,
+      "sample": {
+        "wall": 298087.299999997,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 13.299999997019768
+    },
+    {
+      "id": 666,
+      "sample": {
+        "wall": 298133.5,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.799999997019768
+    },
+    {
+      "id": 667,
+      "sample": {
+        "wall": 298193.3999999985,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 15.199999995529652
+    },
+    {
+      "id": 668,
+      "sample": {
+        "wall": 298230.299999997,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.899999998509884
+    },
+    {
+      "id": 669,
+      "sample": {
+        "wall": 298285.69999999553,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 14.899999998509884
+    },
+    {
+      "id": 670,
+      "sample": {
+        "wall": 298335.69999999553,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.600000001490116
+    },
+    {
+      "id": 671,
+      "sample": {
+        "wall": 298383.59999999404,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8
+    },
+    {
+      "id": 672,
+      "sample": {
+        "wall": 298435.3999999985,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 7.899999998509884
+    },
+    {
+      "id": 673,
+      "sample": {
+        "wall": 298503.3999999985,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 9
+    },
+    {
+      "id": 674,
+      "sample": {
+        "wall": 298575.799999997,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 8.600000001490116
+    },
+    {
+      "id": 675,
+      "sample": {
+        "wall": 298642.799999997,
+        "game": 271.691,
+        "boss": null,
+        "pattern": null,
+        "phase": null,
+        "view": {
+          "camX": 1250,
+          "camY": 925,
+          "zoom": 0.8245,
+          "w": 1280,
+          "h": 800,
+          "left": 473.7,
+          "top": 439.8,
+          "right": 2026.3,
+          "bottom": 1410.2
+        },
+        "cine": null,
+        "player": {
+          "lives": 1,
+          "damageTotal": 5
+        },
+        "death": {
+          "bossLog": 1
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800,
+          "bufferWidth": 1280,
+          "bufferHeight": 800
+        }
+      },
+      "encodeMs": 14.100000001490116
+    }
+  ]
+}

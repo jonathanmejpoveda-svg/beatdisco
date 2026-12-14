@@ -1,0 +1,71 @@
+indice,alias_fuente,archivo_generado,sha256,ancho,alto,uso_modular
+3,assets/characters/outfits/apocalypse/aim.png,assets/extracted/all/3.webp,b4450eef6c84cd192fcfa10028fe5c1314a7f5341a6139155b72cedde765b956,352,512,no conectado
+4,assets/characters/outfits/apocalypse/death.png,assets/extracted/all/4.webp,2fd9eff22a3b5dfa9031471745b1b8e73b8a67d17d1af823b601a7fde0a481d9,640,320,no conectado
+5,assets/characters/outfits/apocalypse/hurt.png,assets/extracted/all/5.webp,7ca1690ce4e21b3e9aeea814eb1ec3462a030e6c4456243c678360aa0c46f6a0,352,512,no conectado
+6,assets/characters/outfits/apocalypse/idle.png,assets/extracted/all/6.webp,0eba7810b96919f20e0fd6920a0335a584068baa2aa176abc11692eb71d71e42,288,512,no conectado
+7,assets/characters/outfits/apocalypse/roll.png,assets/extracted/all/7.webp,8b39be36da7a0372399e930cb3b8bffe62a8a0942d92866372b3f90c1825466c,384,384,no conectado
+8,assets/characters/outfits/apocalypse/showcase.png,assets/extracted/all/8.webp,8792161ea184b692bac09d935e97d0463e62b2cb2a6809aa9d5ad31163f99a5a,600,1075,no conectado
+9,assets/characters/outfits/apocalypse/walk_a.png,assets/extracted/all/9.webp,1d5c922319597f1c8d5072e6e5b5f70e85f73e43ffe6025dafba8e415c9f1c0a,288,512,no conectado
+10,assets/characters/outfits/fightclub/aim.png,assets/extracted/all/10.webp,e01925ae6fe9a0f12601f7361702c9523fd7d7b8dff70fd4aa7bf6f217d913c6,352,512,no conectado
+11,assets/characters/outfits/fightclub/death.png,assets/extracted/all/11.webp,d5794eaa26f570b2e9204b1064546dbc5225cd9dbedff5a30eeb78a915280fb0,640,320,no conectado
+12,assets/characters/outfits/fightclub/hurt.png,assets/extracted/all/12.webp,f11c09561a94f0138b1f374aa7e97a235e0a74268da1439f2a19ffad05fa004f,352,512,no conectado
+13,assets/characters/outfits/fightclub/idle.png,assets/extracted/all/13.webp,00c4abbfa6116dd59554db2890c10eee5832ab6ad0054b41b8966f80b12206fa,288,512,no conectado
+14,assets/characters/outfits/fightclub/roll.png,assets/extracted/all/14.webp,b9a86512ad00d3b959b7fa45f0d31ccfbb2f714e2ab3a42083c2748c8bca9603,384,384,no conectado
+15,assets/characters/outfits/fightclub/showcase.png,assets/extracted/all/15.webp,187078e701c141738db277ecc1b6d758e4bc00de599bc298d22ef762cde53505,600,1075,no conectado
+16,assets/characters/outfits/fightclub/walk_a.png,assets/extracted/all/16.webp,a554b9fe5411a3b3dbe922cff863df6cdbe9e2512d992d74ef2dd452de535ed8,288,512,no conectado
+17,assets/characters/outfits/gunslinger/aim.png,assets/extracted/all/17.webp,d20715bd220cd87935036b30844aaea13c080a2bbdc71a2a6886a627f5c115a3,352,512,no conectado
+18,assets/characters/outfits/gunslinger/death.png,assets/extracted/all/18.webp,82e60c7c3f256faa82c907479e99fdec3f1791f72854e45d673f293678229e69,640,320,no conectado
+19,assets/characters/outfits/gunslinger/hurt.png,assets/extracted/all/19.webp,f8e8b1ea3d8628d0d346bc48609240539e0d44df2ffbee040aec2c33acc3f62d,352,512,no conectado
+20,assets/characters/outfits/gunslinger/idle.png,assets/extracted/all/20.webp,9a3c84b78d62684520a2aa42abe53b2655a174f76d0c58553b5758bf4516f8cf,288,512,no conectado
+21,assets/characters/outfits/gunslinger/roll.png,assets/extracted/all/21.webp,bd6a1efcb8439452717260992d88c8602446ca9c3a9c10c4f2dac922de912d22,384,384,no conectado
+22,assets/characters/outfits/gunslinger/showcase.png,assets/extracted/all/22.webp,738baba56d5fd8d60167091743ae467fa023efc7d837ddcc82bc76078776d979,600,1075,no conectado
+23,assets/characters/outfits/gunslinger/walk_a.png,assets/extracted/all/23.webp,187b2f3ad1ab4a664dc1ced88755ad8640ad5b0f4c4a037e72c6c5048bf384cd,288,512,no conectado
+24,assets/characters/outfits/kitchenriot/aim.png,assets/extracted/all/24.webp,ca67f44b0b620e4fb12f567ede9fad7e49f9ae66ee50feac6462c4e4e3878d1e,352,512,no conectado
+25,assets/characters/outfits/kitchenriot/death.png,assets/extracted/all/25.webp,c91207fb787ebf859ffe449d89784c130af06bc7399f13f16c2508661caeb33c,640,320,no conectado
+26,assets/characters/outfits/kitchenriot/hurt.png,assets/extracted/all/26.webp,d87b4aeae865ef06b6eef732dfcb962c2d67777a768885f708d7d8ce56ee753e,352,512,no conectado
+27,assets/characters/outfits/kitchenriot/idle.png,assets/extracted/all/27.webp,b9a5cb1b3bc89f082713bed1a2f09809eaa8af3943cd41e5c2d5ea52e0176855,288,512,no conectado
+28,assets/characters/outfits/kitchenriot/roll.png,assets/extracted/all/28.webp,fb057241a2a9682fabf4b83d1582a8d45179a978e70cec762f26e21b12e9098d,384,384,no conectado
+29,assets/characters/outfits/kitchenriot/showcase.png,assets/extracted/all/29.webp,e92ba24f6bc662c09ac3ad30c8d612a0420f8379a0b53f01353c56b51461ecb2,600,1075,no conectado
+30,assets/characters/outfits/kitchenriot/walk_a.png,assets/extracted/all/30.webp,a9240c957955961219cd8efa8b9e3d7e40d2e637aace852366bf66e9f1a665f6,288,512,no conectado
+31,assets/characters/outfits/original/aim.png,assets/extracted/all/31.webp,af6f42b12f5e2ebf483711c9e76eaa1e56d505160846c1755ae79d88fefe66f1,352,512,no conectado
+32,assets/characters/outfits/original/death.png,assets/extracted/all/32.webp,7f25671788de5913bfa46fbf831dba2f4adf53deed216567eba0ea8fe3bc0505,640,320,no conectado
+33,assets/characters/outfits/original/hurt.png,assets/extracted/all/33.webp,9d8603ee46a585d1ef39963190406c9f2b818681f4e8f001b841ef7ecf012920,352,512,no conectado
+34,assets/characters/outfits/original/idle.png,assets/extracted/all/34.webp,afbcfc260b7c483eada48d4d255b5a5dd0a801045d6e2102c14ad86b63273aad,288,512,no conectado
+35,assets/characters/outfits/original/roll.png,assets/extracted/all/35.webp,1267e10ea3df32532bb1b47f53a56e34163d50183791d4e567263ad427e1fefe,384,384,no conectado
+36,assets/characters/outfits/original/showcase.png,assets/extracted/all/36.webp,40987f68bc6e326fb917b85590781e1ebf7a3c00342856626f7e3ba99690c3d0,600,1075,no conectado
+37,assets/characters/outfits/original/walk_a.png,assets/extracted/all/37.webp,ada4c132528507ebfc5ce9411246f38c744d6e425f09b032d918decf41e3f77c,288,512,no conectado
+38,assets/characters/outfits/rapture/aim.png,assets/extracted/all/38.webp,2c8b6d0924d210cb557cf168d648a6c3bcd8973bf9c65d5ef2bc63e0aaad4460,352,512,no conectado
+39,assets/characters/outfits/rapture/death.png,assets/extracted/all/39.webp,f6ecedd94e0ad6d0b076e390491c43282ebc80525b2399b6dbf028a5e1116c86,640,320,no conectado
+40,assets/characters/outfits/rapture/hurt.png,assets/extracted/all/40.webp,bafab2b33ff531d331f6086327cfee2bc7e054e2429b6dbeab5c32a122fdec82,352,512,no conectado
+41,assets/characters/outfits/rapture/idle.png,assets/extracted/all/41.webp,8dd840dbd647f7d80c39ab8b14ae0cd3476bd5c96d68975aaad73c228f9417e2,288,512,no conectado
+42,assets/characters/outfits/rapture/roll.png,assets/extracted/all/42.webp,f7f7223ff44c6d313bc2cd358dbcd39790db358b6834f17a5f5563797f183e47,384,384,no conectado
+43,assets/characters/outfits/rapture/showcase.png,assets/extracted/all/43.webp,ee8cab6d8941392d0fead532411c94b05e3c11ca39022b6a4c615d9d7010bc12,600,1075,no conectado
+44,assets/characters/outfits/rapture/walk_a.png,assets/extracted/all/44.webp,7d162112dd3a47a941a097577e74a7669ac9116bb02141a7531c3e8b787e366c,288,512,no conectado
+45,assets/characters/outfits/shadow/aim.png,assets/extracted/all/45.webp,b7e9512f9978eac4012aa7b64fae717c31cf1b6b22277644259a6a795bec9883,352,512,no conectado
+46,assets/characters/outfits/shadow/death.png,assets/extracted/all/46.webp,e4a44cbe5871d887a6510decb4a281fb3dea7234471a739b066a3b91719129b2,640,320,no conectado
+47,assets/characters/outfits/shadow/hurt.png,assets/extracted/all/47.webp,5dd9b1f4646702703de2f1b8d3153b86e5e750845ab9011145b806c43e0e66d7,352,512,no conectado
+48,assets/characters/outfits/shadow/idle.png,assets/extracted/all/48.webp,260e9fe90e129474746516c9b2160098bc51aca9becb55f7ccb03e7fcfbda835,288,512,no conectado
+49,assets/characters/outfits/shadow/roll.png,assets/extracted/all/49.webp,ef532264b2007d7bb18499f271687dad123fddf861be92e64040e15b6caa8965,384,384,no conectado
+50,assets/characters/outfits/shadow/showcase.png,assets/extracted/all/50.webp,7f9963cee755cd54b5ce757bc4fa526a158f9a9dcd33c1b11d35dfc827d8a907,600,1075,no conectado
+51,assets/characters/outfits/shadow/walk_a.png,assets/extracted/all/51.webp,5fe8dad2156abccacf87e6553ee9ae531224c4e71de26e61d3b10720a3b532c0,288,512,no conectado
+52,assets/characters/outfits/streetart/aim.png,assets/extracted/all/52.webp,8e4cbb037d66434bf5073ffa5545cf237944521cde1209f25678fa5b46a26fa5,352,512,no conectado
+53,assets/characters/outfits/streetart/death.png,assets/extracted/all/53.webp,4b25fec62ba7e59b891acffec4e8a8bee85813f934a57eed0292fb39b5d9c058,640,320,no conectado
+54,assets/characters/outfits/streetart/hurt.png,assets/extracted/all/54.webp,30e4472a6556ae6a69c80fef775578d1157b07c069281943c787fd84de03e2a2,352,512,no conectado
+55,assets/characters/outfits/streetart/idle.png,assets/extracted/all/55.webp,2d56d49c6e1014b9ac363541c56aca390e9aaf50b9d26d54578ea2009143c42f,288,512,no conectado
+56,assets/characters/outfits/streetart/roll.png,assets/extracted/all/56.webp,a20981aa3edd4a0a41ea7bf59cbfc2eb5ef688c0726ca253937dcdeabf97f449,384,384,no conectado
+57,assets/characters/outfits/streetart/showcase.png,assets/extracted/all/57.webp,457973258c9dcc0e0623df8fe3f259cd68d8731c423759b288df04dc1a3496d7,600,1075,no conectado
+58,assets/characters/outfits/streetart/walk_a.png,assets/extracted/all/58.webp,0573a6859a740bc7d2cbe6139fd48bd546e1a0fde6e29b91c36879505f3bfed2,288,512,no conectado
+59,assets/characters/player_idle_00.png,assets/extracted/all/59.webp,1879fbdea1662f4cf13b8c94203c7bf4ab8024c4c202aa4e7b2a92757b8325b1,288,512,manifiesto:player_idle_00
+60,assets/characters/player_shoot_00.png,assets/extracted/all/60.webp,4e9c03f559928a15c317167ad05eac5e3d5338befd088bd9b93e0b43ed02f0c1,288,512,no conectado
+61,assets/characters/player_walk_00.png,assets/extracted/all/61.webp,0e637dc33abc32565247620433e2a80202029b4b53df4c9f340177316ef4b85b,336,512,manifiesto:player_walk_00
+62,assets/characters/player_walk_01.png,assets/extracted/all/62.webp,b9490f960dafc21ddcdfda6b7dccef727b3e3625ce32fb8d6df730b3e6d4b346,336,512,manifiesto:player_walk_01
+63,assets/characters/player_walk_02.png,assets/extracted/all/63.webp,36d4d21b97759cc6721fd2f03a2a81ca644c7ee4545080a52ff019ce37407685,336,512,manifiesto:player_walk_02
+64,assets/characters/player_walk_03.png,assets/extracted/all/64.webp,8269f69ae1dc4c452cba324cd67f569d5958d88e6f85dc6aed17b7fb2a9b0d99,336,512,manifiesto:player_walk_03
+65,assets/characters/protagonist_master/descent/pm_descent_back.png,assets/extracted/all/65.webp,a4e4470c97686d733bc31693bb02c9e370e59ab8dbfd4b14beffa02a8ac9a52c,288,512,apertura
+66,assets/characters/protagonist_master/fidelidad/pm_idle_fid_00.png,assets/extracted/all/66.webp,2e32e1cd916e5503a7ec8f1028993243f407db7f5c7845cbad88bd65e351dad1,288,512,apertura
+67,assets/characters/protagonist_master/walk/pm_walk_00.png,assets/extracted/all/67.webp,947199123554ae41c3b9af27912c541bd533da400c18d3dfae8c668cbdad68c8,288,512,no conectado
+68,assets/characters/protagonist_master/walk/pm_walk_01.png,assets/extracted/all/68.webp,a4a462abae2294e140125a857932215c2d40a9917ea3f65de48fec9283874d21,288,512,no conectado
+69,assets/characters/protagonist_master/walk/pm_walk_02.png,assets/extracted/all/69.webp,6d679cd7d9403de8c33b1cada517ef383df0bc5fdef748f57fc1f3582ad9b23c,288,512,no conectado
+80,assets/cinematics/restart/character_master/protagonist_master_crop_arm_tattoos.png,assets/extracted/all/80.webp,c5fa3ae509c2e69f8e09e1a5d70a8500d3aff2284d17c141ad40daaa88f2dff7,280,630,apertura
+81,assets/cinematics/restart/character_master/protagonist_master_crop_face.png,assets/extracted/all/81.webp,663b0f3b3b8c7c8199f26dad4a34ea20dc118712a7dc7352ed4a84b38d198fe9,390,280,apertura
+82,assets/cinematics/restart/character_master/protagonist_master_crop_hero.png,assets/extracted/all/82.webp,ffd64be86b3a9323d6e7d48c7e09708016a8406f213bd8ab1d1e5baceedcbb8a,800,941,apertura

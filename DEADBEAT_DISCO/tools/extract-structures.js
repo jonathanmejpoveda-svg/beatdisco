@@ -1,0 +1,4 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';import {resolve,dirname} from 'node:path';import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');const source=readFileSync(resolve(root,'../index.html'),'utf8');const out=resolve(root,'assets/extracted/structures');mkdirSync(out,{recursive:true});let count=0;
+for(const m of source.matchAll(/<script\s+type="application\/json"\s+id="([\w-]+)"[^>]*>([\s\S]*?)<\/script>/g)){const parsed=JSON.parse(m[2]);writeFileSync(resolve(out,`${m[1]}.json`),JSON.stringify(parsed,null,2)+'\n');count++}
+const circles=source.match(/const CIRCLE_CONFIG=(\[[\s\S]*?\]);/);if(circles){writeFileSync(resolve(out,'circle-config.source.txt'),circles[1]+'\n');count++}console.log(`Extraídas ${count} estructuras; circle-config.source.txt se conserva como literal JS sin atribuirle semántica adicional.`);

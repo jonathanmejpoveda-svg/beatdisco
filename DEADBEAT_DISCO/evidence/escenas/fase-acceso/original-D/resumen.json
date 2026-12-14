@@ -1,0 +1,34 @@
+{
+  "outcome": "timeout",
+  "visited": [
+    "r0",
+    "r1",
+    "r3",
+    "r4",
+    "r5",
+    "r8",
+    "r10",
+    "r7",
+    "r9",
+    "r6"
+  ],
+  "residents": [
+    "boss_00_anden"
+  ],
+  "bossCaptures": 6,
+  "states": [
+    "boss_00_anden:entrada",
+    "boss_00_anden:combate",
+    "boss_00_anden:reposo-aparente",
+    "boss_00_anden:dano-observado",
+    "boss_00_anden:preparacion",
+    "boss_00_anden:ataque"
+  ],
+  "gapStates": [
+    "warn",
+    "on",
+    "out"
+  ],
+  "speakerCaptured": true,
+  "errors": []
+}

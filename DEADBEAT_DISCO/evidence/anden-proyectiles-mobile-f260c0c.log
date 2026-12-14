@@ -1,0 +1,45 @@
+[390x844] menú y recursos cargados
+[390x844] introducción saltada; HUB
+[390x844] interacción real con DJ
+[390x844] interacción real con barra
+[390x844] descenso a campaña
+[390x844] puerta r0 → r2
+[390x844] combate r2: dancer, sprinter, dancer
+[390x844] daño observado: 3 → 2, audio de daño emitido
+[390x844] sala r2 despejada; vida 2, créditos 54; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance, sprinter:stalk
+[390x844] puerta r2 → r5
+[390x844] combate r5: dancer, dancer, dancer
+[390x844] sala r5 despejada; vida 2, créditos 108; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance
+[390x844] puerta r5 → r7
+[390x844] combate r7: dancer, dancer, dancer
+[390x844] sala r7 despejada; vida 2, créditos 162; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance
+[390x844] puerta r7 → r9
+[390x844] combate r9: dancer, sprinter, dancer
+[390x844] sala r9 despejada; vida 2, créditos 216; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance, sprinter:stalk
+[390x844] puerta r9 → r7
+[390x844] puerta r7 → r5
+[390x844] puerta r5 → r2
+[390x844] puerta r2 → r0
+[390x844] puerta r0 → r1
+[390x844] combate r1: dancer, dancer, dancer
+[390x844] sala r1 despejada; vida 2, créditos 270; proyectiles hostiles máximos observados: 0; estados observados: dancer:dance
+[390x844] puerta r1 → r3
+[390x844] combate r3: tank, sprinter, dancer
+[390x844] sala r3 despejada; vida 2, créditos 324; proyectiles hostiles máximos observados: 0; estados observados: tank:advance, sprinter:stalk, dancer:dance
+[390x844] puerta r3 → r1
+[390x844] puerta r1 → r0
+[390x844] puerta r0 → r2
+[390x844] puerta r2 → r5
+[390x844] puerta r5 → r7
+[390x844] puerta r7 → s0
+[390x844] compra real MP-40 324 → 64
+[390x844] puerta s0 → r7
+[390x844] puerta r7 → r9
+[390x844] puerta r9 → r10
+[390x844] combate r10: resident
+[390x844] sala r10 despejada; vida 2, créditos 304; proyectiles hostiles máximos observados: 9; estados observados: resident:chase, resident:fan, resident:ranged, resident:volley, resident:burst, resident:berserk
+[390x844] corazón recogido: vida 3, escudo 0
+[390x844] bono de créditos recogido: 404
+[390x844] residente derrotado; regreso a HUB y círculo II desbloqueado
+[390x844] recarga conserva progreso e inventario
+[390x844] ÉXITO sin escritura de estado de juego

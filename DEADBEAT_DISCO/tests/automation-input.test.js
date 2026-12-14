@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {screenPoint} from '../tools/automation-input.mjs';
+test('puntería con ratón transforma coordenadas de mundo y cámara sin alterar el estado',()=>{const target={x:1000,y:600},camera={x:100,y:50,width:1800,height:1100},canvas={x:20,y:30,width:900,height:550};assert.deepEqual(screenPoint(target,camera,canvas),{x:470,y:305});assert.deepEqual(target,{x:1000,y:600})});
+test('puntería fuera de cámara se limita al área del lienzo',()=>{assert.deepEqual(screenPoint({x:5000,y:-10},{x:0,y:0,width:100,height:100},{x:10,y:20,width:300,height:200}),{x:309,y:21})});
+import {chooseCombatStep} from '../tools/automation-input.mjs';
+test('bot elige teclas para alejarse de enemigo próximo sin entrar en hueco activo',()=>{const grid={step:40,cols:26,rows:26,ok:Array(26*26).fill(true)},p={x:500,y:500},enemy=[{x:530,y:500}],a=chooseCombatStep(p,enemy,[],grid);assert.equal(a.dx,-1);const b=chooseCombatStep(p,enemy,[{x:425,y:500,hw:65,hh:100,state:'on'}],grid);assert.notEqual(b.dx,-1)});

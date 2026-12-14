@@ -1,0 +1,11 @@
+import {createServer} from 'node:http';
+import {readFile,stat} from 'node:fs/promises';
+import {readFileSync} from 'node:fs';
+import {resolve,extname,sep} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+const root=resolve(fileURLToPath(new URL('..',import.meta.url)));
+const result=spawnSync(process.execPath,[resolve(root,'tools/extract-assets.js')],{stdio:'inherit'}); if(result.status!==0) process.exit(result.status||1);
+const opening=JSON.parse(readFileSync(resolve(root,'data/opening-assets.json'),'utf8'));
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.webp':'image/webp','.jpeg':'image/jpeg','.jpg':'image/jpeg','.md':'text/plain; charset=utf-8','.txt':'text/plain; charset=utf-8','.log':'text/plain; charset=utf-8','.patch':'text/plain; charset=utf-8','.zip':'application/zip','.svg':'image/svg+xml','.ttf':'font/ttf','.woff2':'font/woff2'};
+createServer(async(req,res)=>{try{let path=decodeURIComponent(new URL(req.url,'http://local').pathname); if(path==='/'&&process.env.REVIEW_HOME==='1'){res.writeHead(302,{Location:'/revision/'});res.end();return} if(path==='/') path='/index.html'; if(path==='/revision'){res.writeHead(302,{Location:'/revision/'});res.end();return} if(path==='/revision/') path='/revision/index.html'; const mapped=opening[path.slice(1)]?.path;const file=path==='/legacy'?resolve(root,'../index.html'):mapped?resolve(root,mapped):resolve(root,'.'+path); if(path!=='/legacy'&&file!==root&&!file.startsWith(root+sep)) throw Error('outside root'); if(!(await stat(file)).isFile()) throw Error('not file'); res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream','X-Content-Type-Options':'nosniff'});res.end(await readFile(file))}catch{res.writeHead(404);res.end('Not found')}}).listen(Number(process.env.PORT)||3000,'0.0.0.0',()=>console.log(`DEADBEAT DISCO: http://localhost:${process.env.PORT||3000}`));

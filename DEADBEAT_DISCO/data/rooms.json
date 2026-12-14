@@ -1,0 +1,102 @@
+{
+  "provenance": "Diseño de demostración reconstruido; dimensiones y conexiones no verificadas contra la build fuente.",
+  "start": "refugio",
+  "rooms": [
+    {
+      "id": "refugio",
+      "name": "El Refugio",
+      "type": "hub",
+      "width": 1200,
+      "height": 850,
+      "floor": "floor_00_limbo_marble",
+      "wall": "wall_panel_gothic_niche",
+      "accent": "#ff327c",
+      "spawn": {
+        "x": 420,
+        "y": 440
+      },
+      "doors": [
+        {
+          "id": "east",
+          "side": "east",
+          "offset": 425,
+          "width": 160,
+          "to": "pista",
+          "target": "west"
+        }
+      ],
+      "props": [
+        {
+          "id": "column-a",
+          "x": 280,
+          "y": 250,
+          "template": "column"
+        },
+        {
+          "id": "column-b",
+          "x": 920,
+          "y": 250,
+          "template": "column"
+        },
+        {
+          "id": "bartender",
+          "x": 590,
+          "y": 230,
+          "template": "bartender"
+        }
+      ]
+    },
+    {
+      "id": "pista",
+      "name": "Pista de Lujuria",
+      "type": "dancefloor",
+      "width": 1150,
+      "height": 850,
+      "floor": "floor_01_lust_dancefloor",
+      "wall": "wall_panel_neon_crown",
+      "accent": "#b732e9",
+      "doors": [
+        {
+          "id": "west",
+          "side": "west",
+          "offset": 425,
+          "width": 160,
+          "to": "refugio",
+          "target": "east"
+        }
+      ],
+      "props": [
+        {
+          "id": "column-c",
+          "x": 350,
+          "y": 260,
+          "template": "column"
+        },
+        {
+          "id": "column-d",
+          "x": 800,
+          "y": 260,
+          "template": "column"
+        }
+      ]
+    }
+  ],
+  "templates": {
+    "column": {
+      "kind": "column",
+      "sprite": "wall_pillar_obsidian",
+      "solid": {
+        "w": 64,
+        "h": 52
+      }
+    },
+    "bartender": {
+      "kind": "character",
+      "sprite": "npc_bartender_hub",
+      "solid": {
+        "w": 45,
+        "h": 28
+      }
+    }
+  }
+}

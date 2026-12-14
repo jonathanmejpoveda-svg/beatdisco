@@ -1,0 +1,14 @@
+
+> deadbeat-disco-reconstruction@0.1.0 precheck
+> npm run assets
+
+
+> deadbeat-disco-reconstruction@0.1.0 assets
+> node tools/extract-assets.js
+
+Extraídos 132/132 recursos identificados; 641 entradas indexadas disponibles.
+
+> deadbeat-disco-reconstruction@0.1.0 check
+> node tools/check.js
+
+Sintaxis, JSON y recursos comprobados

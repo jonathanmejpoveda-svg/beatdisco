@@ -1,0 +1,32 @@
+{
+  "scope": "modular arrival only; not CINE or beginPlunge",
+  "hub": {
+    "location": "hub",
+    "x": 1250,
+    "y": 965,
+    "inside": true,
+    "blocked": false
+  },
+  "before": 0,
+  "paused": {
+    "t": 0.03640000000447026,
+    "phase": "skyfall",
+    "audio": "suspended"
+  },
+  "end": {
+    "location": "campaign",
+    "reason": "complete",
+    "x": 850,
+    "y": 338,
+    "inside": true,
+    "blocked": false,
+    "audioEvents": 3,
+    "audioState": "running",
+    "flow": "playing"
+  },
+  "movement": {
+    "x": 916.507,
+    "y": 338
+  },
+  "errors": []
+}

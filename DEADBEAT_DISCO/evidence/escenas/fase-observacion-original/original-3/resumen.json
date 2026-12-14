@@ -1,0 +1,14 @@
+{
+  "outcome": "defeat-or-end",
+  "visited": [
+    "r0",
+    "r1",
+    "r4"
+  ],
+  "residents": [],
+  "bossCaptures": 0,
+  "states": [],
+  "gapStates": [],
+  "speakerCaptured": false,
+  "errors": []
+}

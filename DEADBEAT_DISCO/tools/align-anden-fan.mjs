@@ -1,0 +1,13 @@
+// Uniform world-unit crops of two existing, naturally captured frames.
+// These do not synchronize frames or remove the scene behind the sprites.
+import {chromium} from 'playwright-core';import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+const base='evidence/escenas/fase-acceso',dest='evidence/escenas/fase-anden-01/alineacion';mkdirSync(dest,{recursive:true});
+const originalLine=readFileSync(`${base}/original-E.log`,'utf8').split('\n').find(x=>x.includes('captura residente (antes/después)')&&x.includes('"label":"preparacion"'));
+const modularLine=readFileSync('evidence/escenas/fase-anden-01/modular.log','utf8').split('\n').find(x=>x.includes('captura de estado residente')&&x.includes('"resident":"anden","label":"preparacion"'));
+if(!originalLine||!modularLine)throw Error('Falta un registro de captura natural fan');
+const o=JSON.parse(originalLine.slice(originalLine.indexOf('{'))),m=JSON.parse(modularLine.slice(modularLine.indexOf('{')));
+if(o.before.pattern.id!=='fan'||m.before.pattern!=='fan'||!o.stable||!m.stable)throw Error('Los registros no sustentan una comparación de aviso fan');
+const v=o.before.o.view,b=o.before.snap.boss,c=m.before.camera,q=m.before.canvas;
+if(q.width!==1280||q.height!==800||v.w!==1280||v.h!==800)throw Error('Viewport inesperado');
+const specs=[{name:'original',file:`${base}/original-E/boss_00_anden/preparacion.jpg`,x:(b.x-v.left)*v.zoom,y:(b.y-v.top)*v.zoom,scale:v.zoom},{name:'modular',file:'evidence/escenas/fase-anden-01/modular/anden/preparacion.jpg',x:q.x+(m.before.x-c.x)*q.width/c.width,y:q.y+(m.before.y-c.y)*q.height/c.height,scale:q.width/c.width}];
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH,args:['--no-sandbox']});try{const page=await browser.newPage();for(const s of specs){const source=readFileSync(s.file).toString('base64');const data=await page.evaluate(async({source,s})=>{const img=new Image();img.src=`data:image/jpeg;base64,${source}`;await img.decode();const canvas=document.createElement('canvas');canvas.width=440;canvas.height=480;const ctx=canvas.getContext('2d');ctx.imageSmoothingEnabled=true;ctx.drawImage(img,s.x-220*s.scale,s.y-240*s.scale,440*s.scale,480*s.scale,0,0,440,480);return canvas.toDataURL('image/png').split(',')[1]}, {source,s});writeFileSync(`${dest}/${s.name}.png`,Buffer.from(data,'base64'))}writeFileSync(`${dest}/metadatos.json`,JSON.stringify({purpose:'Mismo encuadre de 440 × 480 unidades de mundo alrededor de la posición observada del jefe; escala uniforme; no sincroniza animación ni extrae capas.',original:o.before,originalAfter:o.after,modular:m,transform:specs},null,2)+'\n')}finally{await browser.close()}

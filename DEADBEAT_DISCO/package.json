@@ -1,0 +1,21 @@
+{
+  "name": "deadbeat-disco-reconstruction",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node tools/extract-assets.js",
+    "start": "node tools/server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node tools/check.js",
+    "pretest": "npm run assets",
+    "precheck": "npm run assets",
+    "recover": "node tools/recover-catalog.js",
+    "recover:audio": "node tools/recover-audio.js",
+    "recover:campaign-music": "node tools/recover-campaign-music.js",
+    "recover:opening": "node tools/recover-opening.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,195 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] combate r2: adapted, sprinter, adapted
+[1280x800] daño observado: 3 → 2, audio de daño emitido
+[1280x800] sala r2 despejada; vida 2, créditos 54; estados observados: sprinter:stalk
+[1280x800] puerta r2 → r5
+[1280x800] combate r5: adapted, adapted, adapted
+[1280x800] sala r5 despejada; vida 2, créditos 108; estados observados: persecución
+[1280x800] puerta r5 → r7
+[1280x800] combate r7: adapted, adapted, adapted
+[1280x800] sala r7 despejada; vida 2, créditos 162; estados observados: persecución
+[1280x800] puerta r7 → r9
+[1280x800] combate r9: adapted, sprinter, adapted
+[1280x800] sala r9 despejada; vida 2, créditos 216; estados observados: sprinter:stalk
+[1280x800] puerta r9 → r7
+[1280x800] puerta r7 → r5
+[1280x800] puerta r5 → r2
+[1280x800] puerta r2 → r0
+[1280x800] puerta r0 → r1
+[1280x800] combate r1: adapted, adapted, adapted
+[1280x800] sala r1 despejada; vida 2, créditos 270; estados observados: persecución
+[1280x800] puerta r1 → r3
+[1280x800] combate r3: tank, sprinter, adapted
+[1280x800] sala r3 despejada; vida 2, créditos 324; estados observados: tank:advance, sprinter:stalk
+[1280x800] puerta r3 → r1
+[1280x800] puerta r1 → r0
+[1280x800] puerta r0 → r2
+[1280x800] puerta r2 → r5
+[1280x800] puerta r5 → r7
+[1280x800] puerta r7 → s0
+[1280x800] compra real MP-40 324 → 64
+[1280x800] puerta s0 → r7
+[1280x800] puerta r7 → r9
+[1280x800] puerta r9 → r10
+[1280x800] combate r10: adapted
+[1280x800] sala r10 despejada; vida 3, créditos 304; estados observados: persecución
+[1280x800] corazón recogido: vida 3, escudo 0
+[1280x800] bono de créditos recogido: 404
+[1280x800] residente derrotado; regreso a HUB y círculo II desbloqueado
+[1280x800] recarga conserva progreso e inventario
+[1280x800] inicio círculo 2
+[1280x800] puerta r11 → r12
+[1280x800] combate r12: adapted, adapted, adapted
+[1280x800] sala r12 despejada; vida 3, créditos 458; estados observados: persecución
+[1280x800] puerta r12 → r14
+[1280x800] combate r14: tank, adapted, adapted
+[1280x800] sala r14 despejada; vida 3, créditos 512; estados observados: tank:advance
+[1280x800] puerta r14 → r19
+[1280x800] combate r19: tank, adapted, tank
+[1280x800] sala r19 despejada; vida 3, créditos 566; estados observados: tank:advance
+[1280x800] puerta r19 → r20
+[1280x800] combate r20: adapted, sprinter, sprinter
+[1280x800] sala r20 despejada; vida 3, créditos 620; estados observados: sprinter:stalk, sprinter:windup
+[1280x800] puerta r20 → r21
+[1280x800] combate r21: adapted
+[1280x800] sala r21 despejada; vida 3, créditos 895; estados observados: persecución
+[1280x800] círculo 2 superado; HUB desbloquea 3
+[1280x800] inicio círculo 3
+[1280x800] puerta r22 → r24
+[1280x800] combate r24: sprinter, adapted, adapted
+[1280x800] sala r24 despejada; vida 3, créditos 949; estados observados: sprinter:stalk
+[1280x800] puerta r24 → r25
+[1280x800] combate r25: sprinter, adapted, tank
+[1280x800] sala r25 despejada; vida 3, créditos 1003; estados observados: sprinter:stalk, tank:advance, sprinter:windup
+[1280x800] puerta r25 → r28
+[1280x800] combate r28: adapted, sprinter, sprinter
+[1280x800] sala r28 despejada; vida 3, créditos 1057; estados observados: sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r28 → r31
+[1280x800] combate r31: tank, tank, sprinter
+[1280x800] sala r31 despejada; vida 3, créditos 1111; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r31 → r32
+[1280x800] combate r32: adapted
+[1280x800] sala r32 despejada; vida 3, créditos 1421; estados observados: persecución
+[1280x800] círculo 3 superado; HUB desbloquea 4
+[1280x800] inicio círculo 4
+[1280x800] puerta r33 → r38
+[1280x800] combate r38: tank, tank, sprinter
+[1280x800] sala r38 despejada; vida 3, créditos 1475; estados observados: tank:advance, sprinter:stalk
+[1280x800] puerta r38 → r37
+[1280x800] combate r37: adapted, tank, sprinter
+[1280x800] sala r37 despejada; vida 3, créditos 1529; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r37 → r39
+[1280x800] combate r39: sprinter, tank, sprinter
+[1280x800] sala r39 despejada; vida 3, créditos 1583; estados observados: sprinter:stalk, tank:advance, sprinter:windup, sprinter:dash
+[1280x800] puerta r39 → r40
+[1280x800] combate r40: sprinter, sprinter, sprinter
+[1280x800] sala r40 despejada; vida 3, créditos 1637; estados observados: sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r40 → r42
+[1280x800] combate r42: sprinter, sprinter, sprinter
+[1280x800] sala r42 despejada; vida 3, créditos 1691; estados observados: sprinter:stalk, sprinter:windup
+[1280x800] puerta r42 → r43
+[1280x800] combate r43: adapted
+[1280x800] sala r43 despejada; vida 3, créditos 2036; estados observados: persecución
+[1280x800] círculo 4 superado; HUB desbloquea 5
+[1280x800] inicio círculo 5
+[1280x800] puerta r44 → r46
+[1280x800] combate r46: adapted, sprinter, sprinter
+[1280x800] sala r46 despejada; vida 3, créditos 2090; estados observados: sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r46 → r49
+[1280x800] combate r49: sprinter, tank, sprinter
+[1280x800] sala r49 despejada; vida 3, créditos 2144; estados observados: sprinter:stalk, tank:advance, sprinter:windup
+[1280x800] puerta r49 → r51
+[1280x800] combate r51: sprinter, adapted, sprinter
+[1280x800] sala r51 despejada; vida 3, créditos 2198; estados observados: sprinter:stalk, sprinter:windup
+[1280x800] puerta r51 → r53
+[1280x800] combate r53: adapted, tank, sprinter
+[1280x800] sala r53 despejada; vida 3, créditos 2252; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r53 → r54
+[1280x800] combate r54: adapted
+[1280x800] sala r54 despejada; vida 3, créditos 2632; estados observados: persecución
+[1280x800] círculo 5 superado; HUB desbloquea 6
+[1280x800] inicio círculo 6
+[1280x800] puerta r55 → r57
+[1280x800] combate r57: tank, sprinter, tank
+[1280x800] sala r57 despejada; vida 3, créditos 2686; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r57 → r59
+[1280x800] combate r59: sprinter, adapted, tank
+[1280x800] sala r59 despejada; vida 3, créditos 2740; estados observados: sprinter:stalk, tank:advance
+[1280x800] puerta r59 → r62
+[1280x800] combate r62: sprinter, tank, adapted
+[1280x800] sala r62 despejada; vida 3, créditos 2794; estados observados: sprinter:stalk, tank:advance, sprinter:windup
+[1280x800] puerta r62 → r64
+[1280x800] combate r64: adapted, sprinter, adapted
+[1280x800] sala r64 despejada; vida 3, créditos 2848; estados observados: sprinter:windup
+[1280x800] puerta r64 → r65
+[1280x800] combate r65: adapted
+[1280x800] sala r65 despejada; vida 3, créditos 3263; estados observados: persecución
+[1280x800] círculo 6 superado; HUB desbloquea 7
+[1280x800] inicio círculo 7
+[1280x800] puerta r66 → r68
+[1280x800] combate r68: adapted, tank, sprinter
+[1280x800] sala r68 despejada; vida 3, créditos 3317; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r68 → r69
+[1280x800] combate r69: adapted, sprinter, adapted
+[1280x800] sala r69 despejada; vida 3, créditos 3371; estados observados: sprinter:windup
+[1280x800] puerta r69 → r72
+[1280x800] combate r72: sprinter, tank, adapted
+[1280x800] sala r72 despejada; vida 3, créditos 3425; estados observados: sprinter:stalk, tank:advance
+[1280x800] puerta r72 → r74
+[1280x800] combate r74: adapted, sprinter, sprinter
+[1280x800] sala r74 despejada; vida 3, créditos 3479; estados observados: sprinter:stalk, sprinter:windup
+[1280x800] puerta r74 → r75
+[1280x800] combate r75: adapted, tank, adapted
+[1280x800] sala r75 despejada; vida 3, créditos 3533; estados observados: tank:advance
+[1280x800] puerta r75 → r76
+[1280x800] combate r76: adapted
+[1280x800] sala r76 despejada; vida 3, créditos 3983; estados observados: persecución
+[1280x800] círculo 7 superado; HUB desbloquea 8
+[1280x800] inicio círculo 8
+[1280x800] puerta r77 → r79
+[1280x800] combate r79: adapted, adapted, adapted
+[1280x800] sala r79 despejada; vida 3, créditos 4037; estados observados: persecución
+[1280x800] puerta r79 → r81
+[1280x800] combate r81: sprinter, tank, adapted
+[1280x800] sala r81 despejada; vida 3, créditos 4091; estados observados: sprinter:stalk, tank:advance
+[1280x800] puerta r81 → r84
+[1280x800] combate r84: adapted, sprinter, sprinter
+[1280x800] sala r84 despejada; vida 3, créditos 4145; estados observados: sprinter:stalk, sprinter:windup
+[1280x800] puerta r84 → r85
+[1280x800] combate r85: tank, sprinter, sprinter
+[1280x800] sala r85 despejada; vida 3, créditos 4199; estados observados: tank:advance, sprinter:stalk, sprinter:windup, sprinter:dash
+[1280x800] puerta r85 → r87
+[1280x800] combate r87: adapted
+[1280x800] sala r87 despejada; vida 3, créditos 4684; estados observados: persecución
+[1280x800] círculo 8 superado; HUB desbloquea 9
+[1280x800] inicio círculo 9
+[1280x800] puerta r88 → r89
+[1280x800] combate r89: sprinter, tank, sprinter
+[1280x800] sala r89 despejada; vida 3, créditos 4738; estados observados: sprinter:stalk, tank:advance, sprinter:windup
+[1280x800] puerta r89 → r92
+[1280x800] combate r92: adapted, adapted, adapted
+[1280x800] sala r92 despejada; vida 3, créditos 4792; estados observados: persecución
+[1280x800] puerta r92 → r95
+[1280x800] combate r95: sprinter, adapted, tank
+[1280x800] sala r95 despejada; vida 3, créditos 4846; estados observados: sprinter:stalk, tank:advance, sprinter:windup, sprinter:dash
+[1280x800] puerta r95 → r96
+[1280x800] combate r96: tank, sprinter, sprinter
+[1280x800] sala r96 despejada; vida 3, créditos 4900; estados observados: tank:advance, sprinter:stalk, sprinter:windup
+[1280x800] puerta r96 → r97
+[1280x800] combate r97: adapted, adapted, tank
+[1280x800] sala r97 despejada; vida 3, créditos 4954; estados observados: tank:advance
+[1280x800] puerta r97 → r98
+[1280x800] combate r98: adapted
+[1280x800] sala r98 despejada; vida 3, créditos 5474; estados observados: persecución
+[1280x800] círculo 9 superado; HUB desbloquea 10
+[1280x800] inicio círculo 10
+[1280x800] combate r99: adapted
+[1280x800] sala r99 despejada; vida 3, créditos 5904; estados observados: persecución
+[1280x800] núcleo adaptado superado; victoria modular
+[1280x800] victoria conservada al recargar
+[1280x800] ÉXITO sin escritura de estado de juego
