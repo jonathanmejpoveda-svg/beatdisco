@@ -33,3 +33,15 @@ Inventario de referencia: [`INVENTARIO_RECURSOS.md`](INVENTARIO_RECURSOS.md), `d
 Los índices son de `window.__DD_IMAGES_R1`. Los activos sin conexión siguen disponibles entre los extraídos; no se declaran perdidos ni recuperados funcionalmente. Véanse las comparaciones y carencias individuales en `MATRIZ_PARIDAD_VISUAL.md`.
 
 **Verificación de regresión:** `c07ab9c` pasó 298 pruebas y campaña real completa con persistencia; la generación, extracción o comparación aislada de los recursos no se confunde con validación de los efectos dentro del combate original.
+
+## Actualización dinámica `ac8c452`
+
+| Recurso / señal | Clasificación | Evidencia y límite |
+|---|---|---|
+| Abanico, línea pulsante y doble haz de barrido | No comparable todavía | Capas/ángulo transcritos de `ddBossFloorCues`/`wf`; tres pruebas de dibujo; capturas naturales de cuatro residentes en `fase-dinamica/barridos-repeticion`, sin pareja original. |
+| Hueco | No comparable todavía | Capturas naturales originales `warn` y `on` con observación estable; `out` no estable. Falta pareja equivalente modular y medición de composición/tiempos. |
+| Speaker | No comparable todavía | Captura natural original y presencia/ataque modular en campaña, no estados equivalentes emparejados. |
+| Proyectiles y efectos 468–476, 480–484 | No recuperado | Archivos identificados y extraídos, pero su integración/selección funcional no se ha recuperado; no significa que se hayan perdido los archivos. |
+| Menú y refugio | Diferencia importante | Comparación natural en `fase-dinamica/escenas`; composición, decoración e iluminación aún divergentes. |
+
+La clasificación y los límites por estado y ensayo se detallan en [`INFORME_PARIDAD_DINAMICA.md`](INFORME_PARIDAD_DINAMICA.md).
