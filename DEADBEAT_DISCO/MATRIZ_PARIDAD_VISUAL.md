@@ -70,3 +70,21 @@ La fase de observación posterior produjo cuatro derrotas originales antes de al
 ## Acceso natural a ANDÉN — actualización posterior
 
 Dos partidas originales por controles alcanzaron y derrotaron ANDÉN; no son replay idéntico. Hay un primer par real de **preparación `fan`** con ventanas de cuenta atrás solapadas ([original D](evidence/escenas/fase-acceso/original-D/boss_00_anden/preparacion.jpg), [modular](evidence/escenas/fase-acceso/modular-aviso/anden/preparacion.jpg)). Sprite/pose, halo y abanico discontinuo están presentes en ambos: **Coincidencia visual limitada** en tipo general, no identidad ni temporización. La composición de escena presenta **Diferencia importante**. Por cámara, ángulo, posición y ventanas distintas no se cuantifica tamaño/anclaje/opacidad ni se atribuye divergencia de orientación al renderer. Los demás estados de ANDÉN y todos los de los otros nueve residentes siguen **No comparable todavía**; véase la [nueva sección del informe](INFORME_PARIDAD_DINAMICA.md#acceso-al-primer-residente-original-y-primera-comparación-parcial).
+
+## Fase dinámica 01 — ANDÉN, matriz de observaciones reales
+
+Ver `INFORME_PARIDAD_DINAMICA.md` y `evidence/escenas/fase-anden-01/` para tiempos y lecturas. No se ha demostrado paridad del residente.
+
+| Estado / capa | Original real | Modular real | Comparación y estado |
+|---|---|---|---|
+| Entrada | `original-eventos/aparicion.jpg`, cinemática activa | encuentro real, sin frame equivalente validado de entrada | Pendiente secuencia equivalente. |
+| Reposo | `original/boss_00_anden/reposo-aparente.jpg`; lectura sin patrón, puede solaparse cinemática | `modular/anden/reposo.jpg`, chase sin patrón/flash | Parecido general no valida pose/timing. |
+| Preparación `fan` | E histórico, `original-E/boss_00_anden/preparacion.jpg` | `modular/anden/preparacion.jpg` | `alineacion/{original,modular}.png`, recortes uniformes 440×480 unidades; figura, halo y aviso visibles, no fotogramas sincronizados. Diferente color/cobertura aparente del anillo, origen aún sin demostrar. |
+| Emisión | `original-eventos/emision-burst.jpg` y `emision-spiral.jpg` con contadores | trazas de proyectiles y captura de preparación ANDÉN | No se tiene pareja de emisión `fan` sincronizada. |
+| Recuperación | `fase-ranged_recuperacion-candidata.jpg`, patrón fan ya vacío y 5 disparos | `exposedT` durante daño tras fan; sin foto ANDÉN de recuperación aislada | Candidata solo; exposedT no accesible en original. |
+| Daño / destello del jefe | HP baja 147→135,19; `dano-candidato.jpg` bajo cinemática, sin flash verificado | `modular/anden/dano.jpg`, hitFlash observado antes/después y figura clara | No existe pareja visual válida ni timing medible. La vida del jugador es otra magnitud. |
+| Cambio de fase | `fase-volley.jpg`, `fase-berserk.jpg`, fases confirmadas por API | trazas modulares, sin captura equivalente de ANDÉN | Berserk original tiene brillo rojo; la transición no está caracterizada por secuencia. Tinte de pantalla en volley sin causa atribuida. |
+| Derrota / partículas | `desaparicion_muerte-registro.jpg`, bossLog respalda derrota | `modular/anden/derrota.jpg`, efecto y mensaje | Fotogramas no sincronizados, no demuestran secuencia completa, caída o partículas equivalentes. |
+| Escenario / composición | suelo, muebles, marco y HUD del original | suelo y muebles de escena modular adaptada | Diferencias visibles incluso tras alinear jefe; no se ocultan mediante recorte ni se atribuyen automáticamente a la cámara. |
+
+La alineación separa conceptualmente cámara, figura, efectos y escenario, pero no extrae capas y no corrige diferencia alguna. No se abordó MAGNETA original porque esta matriz conserva estados críticos pendientes.

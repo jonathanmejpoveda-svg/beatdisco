@@ -53,3 +53,7 @@ Ninguna familia de residente o efecto se reclasifica por las cuatro nuevas derro
 ## Primera observación natural de ANDÉN
 
 El aviso `fan` original/modular presenta en ambos sprite de ataque, halo y líneas discontinuas: **Coincidencia visual limitada** a presencia/tipo, sin verificación de identidad de píxel, escala ni tiempo. HUD/escenario completos presentan **Diferencia importante** en las capturas. El resto de efectos, estados y nueve residentes siguen **No comparable todavía**; los recursos no integrados 468–476 y 480–484 mantienen **No recuperado** funcional. Datos y ventanas temporales en [informe dinámico](INFORME_PARIDAD_DINAMICA.md#acceso-al-primer-residente-original-y-primera-comparación-parcial).
+
+### Observación dinámica de ANDÉN — fase 01
+
+El par natural de aviso normalizado en `evidence/escenas/fase-anden-01/alineacion/` muestra figura de la misma familia y el recurso central de pista en ambos motores. No demuestra igualdad de anclajes, composición, animación, halo ni escala intrínseca del recurso: cámara y posición fueron normalizadas sin deformación, pero los fotogramas son asíncronos y el escenario permanece detrás. Se observan distintos muebles y tratamiento aparente del anillo. No se sustituye ningún recurso ni se afirma paridad; ver tabla de estados y pendientes en `MATRIZ_PARIDAD_VISUAL.md`.
