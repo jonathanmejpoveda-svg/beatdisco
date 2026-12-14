@@ -71,6 +71,11 @@ for(const [id,index] of [['decor_neon_rug',558],['decor_neon_painting',559],['de
  if(id!=='decor_potted_palm'&&!lookupSource.includes(`"${id}":window.__DD_IMAGES_R1[${index}]`))throw Error(`Decoración ausente: ${id}`);
  const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:`dd-engine-v88: DDM_V5_ASSET_DATA.${id}`,availability:'embedded-image',sha256};
 }
+// V5 resources used by original CINE and floorDropAnim2.drawLiftShaft.
+for(const [id,index] of [['descent_abyssal_lift_pad',577],['cine_pa_horn_speaker',629],['hub_bouncer_npc',630]]){
+ if(!lookupSource.includes(`"${id}":window.__DD_IMAGES_R1[${index}]`))throw Error(`Referencia cinematográfica ausente: ${id}`);
+ const {type,bytes,sha256}=decode(images.get(index)),path=`assets/extracted/${id}.${type}`;writeFileSync(resolve(root,path),bytes);manifest.assets[id]={path,index,sourceReference:`dd-engine-v88: DDM_V5_ASSET_DATA.${id}`,availability:'embedded-image',sha256};
+}
 // dd-ui-24 __DDM_GET_V5 maps the source stage pit to image 619.
 {
  const id='stage_abyssal_pit_trap',index=619;

@@ -63,3 +63,28 @@ y `hub.invasion` completas en el modular, por lo que sus disparadores no se han
 fingido. También faltan otros `Cs` originales asociados a armas, generadores,
 minijefes, eventos especiales y la ruta secreta. El `Ts` (hit-stop) aún no está
 integrado con el decaimiento de cámara: no se afirma paridad temporal.
+
+## Recuperación parcial posterior (sin integración)
+
+Los módulos `source-cine-original.js`, `source-cine-tick-original.js`,
+`source-cine-drawing-original.js`, `source-floor-methods-original.js`,
+`source-floor-audio-original.js` y `source-safe-point-original.js` contienen
+los cuerpos originales extraídos con `tools/recover-cinematic-original.mjs`.
+Incluyen los doce planos, sus helpers de dibujo, tick, `beginPlunge`,
+`drawLiftShaft`, sonido y `ic`/colisiones. Exigen dependencias explícitas y no
+están conectados al bucle ni al renderizador modular. Los recursos V5 del pad,
+altavoz y portero se añadieron a la extracción de assets.
+
+Las pruebas `tests/cinematic-original-recovery.test.js` ejecutan los doce planos
+por separado y, después, el tick secuencial, pausa por documento oculto, salto,
+sonido, colisión y comienzo de descenso **con dobles**, no en el juego. No
+verifican fotogramas reales, interrupción con restauración de controles ni
+punto de llegada del hub real. No son validación de paridad ni de la secuencia
+jugable. Faltan la conexión real de `cineCanPlay`, `cinePlay`, `cineFinish`,
+`NARR_onRunStart`, subtítulos, señales de música y guardado, cámara/jugador,
+atlas y escenas a las APIs modulares; también el `update` y los demás métodos
+`floorDropAnim2` de caída y dibujo, sus callbacks y el traslado de sus sólidos y
+polígono de fuente a `Rs`/`tc`. `beginSkyfall` en el código fuente llama a la
+llegada ya portada, pero aún debe comprobarse la continuidad de estado real.
+Hasta completar esa integración no ejecutar la regresión completa de campaña ni
+tratar esta extracción como cinematográfica terminada.

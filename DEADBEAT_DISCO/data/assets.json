@@ -1084,6 +1084,27 @@
       "availability": "embedded-image",
       "sha256": "2b43e1279ddb8c51389ad362e957eb56b226dfda2295828e335eba83b5ec45bd"
     },
+    "descent_abyssal_lift_pad": {
+      "path": "assets/extracted/descent_abyssal_lift_pad.webp",
+      "index": 577,
+      "sourceReference": "dd-engine-v88: DDM_V5_ASSET_DATA.descent_abyssal_lift_pad",
+      "availability": "embedded-image",
+      "sha256": "55c50861b32a0ca94c28f0b260d028af3f8a6ba7dc065b7f05eea8bec61b5bb3"
+    },
+    "cine_pa_horn_speaker": {
+      "path": "assets/extracted/cine_pa_horn_speaker.webp",
+      "index": 629,
+      "sourceReference": "dd-engine-v88: DDM_V5_ASSET_DATA.cine_pa_horn_speaker",
+      "availability": "embedded-image",
+      "sha256": "abecd1df44ab38a5ad80d1618b73e6954d6f7327855a810b30f2a6b1bb8e3a4a"
+    },
+    "hub_bouncer_npc": {
+      "path": "assets/extracted/hub_bouncer_npc.webp",
+      "index": 630,
+      "sourceReference": "dd-engine-v88: DDM_V5_ASSET_DATA.hub_bouncer_npc",
+      "availability": "embedded-image",
+      "sha256": "c222cc68aae4c37156921b3d62bffcccba70065859320009a6b020b65834b15a"
+    },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",
       "index": 619,
