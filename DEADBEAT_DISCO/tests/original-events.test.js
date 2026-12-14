@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {detectBossEvents} from '../tools/original-observer.mjs';
+const sample=(hp=100,phase='chase',id='',warn=0,shots=0)=>({snap:{boss:{hp}},bossState:{phase},pattern:{id,warn,shots},stats:{bossLog:[]}});
+test('boss phase comes from telemetry rather than the player or HUD',()=>{const a=sample(),b=sample(90,'volley');const e=detectBossEvents(a,b);assert.ok(e.some(x=>x.label==='fase-volley'));assert.ok(e.some(x=>x.label==='dano-candidato'));assert.ok(!e.some(x=>x.label==='muerte-registro'))});
+test('recovery is only a candidate following an executed pattern',()=>{assert.ok(detectBossEvents(sample(100,'chase','fan',0,5),sample()).some(x=>x.label==='recuperacion-candidata'));assert.ok(!detectBossEvents(sample(100,'chase','fan',.4,0),sample()).some(x=>x.label==='recuperacion-candidata'))});
+test('disappearance and boss log are distinguished',()=>{const a=sample(),b={snap:{boss:null},stats:{bossLog:[]}},c={snap:{boss:null},stats:{bossLog:[{}]}};assert.deepEqual(detectBossEvents(a,b).map(x=>x.label),['desaparicion']);assert.deepEqual(detectBossEvents(b,c).map(x=>x.label),['muerte-registro'])});
