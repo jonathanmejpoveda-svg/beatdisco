@@ -38,7 +38,7 @@ export function detectBossEvents(previous,current){
  if(a&&b&&phaseA&&phaseB&&phaseA!==phaseB)events.push({label:'fase-'+phaseB,criterion:`fase ${phaseA} → ${phaseB} en DMO.telemetry`,confidence:'alta-evento'});
  if(a&&b&&previous?.pattern?.id&&previous.pattern.warn<=0&&!current.pattern?.id)events.push({label:'recuperacion-candidata',criterion:'patrón ejecutado → patrón vacío; exposedT no expuesto',confidence:'baja-visual'});
  if(a&&b&&b.hp<a.hp)events.push({label:'dano-candidato',criterion:'HP del residente disminuyó; no prueba destello visible',confidence:'alta-dano-baja-visual'});
- if(a&&b&&current.pattern?.id&&current.pattern.warn<=0&&(current.pattern.shots||0)>(previous?.pattern?.shots||0))events.push({label:'emision-'+current.pattern.id,criterion:'aumento de disparos del patrón del residente',confidence:'alta-evento'});
+ if(a&&b&&current.pattern?.id&&current.pattern.id===previous?.pattern?.id&&current.pattern.index===previous.pattern.index&&current.pattern.warn<=0&&(current.pattern.shots||0)>(previous.pattern.shots||0))events.push({label:'emision-'+current.pattern.id,criterion:'aumento de disparos del patrón del residente',confidence:'alta-evento'});
  if(a&&!b)events.push({label:'desaparicion',criterion:'jefe presente → ausente; no prueba muerte',confidence:'baja-muerte'});
  const oldCount=previous?.stats?.bossLog?.length||0,newCount=current?.stats?.bossLog?.length||0;if(newCount>oldCount)events.push({label:'muerte-registro',criterion:'bossLog ganó un registro',confidence:'alta-evento-baja-visual'});
  return events;
