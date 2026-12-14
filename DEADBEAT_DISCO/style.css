@@ -44,3 +44,13 @@ body.scene-active .touch button{pointer-events:auto}
  .main-menu .subtitle{text-align:left;max-width:240px;font-size:12px;letter-spacing:.16em}.main-menu .subtitle span{font-size:13px}
  .main-menu .menu-buttons{margin-top:1.2vh}.main-menu .menu-buttons button{font-size:23px;min-height:clamp(42px,6vh,50px)}
 }
+
+/* Art direction · phase 01: retain the supplied backdrop and logo. These
+   interface tokens are intentionally limited to menus, not gameplay assets. */
+:root{--dd-ink:#100916;--dd-paper:#f8edf1;--dd-pink:#f472b6;--dd-cyan:#67e8f9;--dd-gold:#facc15}
+.main-menu .menu-buttons button:not(:disabled):focus-visible{outline:3px solid var(--dd-cyan);outline-offset:3px;clip-path:none;box-shadow:inset 5px 0 var(--dd-cyan)}
+.main-menu .menu-buttons button:disabled{color:#ead8e3;opacity:.62}
+.overlay button:focus-visible,.overlay a:focus-visible,.overlay input:focus-visible,.overlay select:focus-visible{outline:2px solid var(--dd-cyan);outline-offset:3px}
+.main-menu .menu-continue:not(:disabled):focus-visible,.audio-controls button:focus-visible{background:#343044;color:var(--dd-paper)}
+@media(max-height:600px){.main-menu{scroll-padding-block:12px 52px}.menu-footer{background:#100916e8;padding:5px 0}}
+@media(prefers-reduced-motion:reduce){.menu-logo{animation:none}}

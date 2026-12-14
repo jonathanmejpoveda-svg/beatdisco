@@ -88,3 +88,11 @@ polígono de fuente a `Rs`/`tc`. `beginSkyfall` en el código fuente llama a la
 llegada ya portada, pero aún debe comprobarse la continuidad de estado real.
 Hasta completar esa integración no ejecutar la regresión completa de campaña ni
 tratar esta extracción como cinematográfica terminada.
+
+## Integración parcial posterior
+
+El commit `c8a08c2` conecta `ic` al refugio y destino modular con adaptadores
+para su geometría y props (que no son necesariamente idénticos al original), y
+conecta los sonidos originales `stairArrival`/`arrival` y dibujo de suelo de la
+llegada modular. Se verificó esa llegada en navegador, no `CINE` ni
+`beginPlunge`; no se ha demostrado el punto final de la secuencia original.
