@@ -9,10 +9,10 @@
     "fonts": 3,
     "extracted": 654,
     "integrity": 654,
-    "loaded": 132,
-    "integrated": 100,
+    "loaded": 148,
+    "integrated": 116,
     "comparedPixels": 60,
-    "pendingIntegration": 554,
+    "pendingIntegration": 538,
     "duplicateHashGroups": 1
   },
   "duplicates": [
@@ -5405,11 +5405,18 @@
       ],
       "visiblePixels": 72424,
       "extractedPath": "assets/extracted/all/159.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "wall_panel_heavy_base"
+      ],
+      "modularPaths": [
+        "assets/extracted/wall_panel_heavy_base.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -10719,11 +10726,18 @@
       ],
       "visiblePixels": 64960,
       "extractedPath": "assets/extracted/all/332.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "wall_panel_vip_window"
+      ],
+      "modularPaths": [
+        "assets/extracted/wall_panel_vip_window.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -10845,11 +10859,18 @@
       ],
       "visiblePixels": 53587,
       "extractedPath": "assets/extracted/all/335.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "wall_gula_banquet"
+      ],
+      "modularPaths": [
+        "assets/extracted/wall_gula_banquet.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -10885,11 +10906,18 @@
       ],
       "visiblePixels": 58142,
       "extractedPath": "assets/extracted/all/336.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "wall_ice_glacier"
+      ],
+      "modularPaths": [
+        "assets/extracted/wall_ice_glacier.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -10925,11 +10953,18 @@
       ],
       "visiblePixels": 51952,
       "extractedPath": "assets/extracted/all/337.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "wall_wrath_furnace"
+      ],
+      "modularPaths": [
+        "assets/extracted/wall_wrath_furnace.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -10965,11 +11000,18 @@
       ],
       "visiblePixels": 77299,
       "extractedPath": "assets/extracted/all/338.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "wall_core_monolith"
+      ],
+      "modularPaths": [
+        "assets/extracted/wall_core_monolith.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20240,11 +20282,18 @@
       ],
       "visiblePixels": 315778,
       "extractedPath": "assets/extracted/all/565.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "avaricia_vault_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/avaricia_vault_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20697,11 +20746,18 @@
       ],
       "visiblePixels": 220613,
       "extractedPath": "assets/extracted/all/580.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "fraude_mirror_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/fraude_mirror_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20727,11 +20783,18 @@
       ],
       "visiblePixels": 200127,
       "extractedPath": "assets/extracted/all/581.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "gula_banquet_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/gula_banquet_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -20824,11 +20887,18 @@
       ],
       "visiblePixels": 232200,
       "extractedPath": "assets/extracted/all/584.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "herejia_altar_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/herejia_altar_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21478,11 +21548,18 @@
       ],
       "visiblePixels": 237284,
       "extractedPath": "assets/extracted/all/603.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "ira_furnace_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/ira_furnace_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21575,11 +21652,18 @@
       ],
       "visiblePixels": 242843,
       "extractedPath": "assets/extracted/all/606.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "limbo_gate_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/limbo_gate_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -21665,11 +21749,18 @@
       ],
       "visiblePixels": 262170,
       "extractedPath": "assets/extracted/all/609.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "nucleo_cathedral_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/nucleo_cathedral_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -22038,11 +22129,18 @@
       ],
       "visiblePixels": 216054,
       "extractedPath": "assets/extracted/all/621.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "traicion_abyss_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/traicion_abyss_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -22165,11 +22263,18 @@
       ],
       "visiblePixels": 233546,
       "extractedPath": "assets/extracted/all/625.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "violencia_biolab_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/violencia_biolab_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
@@ -22352,11 +22457,18 @@
       ],
       "visiblePixels": 171022,
       "extractedPath": "assets/extracted/all/631.webp",
-      "modularIds": [],
-      "modularPaths": [],
-      "loaded": false,
-      "integrated": false,
-      "usage": [],
+      "modularIds": [
+        "lujuria_boudoir_stage"
+      ],
+      "modularPaths": [
+        "assets/extracted/lujuria_boudoir_stage.webp"
+      ],
+      "loaded": true,
+      "integrated": true,
+      "usage": [
+        "src/source-stage24.js",
+        "src/renderer.js"
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,

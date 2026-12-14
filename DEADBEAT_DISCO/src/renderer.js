@@ -1,3 +1,6 @@
+import {adaptiveCameraZoom} from './camera.js';
+import {drawStageFloor,drawFloorJunction,drawStageWalls,drawNorthWallStage} from './source-stage24.js';
+import {defeatFlashOpacity} from './visual-effects.js';
 import {drawCircleFloor} from './circle-floor.js';
 import {paintSourceMaterial} from './source-material82.js';
 import {walkSprite} from './player-animation.js';
@@ -14,19 +17,14 @@ export function visible(item,camera,margin=140){return item.x>=camera.x-margin&&
 const atlasRects={crate:[492,119,60,38],barrel:[148,119,48,58],pillar:null,machine:[368,119,40,64],planter:[264,119,48,68],console:[412,119,40,60],enemy:[510,2,64,60]};
 export class Renderer {
  constructor(canvas,assets){this.canvas=canvas;this.ctx=canvas.getContext('2d');this.assets=assets}
- resize(camera,game){const rect=this.canvas.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);const w=Math.max(1,Math.round(rect.width*dpr)),h=Math.max(1,Math.round(rect.height*dpr));if(this.canvas.width!==w||this.canvas.height!==h){this.canvas.width=w;this.canvas.height=h}const width=game.location==='hub'?2100:1800,height=width*h/w;if(camera.width!==width||camera.height!==height){camera.x+=(camera.width-width)/2;camera.y+=(camera.height-height)/2;camera.width=width;camera.height=height}}
+ resize(camera,game){const rect=this.canvas.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);const w=Math.max(1,Math.round(rect.width*dpr)),h=Math.max(1,Math.round(rect.height*dpr));if(this.canvas.width!==w||this.canvas.height!==h){this.canvas.width=w;this.canvas.height=h}const zoom=camera.sourceMode?adaptiveCameraZoom(rect.width,rect.height,game.world.room,game.location==='hub'):null,width=zoom?rect.width/zoom:game.location==='hub'?2100:1800,height=width*h/w;if(camera.width!==width||camera.height!==height){camera.x+=(camera.width-width)/2;camera.y+=(camera.height-height)/2;camera.width=width;camera.height=height}}
  render(game){const {ctx,canvas,assets}=this;const room=game.world.room,camera=game.camera;this.resize(camera,game);camera.clamp(room);const sx=canvas.width/camera.width,sy=canvas.height/camera.height;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#090713';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.setTransform(sx,0,0,sy,-camera.x*sx,-camera.y*sy);ctx.imageSmoothingEnabled=false;
+  if(game.location!=='hub'){drawStageWalls(ctx,room,game.floor??0,assets);drawNorthWallStage(ctx,room,game.floor??0,assets)}
   ctx.save();ctx.beginPath();if(room.boundary){room.boundary.points.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath()}else ctx.rect(0,0,room.width,room.height);ctx.clip();
   const atlas=assets.get('atlas_pixel_v5');
-  // Procedural base recovered from the source; complete floor textures are layered
-  // over it as an approximation, not a literal copy of the source renderer.
   const floorIndex=game.floor??(room.config.floor==='floor_01_lust_dancefloor'?1:0);
-  const material=typeof document!=='undefined'?materialTile(floorIndex):null;
-  const tile=96;ctx.fillStyle='#241b2c';ctx.fillRect(0,0,room.width,room.height);
-  if(game.location==='hub')paintSourceMaterial(ctx,1,290,265,1920,1320);else for(let y=0;y<room.height;y+=tile)for(let x=0;x<room.width;x+=tile){if(x+tile<camera.x||x>camera.x+camera.width||y+tile<camera.y||y>camera.y+camera.height)continue;if(material)ctx.drawImage(material,x,y,tile,tile);else{ctx.fillStyle=(Math.floor(x/tile)+Math.floor(y/tile))%2?'#352436':'#241b2c';ctx.fillRect(x,y,tile,tile)}}
-  // The complete v24 floor textures can now be decoded after joining every chunk.
-  const originalFloor=assets.get(room.config.floor);if(originalFloor&&game.location!=='hub'){ctx.save();ctx.globalAlpha=.38;for(let y=0;y<room.height;y+=256)for(let x=0;x<room.width;x+=256)if(x+256>=camera.x&&x<=camera.x+camera.width&&y+256>=camera.y&&y<=camera.y+camera.height)ctx.drawImage(originalFloor,x,y,256,256);ctx.restore()}
-  ctx.fillStyle='rgba(10,4,20,.16)';ctx.fillRect(0,0,room.width,room.height);
+  if(game.location==='hub')paintSourceMaterial(ctx,1,290,265,1920,1320);else if(!drawStageFloor(ctx,room,floorIndex,assets)){const material=typeof document!=='undefined'?materialTile(floorIndex):null;ctx.fillStyle=material?ctx.createPattern(material,'repeat'):'#241b2c';ctx.fillRect(0,0,room.width,room.height)}
+  if(game.location!=='hub')drawFloorJunction(ctx,room,floorIndex);
   if(game.location!=='hub')drawCircleFloor(ctx,room,floorIndex,assets);
   if(room.boundary){ctx.lineWidth=32;ctx.strokeStyle='#120b18';ctx.beginPath();room.boundary.points.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();ctx.stroke();ctx.lineWidth=4;ctx.strokeStyle=room.config.accent;ctx.globalAlpha=.6;ctx.stroke();ctx.globalAlpha=1;
    for(const d of room.doors){ctx.strokeStyle=room.config.accent;ctx.shadowColor=room.config.accent;ctx.shadowBlur=18;ctx.lineWidth=12;ctx.beginPath();ctx.moveTo(d.wallX-d.tx*55,d.wallY-d.ty*55);ctx.lineTo(d.wallX+d.tx*55,d.wallY+d.ty*55);ctx.stroke();ctx.shadowBlur=0}
@@ -64,5 +62,6 @@ export class Renderer {
   ctx.restore();
   // Simplified full-graph map; this is not the source game's discovery UI.
   const graph=game.world.graph;if(graph?.nodes.length){ctx.setTransform(sx,0,0,sy,0,0);const x=camera.width-178,y=16,w=162,h=112,b=graph.bounds;ctx.fillStyle='rgba(8,6,16,.88)';ctx.fillRect(x,y,w,h);ctx.strokeStyle='#725066';ctx.lineWidth=1;ctx.strokeRect(x,y,w,h);const spanX=Math.max(1,b.maxX-b.minX),spanY=Math.max(1,b.maxY-b.minY),scale=Math.min((w-28)/spanX,(h-28)/spanY,30),centerX=(b.minX+b.maxX)/2,centerY=(b.minY+b.maxY)/2;const pt=n=>({x:x+w/2+(n.x-centerX)*scale,y:y+h/2+(n.y-centerY)*scale});const nodes=new Map(graph.nodes.map(n=>[n.key,n]));ctx.strokeStyle='#684b60';for(const n of graph.nodes){const a=pt(n);for(const l of n.links){const to=nodes.get(l.to);if(!to)continue;const q=pt(to);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(q.x,q.y);ctx.stroke()}}for(const n of graph.nodes){const p=pt(n);ctx.fillStyle=n.key===game.world.room.id?'#ffffff':n.kind==='boss'||n.kind==='core'?'#ff456c':n.kind==='shop'?'#f7d870':n.kind==='treasure'?'#b96aff':'#7e8298';ctx.fillRect(p.x-4,p.y-4,8,8)}}
+  const reduced=typeof window!=='undefined'&&window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;const flash=defeatFlashOpacity(game.visualEffects?.flashAge,reduced);if(flash>0){ctx.setTransform(1,0,0,1,0,0);ctx.save();ctx.globalAlpha=flash;ctx.fillStyle='#ef4444';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.restore()}
  }
 }

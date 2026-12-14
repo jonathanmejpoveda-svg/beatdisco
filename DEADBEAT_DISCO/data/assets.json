@@ -92,6 +92,48 @@
       "availability": "embedded-image",
       "sha256": "43fb782bd9aa7cd5996e9f3ec5ca08ca2980991cfcd0446c6bb9c3d00680b9d6"
     },
+    "wall_panel_heavy_base": {
+      "path": "assets/extracted/wall_panel_heavy_base.webp",
+      "index": 159,
+      "sourceReference": "window.__DD_PORTABLE_MAP[\"assets/walls/wall_panel_heavy_base.png\"]",
+      "availability": "embedded-image",
+      "sha256": "f5f48effdae4d6f604718db1e23c13fa75c948519f19b247dcb942bd3b48a72e"
+    },
+    "wall_panel_vip_window": {
+      "path": "assets/extracted/wall_panel_vip_window.webp",
+      "index": 332,
+      "sourceReference": "window.__DD_IMAGES_R1[332]",
+      "availability": "embedded-image",
+      "sha256": "28b12d88bf172d76a1d42143fb4bdad30c233abc39df2efe8749bdc99b20f84e"
+    },
+    "wall_gula_banquet": {
+      "path": "assets/extracted/wall_gula_banquet.webp",
+      "index": 335,
+      "sourceReference": "window.__DD_IMAGES_R1[335]",
+      "availability": "embedded-image",
+      "sha256": "a5e02bd599edf0b00532057ce3b3ad0faf343ffdbe7d32b5392213d805be9f2b"
+    },
+    "wall_ice_glacier": {
+      "path": "assets/extracted/wall_ice_glacier.webp",
+      "index": 336,
+      "sourceReference": "window.__DD_IMAGES_R1[336]",
+      "availability": "embedded-image",
+      "sha256": "70c92b7f3aa879a1b8bb494986c28031954aca08f24bc014b8356cba06479be8"
+    },
+    "wall_wrath_furnace": {
+      "path": "assets/extracted/wall_wrath_furnace.webp",
+      "index": 337,
+      "sourceReference": "window.__DD_IMAGES_R1[337]",
+      "availability": "embedded-image",
+      "sha256": "b5f67065f556a38c45c0511b03b69eb4e2832ef67831d155a0ba8a256f8d66b2"
+    },
+    "wall_core_monolith": {
+      "path": "assets/extracted/wall_core_monolith.webp",
+      "index": 338,
+      "sourceReference": "window.__DD_IMAGES_R1[338]",
+      "availability": "embedded-image",
+      "sha256": "0af87e61398b33a868a0d1a7c4a9b883a4d312a245df36833f0ab2e0b8dfcecb"
+    },
     "wall_pillar_obsidian": {
       "path": "assets/extracted/wall_pillar_obsidian.webp",
       "index": 333,
@@ -936,6 +978,76 @@
       "sourceReference": "dd-engine-v88: DDM_LUJURIA_ASSET_DATA.floor / LUJURIA_CROPS.floor",
       "availability": "embedded-image",
       "sha256": "35a9372ecfef22b28153cdf68f729b1aa40e97258edf484986f6e3ac75e2b014"
+    },
+    "limbo_gate_stage": {
+      "path": "assets/extracted/limbo_gate_stage.webp",
+      "index": 606,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.limbo_gate_stage",
+      "availability": "embedded-image",
+      "sha256": "42ec91257eeb3293c09b72fa70464559d2bb2e524934612b4e73f0c37666bd9e"
+    },
+    "lujuria_boudoir_stage": {
+      "path": "assets/extracted/lujuria_boudoir_stage.webp",
+      "index": 631,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.lujuria_boudoir_stage",
+      "availability": "embedded-image",
+      "sha256": "b8f519b15a6d4f0e13c5100a8ec60bc4606e22cbb730885ae8e9a7eedfa7d82d"
+    },
+    "gula_banquet_stage": {
+      "path": "assets/extracted/gula_banquet_stage.webp",
+      "index": 581,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.gula_banquet_stage",
+      "availability": "embedded-image",
+      "sha256": "2275dcddd4cdafa181a0f03d93a4182a7aa51cf38bf8031ddad9aca51c7d964b"
+    },
+    "avaricia_vault_stage": {
+      "path": "assets/extracted/avaricia_vault_stage.webp",
+      "index": 565,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.avaricia_vault_stage",
+      "availability": "embedded-image",
+      "sha256": "4550a054fe3d89693b0163e2746ff92be00280164ff5f46205c610a6fcb44135"
+    },
+    "ira_furnace_stage": {
+      "path": "assets/extracted/ira_furnace_stage.webp",
+      "index": 603,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.ira_furnace_stage",
+      "availability": "embedded-image",
+      "sha256": "fc367a0c70e59baeca16aff15c5d9e89d3fc09b72091d60e01d021b347a991b5"
+    },
+    "herejia_altar_stage": {
+      "path": "assets/extracted/herejia_altar_stage.webp",
+      "index": 584,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.herejia_altar_stage",
+      "availability": "embedded-image",
+      "sha256": "d631e9b448e3470083e8bd78c7c58acea8ae978204c36935ee06f65035883891"
+    },
+    "violencia_biolab_stage": {
+      "path": "assets/extracted/violencia_biolab_stage.webp",
+      "index": 625,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.violencia_biolab_stage",
+      "availability": "embedded-image",
+      "sha256": "81c966bbc7e83236c925023d95e1023e779a159838c7456890ed8d203ab80daf"
+    },
+    "fraude_mirror_stage": {
+      "path": "assets/extracted/fraude_mirror_stage.webp",
+      "index": 580,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.fraude_mirror_stage",
+      "availability": "embedded-image",
+      "sha256": "72fe42a8583f71643fd81096c991ebd69c2ed8bbf594215dc9d438c5df4408c8"
+    },
+    "traicion_abyss_stage": {
+      "path": "assets/extracted/traicion_abyss_stage.webp",
+      "index": 621,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.traicion_abyss_stage",
+      "availability": "embedded-image",
+      "sha256": "b0866ccee2b129f224241f31b2336fbafd707091c0908a04a38bf66988d9e25b"
+    },
+    "nucleo_cathedral_stage": {
+      "path": "assets/extracted/nucleo_cathedral_stage.webp",
+      "index": 609,
+      "sourceReference": "dd-engine-v88: CIRCLE_THEMES / drawCircleNorthWallStage.nucleo_cathedral_stage",
+      "availability": "embedded-image",
+      "sha256": "ec806d0be22f2b7279b86511cc0d05fba8301b99e22bb63396d9297963e8a7e8"
     },
     "stage_abyssal_pit_trap": {
       "path": "assets/extracted/stage_abyssal_pit_trap.webp",
