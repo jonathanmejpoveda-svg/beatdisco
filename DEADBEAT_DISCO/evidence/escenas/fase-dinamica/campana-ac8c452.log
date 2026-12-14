@@ -1,0 +1,34 @@
+[1280x800] menú y recursos cargados
+[1280x800] introducción saltada; HUB
+[1280x800] interacción real con DJ
+[1280x800] interacción real con barra
+[1280x800] descenso a campaña
+[1280x800] puerta r0 → r2
+[1280x800] anuncios espaciales: []
+[1280x800] ciclos por instancia (segundos de juego y reloj desde navegación): []
+[1280x800] observaciones de entidades en huecos activos (cuadros muestreados): {"activeFrames":0,"enemyInsideFrames":0,"friendlyProjectileInsideFrames":0,"hostileProjectileInsideFrames":0}
+[1280x800] contactos circulares de entidades con huecos (solo lectura): {"events":[],"counts":{}}
+[1280x800] sondeo real de huecos: resultado=observation-timeout, colisión=false, vida=3, derrota=false
+[1280x800] ciclos observados hasta ahora: []
+[1280x800] traza de director/huecos (solo lectura): [{"time":0,"floor":0,"room":"r0","intent":"BUILD","response":null,"result":null,"pending":false,"gaps":[]},{"time":12.07,"floor":0,"room":"r2","intent":"BUILD","response":null,"result":null,"pending":false,"gaps":[]},{"time":15,"floor":0,"room":"r2","intent":"BUILD","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":16.07,"floor":0,"room":"r2","intent":"CROWD","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":23.1,"floor":0,"room":"r2","intent":"PRESSURE","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":30.12,"floor":0,"room":"r2","intent":"BUILD","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":31.12,"floor":0,"room":"r2","intent":"BUILD","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":35.14,"floor":0,"room":"r2","intent":"BREATHER","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":39.14,"floor":0,"room":"r2","intent":"BREATHER","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":39.65,"floor":0,"room":"r2","intent":"TRAP","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":46.67,"floor":0,"room":"r2","intent":"PRESSURE","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":53.68,"floor":0,"room":"r2","intent":"TRAP","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":60.7,"floor":0,"room":"r2","intent":"BREATHER","response":"STAGE_BARRIER","result":null,"pending":false,"gaps":[]},{"time":61.7,"floor":0,"room":"r2","intent":"PRESSURE","response":"STANCE_PRESSURE","result":null,"pending":false,"gaps":[]},{"time":68.72,"floor":0,"room":"r2","intent":"FLANK","response":"STANCE_PRESSURE","result":null,"pending":false,"gaps":[]},{"time":75.73,"floor":0,"room":"r2","intent":"CROWD","response":"STANCE_PRESSURE","result":null,"pending":false,"gaps":[]},{"time":82.75,"floor":0,"room":"r2","intent":"BREATHER","response":"STANCE_PRESSURE","result":null,"pending":false,"gaps":[]},{"time":83.75,"floor":0,"room":"r2","intent":"INTERCEPT","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":89.77,"floor":0,"room":"r2","intent":"PRESSURE","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":96.78,"floor":0,"room":"r2","intent":"TEMPTATION","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":97.78,"floor":0,"room":"r2","intent":"TEMPTATION","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":102.82,"floor":0,"room":"r2","intent":"BREATHER","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":105.8,"floor":0,"room":"r2","intent":"BREATHER","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":107.33,"floor":0,"room":"r2","intent":"FLANK","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":114.35,"floor":0,"room":"r2","intent":"TRAP","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":121.38,"floor":0,"room":"r2","intent":"INTERCEPT","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":127.4,"floor":0,"room":"r2","intent":"BREATHER","response":"LASER_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":129.4,"floor":0,"room":"r2","intent":"BREATHER","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":131.93,"floor":0,"room":"r2","intent":"PRESSURE","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":138.95,"floor":0,"room":"r2","intent":"FLANK","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":145.96,"floor":0,"room":"r2","intent":"CROWD","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":153,"floor":0,"room":"r2","intent":"BREATHER","response":"SPAWN_LEAD","result":null,"pending":false,"gaps":[]},{"time":153.98,"floor":0,"room":"r2","intent":"INTERCEPT","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":160,"floor":0,"room":"r2","intent":"TRAP","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":167.01,"floor":0,"room":"r2","intent":"TEMPTATION","response":"STANCE_INTERCEPT","result":null,"pending":false,"gaps":[]},{"time":168.01,"floor":0,"room":"r2","intent":"PRESSURE","response":"STANCE_PRESSURE","result":null,"pending":false,"gaps":[]}]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Ciclo no completado: observation-timeout
++ actual - expected
+
++ 'observation-timeout'
+- 'complete'
+
+    at file:///home/user/beatdisco/DEADBEAT_DISCO/tools/playthrough.mjs:110:1010 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'observation-timeout',
+  expected: 'complete',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.3
+EXIT=1
