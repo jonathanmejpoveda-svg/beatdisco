@@ -1,0 +1,6 @@
+import {createSourceFloorWorldDrawing} from './source-floor-world-original.js';
+// Ue.main, Io.accent and CIRCLE_DROP_PROFILES.kind from dd-engine-v88.
+const colors=[['#9fb3c8','#cbd5e1','ticket'],['#f472b6','#fb7185','velvet'],['#f59e0b','#a3e635','ember'],['#eab308','#fde68a','coin'],['#ef4444','#fb923c','impact'],['#a855f7','#e879f9','cathedral'],['#dc2626','#ef4444','foundry'],['#22d3ee','#f472b6','mirror'],['#7dd3fc','#67e8f9','ice'],['#fde047','#fde047','core']];
+// Bridges the already-existing modular arrival to the source world drawing.
+// This is NOT the source plunge implementation or a complete floor animation.
+export function createArrivalDrawing(ctx){const settings={reduced:false},world=createSourceFloorWorldDrawing(ctx,settings);return (game,reduced)=>{const a=game.floorArrival;if(!a?.active)return;settings.reduced=!!reduced;world.setWorldTime(game.time);const floor=Math.max(0,Math.min(9,game.floor|0)),[main,accent,kind]=colors[floor],state={...world.methods,active:true,phase:a.phase,stage:a.stage,t:a.t,timeline:a.timeline,toFloor:floor,toHub:a.toHub,arrivalStartX:a.start.x,arrivalStartY:a.start.y,stairEndX:a.end.x,stairEndY:a.end.y,stairSteps:Math.max(4,Math.min(8,Math.round(a.length/12))),fromMain:main,toMain:a.toHub?'#67e8f9':main,toAccent:a.toHub?'#f472b6':accent,toProfile:{kind}};state.drawFloorWorldFX();state.drawAerialWorldFX()}}

@@ -1,3 +1,4 @@
+import {createSourceFloorAudio} from './source-floor-audio-original.js';
 import {CampaignMusic} from './campaign-music.js';
 import {createCoverMusic} from './cover-audio.js';
 // Tone parameters and event associations from wd/di/hi/pi in dd-engine-v88.
@@ -16,5 +17,6 @@ export class AudioManager{
  syncGame(game,active,dt){if(!this.enabled||this.paused||!this.context||!active){if(!active)this.stopMusic();return}if(!this.music)this.music=new CampaignMusic(this.context,this.gain);this.music.update(game,dt);for(const {event,detail} of this.pendingMusicEvents)this.music.cue(event,detail);this.pendingMusicEvents.length=0;this.music.start()}
  menu(){this.stopMusic();this.resume();if(this.enabled)this.cover.start()}
  startGame(){this.stopMusic();this.resume();if(this.enabled){this.cover.ui('start');this.cover.stop(.2)}}
+ playFloorDrop(stage,floor){if(!this.enabled||this.paused||!this.context)return false;const play=createSourceFloorAudio({context:this.context,sfx:this.sfxBus,mixer:{sfx:this.sfxBus,duck:(amount,duration)=>this.music?.duck(amount,duration)},muted:false});play(stage,floor);this.events++;return true}
  play(event,weapon){if(!this.enabled||this.paused||!this.context)return false;const args=event==='shot'?(SHOT_TONES[weapon]||SHOT_TONES.ballistic):event==='purchase'?[880,.1,'triangle',.07]:event==='hurt'?[110,.22,'square',.16]:null;const musicEvent=['bossIn','bossPhase','roomClear','floor'].includes(event);const tones=event==='bossPhase'&&weapon?.musicOnly?[]:(BOSS_TONES[event]||(args?[args]:musicEvent?[]:null));if(!tones)return false;try{for(const [freq,duration,type,level,delay=0] of tones){const now=this.context.currentTime+delay,osc=this.context.createOscillator(),gain=this.context.createGain();osc.type=type;osc.frequency.setValueAtTime(freq,now);gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(level,now+.01);gain.gain.exponentialRampToValueAtTime(.0001,now+duration);osc.connect(gain);gain.connect(this.sfxBus);osc.start(now);osc.stop(now+duration+.02)}if(event==='hurt')this.music?.duck(.3,.3);if(musicEvent){if(this.music)this.music.cue(event,weapon);else if(this.pendingMusicEvents.length<4)this.pendingMusicEvents.push({event,detail:weapon})}this.events++;return true}catch{return false}}
 }
