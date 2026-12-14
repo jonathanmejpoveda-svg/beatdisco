@@ -1,0 +1,23 @@
+// Natural original run, controls only. DMO/bridge are read-only observation;
+// never write game, progress, storage, health, coordinates or encounter state.
+import {chromium} from 'playwright-core';import {mkdirSync} from 'node:fs';
+const root=process.env.SMOKE_URL||'http://127.0.0.1:3000/',out=process.env.PROBE_DIR||'evidence/escenas/fase-dinamica/original';mkdirSync(out,{recursive:true});
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH,args:['--no-sandbox']});const page=await browser.newPage({viewport:{width:1280,height:800}}),errors=[];page.on('pageerror',e=>errors.push(e.message));let held=[],mouse=false,lastReport=0,lastBossCapture=0,captureCount=0;
+async function keys(next){for(const k of held)if(!next.includes(k))await page.keyboard.up(k);for(const k of next)if(!held.includes(k))await page.keyboard.down(k);held=next}
+async function shoot(on){if(on&&!mouse){await page.mouse.down();mouse=true}else if(!on&&mouse){await page.mouse.up();mouse=false}}
+const wait=ms=>page.waitForTimeout(ms);
+const observe=()=>page.evaluate(()=>({o:DMO.observe(),d:DMO.explore.state(),wave:DMO.explore77.state().wave,snap:window.__DD_BRIDGE.getSnapshot(),wall:performance.now()}));
+try{
+ await page.goto(new URL('legacy',root).href,{waitUntil:'domcontentloaded'});await wait(2000);await page.getByRole('button',{name:/JUGAR/}).click();await page.getByRole('button',{name:'ENTRAR AL REFUGIO',exact:true}).click();await wait(1000);await page.getByRole('button',{name:'DESCENDER',exact:true}).click();await page.getByRole('button',{name:/INICIAR DESCENSO/}).click();await wait(800);await page.keyboard.press('Space');await wait(7000);
+ let visited=new Set(),previousRoom='',deadline=Date.now()+Number(process.env.PROBE_MS||300000),changedRoomAt=0;
+ while(Date.now()<deadline){const {o,d,wave,snap,wall}=await observe(),me=o.me;if(d.key!==previousRoom){console.log('sala',JSON.stringify({wall,key:d.key,wave,me,doors:d.doors}));previousRoom=d.key;visited.add(d.key);changedRoomAt=Date.now()}
+  if(Date.now()-lastReport>5000){console.log('observación',JSON.stringify({wall,key:d.key,me,wave,boss:snap.boss,health:o.hud.lives,enemies:o.enemies.length}));lastReport=Date.now()}
+  if(o.hud.dying||snap.dead||!snap.running){console.log('interrupción: derrota o fin de partida',JSON.stringify({wall,key:d.key,wave,hud:o.hud,dead:snap.dead,running:snap.running}));await page.screenshot({path:`${out}/interrupcion.png`});break}
+  const boss=snap.boss;if(boss&&Date.now()-lastBossCapture>1000&&captureCount<20){const before={wall,boss,wave},file=`${out}/residente-${String(++captureCount).padStart(2,'0')}.png`;await page.screenshot({path:file});const after=await observe();console.log('captura jefe no sincronizada',JSON.stringify({file,before,after:{wall:after.wall,boss:after.snap.boss,wave:after.wave}}));lastBossCapture=Date.now()}
+  const enemies=o.enemies||[];if(enemies.length){const enemy=[...enemies].sort((a,b)=>Math.hypot(a.x-me.x,a.y-me.y)-Math.hypot(b.x-me.x,b.y-me.y))[0],v=o.view,sx=(enemy.x-v.left)/(v.right-v.left)*v.w,sy=(enemy.y-v.top)/(v.bottom-v.top)*v.h;if(sx>=0&&sx<v.w&&sy>=0&&sy<v.h){await page.mouse.move(sx,sy);await shoot(true)}else await shoot(false);
+   const vec=[[-1,0],[1,0],[0,-1],[0,1],[-1,-1],[-1,1],[1,-1],[1,1]],room=snap.roomRect;let best=null;for(const [dx,dy] of vec){const norm=Math.hypot(dx,dy),x=me.x+85*dx/norm,y=me.y+85*dy/norm;let score=0;for(const e of enemies){const dist=Math.hypot(x-e.x,y-e.y);if(dist<180)score-=(180-dist)*2}if(room){score-=Math.max(0,room.x+65-x)*4+Math.max(0,x-(room.x+room.w-65))*4+Math.max(0,room.y+65-y)*4+Math.max(0,y-(room.y+room.h-65))*4}const dist=Math.hypot(x-enemy.x,y-enemy.y);score-=Math.abs(dist-320)*.12;score+=(dx*(me.y-enemy.y)-dy*(me.x-enemy.x))*.03;if(!best||score>best.score)best={dx,dy,score}}const k=[];if(best.dx)k.push(best.dx>0?'ArrowRight':'ArrowLeft');if(best.dy)k.push(best.dy>0?'ArrowDown':'ArrowUp');await keys(k);
+  }else{await shoot(false);if(wave.cleared&&!wave.combat&&Date.now()-changedRoomAt>1000){const doors=d.doors.filter(q=>q.open&&!q.lift&&!q.shop),door=doors.find(q=>!visited.has(q.to))||doors[0];if(door){const tx=door.x-door.normal.x*65,ty=door.y-door.normal.y*65,dx=tx-me.x,dy=ty-me.y,k=[];if(Math.abs(dx)>12)k.push(dx>0?'ArrowRight':'ArrowLeft');if(Math.abs(dy)>12)k.push(dy>0?'ArrowDown':'ArrowUp');await keys(k)}else await keys([])}else await keys([])}
+  await wait(180);
+ }
+ if(Date.now()>=deadline)console.log('interrupción: límite de observación agotado, no es éxito');if(errors.length)throw Error(errors.join('; '));console.log('resumen',JSON.stringify({visited:[...visited],bossCaptures:captureCount,errors}));
+}finally{await keys([]).catch(()=>{});await shoot(false).catch(()=>{});await browser.close()}
