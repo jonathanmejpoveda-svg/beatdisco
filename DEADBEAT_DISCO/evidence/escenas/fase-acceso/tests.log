@@ -1,0 +1,1877 @@
+
+> deadbeat-disco-reconstruction@0.1.0 pretest
+> npm run assets
+
+
+> deadbeat-disco-reconstruction@0.1.0 assets
+> node tools/extract-assets.js
+
+Extraídos 116/116 recursos identificados; 641 entradas indexadas disponibles.
+
+> deadbeat-disco-reconstruction@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: ANDÉN: estadísticas fuente, sin esbirros y escala de daño modular
+ok 1 - ANDÉN: estadísticas fuente, sin esbirros y escala de daño modular
+  ---
+  duration_ms: 13.975606
+  type: 'test'
+  ...
+# Subtest: ANDÉN actúa tras entrada, anuncia y dispara su abanico; escala velocidad
+ok 2 - ANDÉN actúa tras entrada, anuncia y dispara su abanico; escala velocidad
+  ---
+  duration_ms: 49.397047
+  type: 'test'
+  ...
+# Subtest: ANDÉN cambia de fase por umbral y la cámara conserva su estado
+ok 3 - ANDÉN cambia de fase por umbral y la cámara conserva su estado
+  ---
+  duration_ms: 32.090503
+  type: 'test'
+  ...
+# Subtest: proyectil hostil choca y el escudo absorbe el impacto
+ok 4 - proyectil hostil choca y el escudo absorbe el impacto
+  ---
+  duration_ms: 1.209427
+  type: 'test'
+  ...
+# Subtest: disparo respeta invulnerabilidad durante la entrada del residente
+ok 5 - disparo respeta invulnerabilidad durante la entrada del residente
+  ---
+  duration_ms: 8.411789
+  type: 'test'
+  ...
+# Subtest: guardado antiguo de ANDÉN conserva posición y proporción de vida al migrar
+ok 6 - guardado antiguo de ANDÉN conserva posición y proporción de vida al migrar
+  ---
+  duration_ms: 8.478663
+  type: 'test'
+  ...
+# Subtest: ANDÉN en berserk puede anunciar y emitir spiral aunque no figure en su secuencia normal
+ok 7 - ANDÉN en berserk puede anunciar y emitir spiral aunque no figure en su secuencia normal
+  ---
+  duration_ms: 37.610572
+  type: 'test'
+  ...
+# Subtest: ANDÉN aplaza aviso al superar umbral de proyectiles y limita cada emisión
+ok 8 - ANDÉN aplaza aviso al superar umbral de proyectiles y limita cada emisión
+  ---
+  duration_ms: 0.249181
+  type: 'test'
+  ...
+# Subtest: ANDÉN alterna fases con intervalos aleatorios de sr (simulación controlada)
+ok 9 - ANDÉN alterna fases con intervalos aleatorios de sr (simulación controlada)
+  ---
+  duration_ms: 0.570347
+  type: 'test'
+  ...
+# Subtest: ANDÉN recibe daño normal y multiplicador de exposición a través de proyectil modular (simulación controlada)
+ok 10 - ANDÉN recibe daño normal y multiplicador de exposición a través de proyectil modular (simulación controlada)
+  ---
+  duration_ms: 10.726793
+  type: 'test'
+  ...
+# Subtest: carga asocia rutas e informa errores; liberar permite cargar de nuevo
+ok 11 - carga asocia rutas e informa errores; liberar permite cargar de nuevo
+  ---
+  duration_ms: 1.187261
+  type: 'test'
+  ...
+# Subtest: liberación invalida cargas pendientes sin conservar recursos tardíos
+ok 12 - liberación invalida cargas pendientes sin conservar recursos tardíos
+  ---
+  duration_ms: 9.774556
+  type: 'test'
+  ...
+# Subtest: sintetizador de portada copiado literalmente de la fuente
+ok 13 - sintetizador de portada copiado literalmente de la fuente
+  ---
+  duration_ms: 1.096498
+  type: 'test'
+  ...
+# Subtest: audio usa tonos recuperados, respeta volumen y recibe disparo de campaña
+ok 14 - audio usa tonos recuperados, respeta volumen y recibe disparo de campaña
+  ---
+  duration_ms: 10.262138
+  type: 'test'
+  ...
+# Subtest: Ai y Mi reproducen las parejas originales con sus retardos
+ok 15 - Ai y Mi reproducen las parejas originales con sus retardos
+  ---
+  duration_ms: 0.421643
+  type: 'test'
+  ...
+# Subtest: anden: eventos de entrada y fase una sola vez (simulación controlada)
+ok 16 - anden: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 18.71407
+  type: 'test'
+  ...
+# Subtest: magneta: eventos de entrada y fase una sola vez (simulación controlada)
+ok 17 - magneta: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 10.408635
+  type: 'test'
+  ...
+# Subtest: bufe: eventos de entrada y fase una sola vez (simulación controlada)
+ok 18 - bufe: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 17.385323
+  type: 'test'
+  ...
+# Subtest: cajero: eventos de entrada y fase una sola vez (simulación controlada)
+ok 19 - cajero: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 2.687352
+  type: 'test'
+  ...
+# Subtest: pogo: eventos de entrada y fase una sola vez (simulación controlada)
+ok 20 - pogo: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 10.704813
+  type: 'test'
+  ...
+# Subtest: oficiante: eventos de entrada y fase una sola vez (simulación controlada)
+ok 21 - oficiante: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 17.395682
+  type: 'test'
+  ...
+# Subtest: matarife: eventos de entrada y fase una sola vez (simulación controlada)
+ok 22 - matarife: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 5.269866
+  type: 'test'
+  ...
+# Subtest: imitador: eventos de entrada y fase una sola vez (simulación controlada)
+ok 23 - imitador: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 5.047321
+  type: 'test'
+  ...
+# Subtest: traidor: eventos de entrada y fase una sola vez (simulación controlada)
+ok 24 - traidor: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 2.225343
+  type: 'test'
+  ...
+# Subtest: nucleo: eventos de entrada y fase una sola vez (simulación controlada)
+ok 25 - nucleo: eventos de entrada y fase una sola vez (simulación controlada)
+  ---
+  duration_ms: 1.283226
+  type: 'test'
+  ...
+# Subtest: pausa y reanuda el contexto sin reactivar audio silenciado
+ok 26 - pausa y reanuda el contexto sin reactivar audio silenciado
+  ---
+  duration_ms: 0.251714
+  type: 'test'
+  ...
+# Subtest: G2 y q2: tonos de activación y retirada de hueco
+ok 27 - G2 y q2: tonos de activación y retirada de hueco
+  ---
+  duration_ms: 0.258246
+  type: 'test'
+  ...
+# Subtest: NÚCLEO inicial conserva entrada hasta conectar audio, pero restaurar no la repite
+ok 28 - NÚCLEO inicial conserva entrada hasta conectar audio, pero restaurar no la repite
+  ---
+  duration_ms: 11.910429
+  type: 'test'
+  ...
+# Subtest: mezclador crea buses y limitador una vez y reutiliza el grafo al reactivar
+ok 29 - mezclador crea buses y limitador una vez y reutiliza el grafo al reactivar
+  ---
+  duration_ms: 0.201421
+  type: 'test'
+  ...
+# Subtest: fi: muerte reproduce las dos notas fuente en orden
+ok 30 - fi: muerte reproduce las dos notas fuente en orden
+  ---
+  duration_ms: 0.38167
+  type: 'test'
+  ...
+# Subtest: HUB, campaña y jefe comparten un secuenciador; volver a menú lo desconecta
+ok 31 - HUB, campaña y jefe comparten un secuenciador; volver a menú lo desconecta
+  ---
+  duration_ms: 0.645394
+  type: 'test'
+  ...
+# Subtest: fase final de núcleo emite xi pero no duplica el tono Mi
+ok 32 - fase final de núcleo emite xi pero no duplica el tono Mi
+  ---
+  duration_ms: 0.196151
+  type: 'test'
+  ...
+# Subtest: puntería con ratón transforma coordenadas de mundo y cámara sin alterar el estado
+ok 33 - puntería con ratón transforma coordenadas de mundo y cámara sin alterar el estado
+  ---
+  duration_ms: 5.247146
+  type: 'test'
+  ...
+# Subtest: puntería fuera de cámara se limita al área del lienzo
+ok 34 - puntería fuera de cámara se limita al área del lienzo
+  ---
+  duration_ms: 0.157808
+  type: 'test'
+  ...
+# Subtest: bot elige teclas para alejarse de enemigo próximo sin entrar en hueco activo
+ok 35 - bot elige teclas para alejarse de enemigo próximo sin entrar en hueco activo
+  ---
+  duration_ms: 2.902216
+  type: 'test'
+  ...
+# Subtest: anden: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 36 - anden: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 6.793605
+  type: 'test'
+  ...
+# Subtest: magneta: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 37 - magneta: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.198609
+  type: 'test'
+  ...
+# Subtest: bufe: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 38 - bufe: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.132051
+  type: 'test'
+  ...
+# Subtest: cajero: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 39 - cajero: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.086629
+  type: 'test'
+  ...
+# Subtest: pogo: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 40 - pogo: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.115428
+  type: 'test'
+  ...
+# Subtest: oficiante: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 41 - oficiante: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.073172
+  type: 'test'
+  ...
+# Subtest: matarife: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 42 - matarife: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.139069
+  type: 'test'
+  ...
+# Subtest: imitador: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 43 - imitador: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.110897
+  type: 'test'
+  ...
+# Subtest: traidor: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 44 - traidor: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.188599
+  type: 'test'
+  ...
+# Subtest: nucleo: recursos originales y compatibilidad de estado del wrapper (controlado)
+ok 45 - nucleo: recursos originales y compatibilidad de estado del wrapper (controlado)
+  ---
+  duration_ms: 0.222223
+  type: 'test'
+  ...
+# Subtest: dibujo del residente usa anclaje y restaura estado gráfico
+ok 46 - dibujo del residente usa anclaje y restaura estado gráfico
+  ---
+  duration_ms: 9.312717
+  type: 'test'
+  ...
+# Subtest: aros fuente de protección y vulnerabilidad se dibujan sin afectar el estado del residente
+ok 47 - aros fuente de protección y vulnerabilidad se dibujan sin afectar el estado del residente
+  ---
+  duration_ms: 0.640464
+  type: 'test'
+  ...
+# Subtest: pose procedural del original usa marcha solo al moverse y no anima congelado
+ok 48 - pose procedural del original usa marcha solo al moverse y no anima congelado
+  ---
+  duration_ms: 0.136999
+  type: 'test'
+  ...
+# Subtest: pose procedural de ataque y recuperación respeta selección de fotograma compatible
+ok 49 - pose procedural de ataque y recuperación respeta selección de fotograma compatible
+  ---
+  duration_ms: 0.095483
+  type: 'test'
+  ...
+# Subtest: corredor continuo detecta un obstáculo circular pequeño entre muestras
+ok 50 - corredor continuo detecta un obstáculo circular pequeño entre muestras
+  ---
+  duration_ms: 11.2239
+  type: 'test'
+  ...
+# Subtest: Eh considera zonas activas, no advertencias, y ancho adicional al final
+ok 51 - Eh considera zonas activas, no advertencias, y ancho adicional al final
+  ---
+  duration_ms: 18.561396
+  type: 'test'
+  ...
+# Subtest: ANDÉN: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 52 - ANDÉN: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.827819
+  type: 'test'
+  ...
+# Subtest: MAGNETA: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 53 - MAGNETA: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.389801
+  type: 'test'
+  ...
+# Subtest: BUFÉ: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 54 - BUFÉ: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.16769
+  type: 'test'
+  ...
+# Subtest: EL CAJERO: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 55 - EL CAJERO: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.131003
+  type: 'test'
+  ...
+# Subtest: EL POGO: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 56 - EL POGO: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.177158
+  type: 'test'
+  ...
+# Subtest: EL OFICIANTE: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 57 - EL OFICIANTE: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 3.00538
+  type: 'test'
+  ...
+# Subtest: EL MATARIFE: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 58 - EL MATARIFE: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.767648
+  type: 'test'
+  ...
+# Subtest: EL IMITADOR: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 59 - EL IMITADOR: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 3.388374
+  type: 'test'
+  ...
+# Subtest: EL TRAIDOR: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 60 - EL TRAIDOR: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.275241
+  type: 'test'
+  ...
+# Subtest: NÚCLEO FINAL: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+ok 61 - NÚCLEO FINAL: ring se aplaza si una zona bloquea el hueco tras el aviso (simulación controlada)
+  ---
+  duration_ms: 0.156306
+  type: 'test'
+  ...
+# Subtest: anillo ya avisado se aplaza si un hueco de escenario activo corta su corredor (controlado)
+ok 62 - anillo ya avisado se aplaza si un hueco de escenario activo corta su corredor (controlado)
+  ---
+  duration_ms: 0.754693
+  type: 'test'
+  ...
+# Subtest: ANDÉN: secuencia individual de patrones fuente (simulación controlada)
+ok 63 - ANDÉN: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 4.664582
+  type: 'test'
+  ...
+# Subtest: MAGNETA: secuencia individual de patrones fuente (simulación controlada)
+ok 64 - MAGNETA: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.237093
+  type: 'test'
+  ...
+# Subtest: BUFÉ: secuencia individual de patrones fuente (simulación controlada)
+ok 65 - BUFÉ: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 1.644913
+  type: 'test'
+  ...
+# Subtest: EL CAJERO: secuencia individual de patrones fuente (simulación controlada)
+ok 66 - EL CAJERO: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.154812
+  type: 'test'
+  ...
+# Subtest: EL POGO: secuencia individual de patrones fuente (simulación controlada)
+ok 67 - EL POGO: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.177994
+  type: 'test'
+  ...
+# Subtest: EL OFICIANTE: secuencia individual de patrones fuente (simulación controlada)
+ok 68 - EL OFICIANTE: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.175898
+  type: 'test'
+  ...
+# Subtest: EL MATARIFE: secuencia individual de patrones fuente (simulación controlada)
+ok 69 - EL MATARIFE: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.145728
+  type: 'test'
+  ...
+# Subtest: EL IMITADOR: secuencia individual de patrones fuente (simulación controlada)
+ok 70 - EL IMITADOR: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.08142
+  type: 'test'
+  ...
+# Subtest: EL TRAIDOR: secuencia individual de patrones fuente (simulación controlada)
+ok 71 - EL TRAIDOR: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.231557
+  type: 'test'
+  ...
+# Subtest: NÚCLEO FINAL: secuencia individual de patrones fuente (simulación controlada)
+ok 72 - NÚCLEO FINAL: secuencia individual de patrones fuente (simulación controlada)
+  ---
+  duration_ms: 0.250331
+  type: 'test'
+  ...
+# Subtest: fan: aviso, bloqueo de mira, cinco proyectiles y recuperación
+ok 73 - fan: aviso, bloqueo de mira, cinco proyectiles y recuperación
+  ---
+  duration_ms: 0.251023
+  type: 'test'
+  ...
+# Subtest: ring difiere si no hay corredor y cancela si se bloquea después del aviso
+ok 74 - ring difiere si no hay corredor y cancela si se bloquea después del aviso
+  ---
+  duration_ms: 0.124231
+  type: 'test'
+  ...
+# Subtest: aviso de barrido conserva abanico, línea punteada y pulso originales
+ok 75 - aviso de barrido conserva abanico, línea punteada y pulso originales
+  ---
+  duration_ms: 7.08404
+  type: 'test'
+  ...
+# Subtest: barrido activo usa dos trazos fuente con dirección y geometría compartidas
+ok 76 - barrido activo usa dos trazos fuente con dirección y geometría compartidas
+  ---
+  duration_ms: 0.303266
+  type: 'test'
+  ...
+# Subtest: sin barrido no dibuja ni modifica estado
+ok 77 - sin barrido no dibuja ni modifica estado
+  ---
+  duration_ms: 0.095799
+  type: 'test'
+  ...
+# Subtest: Ch: summon muestra dos avisos y progreso
+ok 78 - Ch: summon muestra dos avisos y progreso
+  ---
+  duration_ms: 0.736923
+  type: 'test'
+  ...
+# Subtest: Ch: corredor mantiene señal durante ejecución y marca extremo
+ok 79 - Ch: corredor mantiene señal durante ejecución y marca extremo
+  ---
+  duration_ms: 0.619165
+  type: 'test'
+  ...
+# Subtest: transiciones visuales siguen el wrapper final y no cambian al recibir daño
+ok 80 - transiciones visuales siguen el wrapper final y no cambian al recibir daño
+  ---
+  duration_ms: 0.966368
+  type: 'test'
+  ...
+# Subtest: los diez residentes mantienen el fallback original para recuperación y derrota
+ok 81 - los diez residentes mantienen el fallback original para recuperación y derrota
+  ---
+  duration_ms: 0.628088
+  type: 'test'
+  ...
+# Subtest: barra de vida original tiene borde, relleno proporcional y umbral de color
+ok 82 - barra de vida original tiene borde, relleno proporcional y umbral de color
+  ---
+  duration_ms: 2.059973
+  type: 'test'
+  ...
+# Subtest: hielo dibuja elipse con geometría fuente
+ok 83 - hielo dibuja elipse con geometría fuente
+  ---
+  duration_ms: 0.295289
+  type: 'test'
+  ...
+# Subtest: blit sin imagen decodificada respeta anclaje y restaura alfa
+ok 84 - blit sin imagen decodificada respeta anclaje y restaura alfa
+  ---
+  duration_ms: 0.275057
+  type: 'test'
+  ...
+# Subtest: residentes con arte propio no reciben una segunda barra de enemigo ordinario
+ok 85 - residentes con arte propio no reciben una segunda barra de enemigo ordinario
+  ---
+  duration_ms: 15.260091
+  type: 'test'
+  ...
+# Subtest: Bi, Fi, Qi y Ti se recuperan literalmente del HTML
+ok 86 - Bi, Fi, Qi y Ti se recuperan literalmente del HTML
+  ---
+  duration_ms: 879.574945
+  type: 'test'
+  ...
+# Subtest: programa música fuente por piso y estado; cambia al límite de compás
+ok 87 - programa música fuente por piso y estado; cambia al límite de compás
+  ---
+  duration_ms: 23.647505
+  type: 'test'
+  ...
+# Subtest: pausa y liberación limpian timer sin solapamientos ni reactivar instancia cerrada
+ok 88 - pausa y liberación limpian timer sin solapamientos ni reactivar instancia cerrada
+  ---
+  duration_ms: 0.68069
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de limbo sin error (simulación)
+ok 89 - Bi: secuenciación de limbo sin error (simulación)
+  ---
+  duration_ms: 9.849031
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de lujuria sin error (simulación)
+ok 90 - Bi: secuenciación de lujuria sin error (simulación)
+  ---
+  duration_ms: 16.495958
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de gula sin error (simulación)
+ok 91 - Bi: secuenciación de gula sin error (simulación)
+  ---
+  duration_ms: 6.6256
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de avaricia sin error (simulación)
+ok 92 - Bi: secuenciación de avaricia sin error (simulación)
+  ---
+  duration_ms: 8.86741
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de ira sin error (simulación)
+ok 93 - Bi: secuenciación de ira sin error (simulación)
+  ---
+  duration_ms: 10.254753
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de herejia sin error (simulación)
+ok 94 - Bi: secuenciación de herejia sin error (simulación)
+  ---
+  duration_ms: 2.060937
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de violencia sin error (simulación)
+ok 95 - Bi: secuenciación de violencia sin error (simulación)
+  ---
+  duration_ms: 2.042977
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de fraude sin error (simulación)
+ok 96 - Bi: secuenciación de fraude sin error (simulación)
+  ---
+  duration_ms: 3.885758
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de traicion sin error (simulación)
+ok 97 - Bi: secuenciación de traicion sin error (simulación)
+  ---
+  duration_ms: 0.632266
+  type: 'test'
+  ...
+# Subtest: Bi: secuenciación de nucleo sin error (simulación)
+ok 98 - Bi: secuenciación de nucleo sin error (simulación)
+  ---
+  duration_ms: 9.292374
+  type: 'test'
+  ...
+# Subtest: xi bossIn y bossPhase: sonido y ducking del bus musical
+ok 99 - xi bossIn y bossPhase: sonido y ducking del bus musical
+  ---
+  duration_ms: 11.032185
+  type: 'test'
+  ...
+# Subtest: inicio directo en núcleo usa su armonía antes del primer aviso
+ok 100 - inicio directo en núcleo usa su armonía antes del primer aviso
+  ---
+  duration_ms: 0.171755
+  type: 'test'
+  ...
+# Subtest: xi roomClear y floor generan voces una vez usando el tema de destino
+ok 101 - xi roomClear y floor generan voces una vez usando el tema de destino
+  ---
+  duration_ms: 0.486043
+  type: 'test'
+  ...
+# Subtest: catálogo recuperado y campos originales
+ok 102 - catálogo recuperado y campos originales
+  ---
+  duration_ms: 0.670867
+  type: 'test'
+  ...
+# Subtest: generador original determinista y auditable para múltiples semillas
+ok 103 - generador original determinista y auditable para múltiples semillas
+  ---
+  duration_ms: 396.346792
+  type: 'test'
+  ...
+# Subtest: 100 descriptores integrados y conexiones construibles por planta
+ok 104 - 100 descriptores integrados y conexiones construibles por planta
+  ---
+  duration_ms: 45.852199
+  type: 'test'
+  ...
+# Subtest: proyectil usa datos de arma, daña y abre sala al morir enemigo
+ok 105 - proyectil usa datos de arma, daña y abre sala al morir enemigo
+  ---
+  duration_ms: 13.900692
+  type: 'test'
+  ...
+# Subtest: persistencia en sala y avance de planta al completar residente
+ok 106 - persistencia en sala y avance de planta al completar residente
+  ---
+  duration_ms: 7.33833
+  type: 'test'
+  ...
+# Subtest: colisión de props circulares y bloqueo de salida con enemigos
+ok 107 - colisión de props circulares y bloqueo de salida con enemigos
+  ---
+  duration_ms: 13.634348
+  type: 'test'
+  ...
+# Subtest: guardado modular independiente: restauración y rechazo de datos inválidos
+ok 108 - guardado modular independiente: restauración y rechazo de datos inválidos
+  ---
+  duration_ms: 3.159462
+  type: 'test'
+  ...
+# Subtest: recorrido de progresión de las diez plantas (con derrotas simuladas)
+ok 109 - recorrido de progresión de las diez plantas (con derrotas simuladas)
+  ---
+  duration_ms: 29.180316
+  type: 'test'
+  ...
+# Subtest: la fuente corresponde al catálogo extraído
+ok 110 - la fuente corresponde al catálogo extraído
+  ---
+  duration_ms: 101.378788
+  type: 'test'
+  ...
+# Subtest: algoritmo de grafo conservado literalmente desde la build
+ok 111 - algoritmo de grafo conservado literalmente desde la build
+  ---
+  duration_ms: 262.438822
+  type: 'test'
+  ...
+# Subtest: contornos recuperados, anclajes y entradas válidos para varias semillas
+ok 112 - contornos recuperados, anclajes y entradas válidos para varias semillas
+  ---
+  duration_ms: 282.953015
+  type: 'test'
+  ...
+# Subtest: push-out de contornos cóncavos y convexos
+ok 113 - push-out de contornos cóncavos y convexos
+  ---
+  duration_ms: 148.138164
+  type: 'test'
+  ...
+# Subtest: contornos degenerados rechazados
+ok 114 - contornos degenerados rechazados
+  ---
+  duration_ms: 0.599862
+  type: 'test'
+  ...
+# Subtest: catálogos adicionales recuperados del HTML, sin declarar sus reglas integradas
+ok 115 - catálogos adicionales recuperados del HTML, sin declarar sus reglas integradas
+  ---
+  duration_ms: 1.060746
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 1: descriptores, enlaces y guardado
+ok 116 - integración estructural círculo 1: descriptores, enlaces y guardado
+  ---
+  duration_ms: 19.801447
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 2: descriptores, enlaces y guardado
+ok 117 - integración estructural círculo 2: descriptores, enlaces y guardado
+  ---
+  duration_ms: 22.021014
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 3: descriptores, enlaces y guardado
+ok 118 - integración estructural círculo 3: descriptores, enlaces y guardado
+  ---
+  duration_ms: 2.746539
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 4: descriptores, enlaces y guardado
+ok 119 - integración estructural círculo 4: descriptores, enlaces y guardado
+  ---
+  duration_ms: 12.815542
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 5: descriptores, enlaces y guardado
+ok 120 - integración estructural círculo 5: descriptores, enlaces y guardado
+  ---
+  duration_ms: 9.430927
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 6: descriptores, enlaces y guardado
+ok 121 - integración estructural círculo 6: descriptores, enlaces y guardado
+  ---
+  duration_ms: 22.162372
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 7: descriptores, enlaces y guardado
+ok 122 - integración estructural círculo 7: descriptores, enlaces y guardado
+  ---
+  duration_ms: 9.009521
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 8: descriptores, enlaces y guardado
+ok 123 - integración estructural círculo 8: descriptores, enlaces y guardado
+  ---
+  duration_ms: 8.398001
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 9: descriptores, enlaces y guardado
+ok 124 - integración estructural círculo 9: descriptores, enlaces y guardado
+  ---
+  duration_ms: 4.585839
+  type: 'test'
+  ...
+# Subtest: integración estructural círculo 10: descriptores, enlaces y guardado
+ok 125 - integración estructural círculo 10: descriptores, enlaces y guardado
+  ---
+  duration_ms: 0.817818
+  type: 'test'
+  ...
+# Subtest: drawCircleFloorComposition selecciona recursos por círculo y limita la escala al área transitable
+ok 126 - drawCircleFloorComposition selecciona recursos por círculo y limita la escala al área transitable
+  ---
+  duration_ms: 4.886597
+  type: 'test'
+  ...
+# Subtest: medallón no se dibuja si no hay imagen válida o la sala es demasiado pequeña
+ok 127 - medallón no se dibuja si no hay imagen válida o la sala es demasiado pequeña
+  ---
+  duration_ms: 0.469312
+  type: 'test'
+  ...
+# Subtest: nueve círculos seleccionan cada medallón propio y terciopelo solo en los casos portados (controlado)
+ok 128 - nueve círculos seleccionan cada medallón propio y terciopelo solo en los casos portados (controlado)
+  ---
+  duration_ms: 14.006614
+  type: 'test'
+  ...
+# Subtest: tamaño de núcleo y salas estrechas aplica máximos y umbrales de la fuente
+ok 129 - tamaño de núcleo y salas estrechas aplica máximos y umbrales de la fuente
+  ---
+  duration_ms: 0.203602
+  type: 'test'
+  ...
+# Subtest: Lujuria usa recorte y tinte propios, dimensiones específicas y terciopelo condicional (controlado)
+ok 130 - Lujuria usa recorte y tinte propios, dimensiones específicas y terciopelo condicional (controlado)
+  ---
+  duration_ms: 0.639936
+  type: 'test'
+  ...
+# Subtest: IRA rule waits for eligible combat and announces with original warning multiplier
+ok 131 - IRA rule waits for eligible combat and announces with original warning multiplier
+  ---
+  duration_ms: 0.642817
+  type: 'test'
+  ...
+# Subtest: IRA rule backs off with existing gaps and stops after seven failed placements
+ok 132 - IRA rule backs off with existing gaps and stops after seven failed placements
+  ---
+  duration_ms: 0.252468
+  type: 'test'
+  ...
+# Subtest: zona de residente mata a auxiliar antes de que ataque en el mismo fotograma
+ok 133 - zona de residente mata a auxiliar antes de que ataque en el mismo fotograma
+  ---
+  duration_ms: 27.896531
+  type: 'test'
+  ...
+# Subtest: zona elimina protección del último auxiliar antes de que el proyectil impacte al residente
+ok 134 - zona elimina protección del último auxiliar antes de que el proyectil impacte al residente
+  ---
+  duration_ms: 12.709284
+  type: 'test'
+  ...
+# Subtest: notificación de fase ve el estado ya cambiado y núcleo solicita solo señal musical
+ok 135 - notificación de fase ve el estado ya cambiado y núcleo solicita solo señal musical
+  ---
+  duration_ms: 3.321302
+  type: 'test'
+  ...
+# Subtest: dos huecos y decorado no pueden cerrar juntos un corredor que cada uno deja abierto
+ok 136 - dos huecos y decorado no pueden cerrar juntos un corredor que cada uno deja abierto
+  ---
+  duration_ms: 10.679551
+  type: 'test'
+  ...
+# Subtest: despeje normal emite xi una sola vez, distinto de la recompensa de jefe
+ok 137 - despeje normal emite xi una sola vez, distinto de la recompensa de jefe
+  ---
+  duration_ms: 4.160501
+  type: 'test'
+  ...
+# Subtest: descenso emite señal floor una vez y usa el círculo desbloqueado
+ok 138 - descenso emite señal floor una vez y usa el círculo desbloqueado
+  ---
+  duration_ms: 8.378028
+  type: 'test'
+  ...
+# Subtest: cambio de fase interrumpe ráfaga sin borrar proyectiles ya disparados
+ok 139 - cambio de fase interrumpe ráfaga sin borrar proyectiles ya disparados
+  ---
+  duration_ms: 10.146869
+  type: 'test'
+  ...
+# Subtest: anillo en ejecución se cancela al bloquearse corredor por hueco activo sin retirar balas previas
+ok 140 - anillo en ejecución se cancela al bloquearse corredor por hueco activo sin retirar balas previas
+  ---
+  duration_ms: 8.660619
+  type: 'test'
+  ...
+# Subtest: derrotar al residente cancela avisos de auxiliares sin aparición tardía
+ok 141 - derrotar al residente cancela avisos de auxiliares sin aparición tardía
+  ---
+  duration_ms: 3.951716
+  type: 'test'
+  ...
+# Subtest: cupos limitan grupos de más de cuatro; excepción de limpieza solo con uno a cuatro vivos
+ok 142 - cupos limitan grupos de más de cuatro; excepción de limpieza solo con uno a cuatro vivos
+  ---
+  duration_ms: 7.530628
+  type: 'test'
+  ...
+# Subtest: estrés controlado: cien transiciones rápidas limpian proyectiles, huecos y director sin duplicar pago
+ok 143 - estrés controlado: cien transiciones rápidas limpian proyectiles, huecos y director sin duplicar pago
+  ---
+  duration_ms: 7.793858
+  type: 'test'
+  ...
+# Subtest: estrés controlado: múltiples auxiliares abatidos por zona se contabilizan una vez
+ok 144 - estrés controlado: múltiples auxiliares abatidos por zona se contabilizan una vez
+  ---
+  duration_ms: 18.7934
+  type: 'test'
+  ...
+# Subtest: créditos de Ep y cámara: no se duplican al actualizar o restaurar
+ok 145 - créditos de Ep y cámara: no se duplican al actualizar o restaurar
+  ---
+  duration_ms: 31.371705
+  type: 'test'
+  ...
+# Subtest: Lp, Th, Qt y Os: presupuesto de ronda, plataforma y superficie (controlado)
+ok 146 - Lp, Th, Qt y Os: presupuesto de ronda, plataforma y superficie (controlado)
+  ---
+  duration_ms: 4.347728
+  type: 'test'
+  ...
+# Subtest: cu y transición exterior: ataque 1 s, zonas 1,25 s incluso en entrada (controlado)
+ok 147 - cu y transición exterior: ataque 1 s, zonas 1,25 s incluso en entrada (controlado)
+  ---
+  duration_ms: 1.031319
+  type: 'test'
+  ...
+# Subtest: el umbral de Th se deriva del presupuesto Lp por ronda
+ok 148 - el umbral de Th se deriva del presupuesto Lp por ronda
+  ---
+  duration_ms: 0.096201
+  type: 'test'
+  ...
+# Subtest: fórmulas de tipos base y elección estándar recuperadas
+ok 149 - fórmulas de tipos base y elección estándar recuperadas
+  ---
+  duration_ms: 16.713271
+  type: 'test'
+  ...
+# Subtest: sprinter prepara, fija dirección, embiste y se recupera
+ok 150 - sprinter prepara, fija dirección, embiste y se recupera
+  ---
+  duration_ms: 0.455883
+  type: 'test'
+  ...
+# Subtest: sprinter integrado en salas y persistido en guardado modular
+ok 151 - sprinter integrado en salas y persistido en guardado modular
+  ---
+  duration_ms: 64.216851
+  type: 'test'
+  ...
+# Subtest: tanque prepara, carga, cancela ante obstáculo y persiste en campaña
+ok 152 - tanque prepara, carga, cancela ante obstáculo y persiste en campaña
+  ---
+  duration_ms: 10.80656
+  type: 'test'
+  ...
+# Subtest: dancer: finta lateral temporal y persistencia de estado (adaptación)
+ok 153 - dancer: finta lateral temporal y persistencia de estado (adaptación)
+  ---
+  duration_ms: 0.324014
+  type: 'test'
+  ...
+# Subtest: speaker: kite, aviso, tres proyectiles y recuperación; cancelación por obstáculo
+ok 154 - speaker: kite, aviso, tres proyectiles y recuperación; cancelación por obstáculo
+  ---
+  duration_ms: 0.62086
+  type: 'test'
+  ...
+# Subtest: dancer y speaker aparecen en la campaña y sobreviven al guardado
+ok 155 - dancer y speaker aparecen en la campaña y sobreviven al guardado
+  ---
+  duration_ms: 53.960175
+  type: 'test'
+  ...
+# Subtest: tanque reduce daño frontal durante preparación o carga, no por la espalda
+ok 156 - tanque reduce daño frontal durante preparación o carga, no por la espalda
+  ---
+  duration_ms: 0.265679
+  type: 'test'
+  ...
+# Subtest: speaker anticipa movimiento con Ud y fija la mira durante los últimos .24 segundos
+ok 157 - speaker anticipa movimiento con Ud y fija la mira durante los últimos .24 segundos
+  ---
+  duration_ms: 0.564719
+  type: 'test'
+  ...
+# Subtest: speaker aplaza al llegar al presupuesto y cancela preparación con línea bloqueada
+ok 158 - speaker aplaza al llegar al presupuesto y cancela preparación con línea bloqueada
+  ---
+  duration_ms: 0.382824
+  type: 'test'
+  ...
+# Subtest: speaker respeta el límite de proyectiles existente por disparo
+ok 159 - speaker respeta el límite de proyectiles existente por disparo
+  ---
+  duration_ms: 0.317385
+  type: 'test'
+  ...
+# Subtest: perseguidor elige desvío alrededor de un obstáculo
+ok 160 - perseguidor elige desvío alrededor de un obstáculo
+  ---
+  duration_ms: 19.010322
+  type: 'test'
+  ...
+# Subtest: camino directo no introduce desvío y limpia el waypoint
+ok 161 - camino directo no introduce desvío y limpia el waypoint
+  ---
+  duration_ms: 0.377359
+  type: 'test'
+  ...
+# Subtest: qd: el perseguidor entra y sale de hueco activo; el hueco no es sólido (controlado)
+ok 162 - qd: el perseguidor entra y sale de hueco activo; el hueco no es sólido (controlado)
+  ---
+  duration_ms: 0.450619
+  type: 'test'
+  ...
+# Subtest: qd: barrido detecta poste fino entre muestras aunque esté sobre hueco (controlado)
+ok 163 - qd: barrido detecta poste fino entre muestras aunque esté sobre hueco (controlado)
+  ---
+  duration_ms: 4.284919
+  type: 'test'
+  ...
+# Subtest: qd: selector detecta obstáculo menor que el paso del antiguo muestreo (controlado)
+ok 164 - qd: selector detecta obstáculo menor que el paso del antiguo muestreo (controlado)
+  ---
+  duration_ms: 0.564217
+  type: 'test'
+  ...
+# Subtest: vectores y segmento
+ok 165 - vectores y segmento
+  ---
+  duration_ms: 1.450229
+  type: 'test'
+  ...
+# Subtest: polígono interior y exterior
+ok 166 - polígono interior y exterior
+  ---
+  duration_ms: 4.170786
+  type: 'test'
+  ...
+# Subtest: círculos y push-out
+ok 167 - círculos y push-out
+  ---
+  duration_ms: 0.266349
+  type: 'test'
+  ...
+# Subtest: círculo contra rectángulo, exterior e interior
+ok 168 - círculo contra rectángulo, exterior e interior
+  ---
+  duration_ms: 0.191602
+  type: 'test'
+  ...
+# Subtest: rectángulo orientado y cápsula
+ok 169 - rectángulo orientado y cápsula
+  ---
+  duration_ms: 0.227624
+  type: 'test'
+  ...
+# Subtest: hash espacial devuelve candidatos sin duplicados
+ok 170 - hash espacial devuelve candidatos sin duplicados
+  ---
+  duration_ms: 0.338916
+  type: 'test'
+  ...
+# Subtest: construye salas y valida enlaces recíprocos
+ok 171 - construye salas y valida enlaces recíprocos
+  ---
+  duration_ms: 1.183976
+  type: 'test'
+  ...
+# Subtest: pared bloquea y umbral permite paso
+ok 172 - pared bloquea y umbral permite paso
+  ---
+  duration_ms: 0.545608
+  type: 'test'
+  ...
+# Subtest: puertas solapadas se rechazan
+ok 173 - puertas solapadas se rechazan
+  ---
+  duration_ms: 0.440131
+  type: 'test'
+  ...
+# Subtest: bucle de juego integra movimiento, colisiones y transición
+ok 174 - bucle de juego integra movimiento, colisiones y transición
+  ---
+  duration_ms: 1.328221
+  type: 'test'
+  ...
+# Subtest: cámara respeta límites y deadzone
+ok 175 - cámara respeta límites y deadzone
+  ---
+  duration_ms: 0.260227
+  type: 'test'
+  ...
+# Subtest: Y-sort estable y culling
+ok 176 - Y-sort estable y culling
+  ---
+  duration_ms: 0.216121
+  type: 'test'
+  ...
+# Subtest: renderizador recorre capas sin imágenes (mock, no visual)
+ok 177 - renderizador recorre capas sin imágenes (mock, no visual)
+  ---
+  duration_ms: 15.642146
+  type: 'test'
+  ...
+# Subtest: composición de plantillas y errores de referencia
+ok 178 - composición de plantillas y errores de referencia
+  ---
+  duration_ms: 0.14456
+  type: 'test'
+  ...
+# Subtest: flujo menú, partida, pausa, reanudación y retorno
+ok 179 - flujo menú, partida, pausa, reanudación y retorno
+  ---
+  duration_ms: 4.602238
+  type: 'test'
+  ...
+# Subtest: Base64 fragmentado se recupera completo y coincide con la fuente
+ok 180 - Base64 fragmentado se recupera completo y coincide con la fuente
+  ---
+  duration_ms: 265.51706
+  type: 'test'
+  ...
+# Subtest: extracción total conserva índices, alias fragmentados y fuentes
+ok 181 - extracción total conserva índices, alias fragmentados y fuentes
+  ---
+  duration_ms: 4343.802505
+  type: 'test'
+  ...
+# Subtest: catálogo de residentes conserva datos recuperados
+ok 182 - catálogo de residentes conserva datos recuperados
+  ---
+  duration_ms: 1.657599
+  type: 'test'
+  ...
+# Subtest: el observador registra cada transición de un mismo hueco y los tiempos separados
+ok 183 - el observador registra cada transición de un mismo hueco y los tiempos separados
+  ---
+  duration_ms: 1.333148
+  type: 'test'
+  ...
+# Subtest: muerte y salida de sala interrumpen, nunca completan un ciclo
+ok 184 - muerte y salida de sala interrumpen, nunca completan un ciclo
+  ---
+  duration_ms: 0.334706
+  type: 'test'
+  ...
+# Subtest: ciclos parciales no se fusionan y retirada no observada no es éxito
+ok 185 - ciclos parciales no se fusionan y retirada no observada no es éxito
+  ---
+  duration_ms: 4.961834
+  type: 'test'
+  ...
+# Subtest: transiciones regresivas se clasifican como anomalía y no como ciclo completo
+ok 186 - transiciones regresivas se clasifican como anomalía y no como ciclo completo
+  ---
+  duration_ms: 6.891417
+  type: 'test'
+  ...
+# Subtest: anuncio y aparición se vinculan por objeto sin mutar la partida
+ok 187 - anuncio y aparición se vinculan por objeto sin mutar la partida
+  ---
+  duration_ms: 0.302397
+  type: 'test'
+  ...
+# Subtest: registra entrada posterior al área solo tras retirada completa y sin otro hueco activo
+ok 188 - registra entrada posterior al área solo tras retirada completa y sin otro hueco activo
+  ---
+  duration_ms: 0.305411
+  type: 'test'
+  ...
+# Subtest: hub has source stations, sorted anchors and functional collision footprints
+ok 189 - hub has source stations, sorted anchors and functional collision footprints
+  ---
+  duration_ms: 2.878854
+  type: 'test'
+  ...
+# Subtest: every hub scene sprite resolves to its original index and extracted file
+ok 190 - every hub scene sprite resolves to its original index and extracted file
+  ---
+  duration_ms: 4.418767
+  type: 'test'
+  ...
+# Subtest: menu font is extracted byte-for-byte from original Barlow declaration
+ok 191 - menu font is extracted byte-for-byte from original Barlow declaration
+  ---
+  duration_ms: 147.600465
+  type: 'test'
+  ...
+# Subtest: hub zoom fits the room and preserves camera center across location transitions
+ok 192 - hub zoom fits the room and preserves camera center across location transitions
+  ---
+  duration_ms: 1.122943
+  type: 'test'
+  ...
+# Subtest: HUB: octágono, posiciones de estaciones y salida
+ok 193 - HUB: octágono, posiciones de estaciones y salida
+  ---
+  duration_ms: 25.906305
+  type: 'test'
+  ...
+# Subtest: HUB: regreso después de residente y reanudación de la planta abierta
+ok 194 - HUB: regreso después de residente y reanudación de la planta abierta
+  ---
+  duration_ms: 20.810338
+  type: 'test'
+  ...
+# Subtest: fragmentos concatenados en orden conservan los bytes de las 641 referencias
+ok 195 - fragmentos concatenados en orden conservan los bytes de las 641 referencias
+  ---
+  duration_ms: 473.934891
+  type: 'test'
+  ...
+# Subtest: se rechazan índices ausentes y duplicados y sintaxis de fragmentos incorrecta
+ok 196 - se rechazan índices ausentes y duplicados y sintaxis de fragmentos incorrecta
+  ---
+  duration_ms: 0.623194
+  type: 'test'
+  ...
+# Subtest: detecta corrupción interna PNG, truncado WebP, imágenes vacías y formatos falsos
+ok 197 - detecta corrupción interna PNG, truncado WebP, imágenes vacías y formatos falsos
+  ---
+  duration_ms: 125.143748
+  type: 'test'
+  ...
+# Subtest: oráculo independiente JavaScript evalúa los 641 .join del HTML sin perder fragmentos
+ok 198 - oráculo independiente JavaScript evalúa los 641 .join del HTML sin perder fragmentos
+  ---
+  duration_ms: 702.794104
+  type: 'test'
+  ...
+# Subtest: omitir un fragmento intermedio real no supera las comprobaciones de integridad
+ok 199 - omitir un fragmento intermedio real no supera las comprobaciones de integridad
+  ---
+  duration_ms: 3.143766
+  type: 'test'
+  ...
+# Subtest: apertura original solo adapta activación y volumen del audio
+ok 200 - apertura original solo adapta activación y volumen del audio
+  ---
+  duration_ms: 144.120726
+  type: 'test'
+  ...
+# Subtest: dieciséis recursos de apertura recuperados y comprobados por hash
+ok 201 - dieciséis recursos de apertura recuperados y comprobados por hash
+  ---
+  duration_ms: 2.73992
+  type: 'test'
+  ...
+# Subtest: geometric helpers detect room and segment boundaries
+ok 202 - geometric helpers detect room and segment boundaries
+  ---
+  duration_ms: 0.626377
+  type: 'test'
+  ...
+# Subtest: movement avoids observable enemies, projectiles and active gap when alternatives exist
+ok 203 - movement avoids observable enemies, projectiles and active gap when alternatives exist
+  ---
+  duration_ms: 4.580807
+  type: 'test'
+  ...
+# Subtest: target selector includes separate visible original boss and discounts obstacles
+ok 204 - target selector includes separate visible original boss and discounts obstacles
+  ---
+  duration_ms: 0.214076
+  type: 'test'
+  ...
+# Subtest: resources are risk-based, not consumed solely for a distant crowd
+ok 205 - resources are risk-based, not consumed solely for a distant crowd
+  ---
+  duration_ms: 8.294406
+  type: 'test'
+  ...
+# Subtest: original observer separates sweep preparation and fire using original flags
+ok 206 - original observer separates sweep preparation and fire using original flags
+  ---
+  duration_ms: 5.41884
+  type: 'test'
+  ...
+# Subtest: original observer does not infer a hit flash, phase or victory from hp or disappearance
+ok 207 - original observer does not infer a hit flash, phase or victory from hp or disappearance
+  ---
+  duration_ms: 2.082631
+  type: 'test'
+  ...
+# Subtest: original observer distinguishes pattern warning from execution and tentative idle
+ok 208 - original observer distinguishes pattern warning from execution and tentative idle
+  ---
+  duration_ms: 0.118144
+  type: 'test'
+  ...
+# Subtest: route leaves a cleared dead end through visited rooms to an unseen room
+ok 209 - route leaves a cleared dead end through visited rooms to an unseen room
+  ---
+  duration_ms: 0.238853
+  type: 'test'
+  ...
+# Subtest: botín parcial de jefe, contacto y guardado (derrota simulada)
+ok 210 - botín parcial de jefe, contacto y guardado (derrota simulada)
+  ---
+  duration_ms: 32.979521
+  type: 'test'
+  ...
+# Subtest: corazón con vida llena da escudo; el escudo absorbe el siguiente golpe
+ok 211 - corazón con vida llena da escudo; el escudo absorbe el siguiente golpe
+  ---
+  duration_ms: 6.55856
+  type: 'test'
+  ...
+# Subtest: objeto no recogido caduca en la sala activa y guardados antiguos siguen abriendo
+ok 212 - objeto no recogido caduca en la sala activa y guardados antiguos siguen abriendo
+  ---
+  duration_ms: 8.052737
+  type: 'test'
+  ...
+# Subtest: un corazón no revive al jugador en el mismo frame de la derrota
+ok 213 - un corazón no revive al jugador en el mismo frame de la derrota
+  ---
+  duration_ms: 1.1728
+  type: 'test'
+  ...
+# Subtest: source stride advances through four frames and stops without resetting phase
+ok 214 - source stride advances through four frames and stops without resetting phase
+  ---
+  duration_ms: 1.000932
+  type: 'test'
+  ...
+# Subtest: backwards reverses the order and speed is clamped
+ok 215 - backwards reverses the order and speed is clamped
+  ---
+  duration_ms: 0.120274
+  type: 'test'
+  ...
+# Subtest: real movement and blocked motion drive the walk selector
+ok 216 - real movement and blocked motion drive the walk selector
+  ---
+  duration_ms: 19.524604
+  type: 'test'
+  ...
+# Subtest: Ih: primer impacto continuo, contacto tangente y ausencia de contacto
+ok 217 - Ih: primer impacto continuo, contacto tangente y ausencia de contacto
+  ---
+  duration_ms: 0.57645
+  type: 'test'
+  ...
+# Subtest: proyectil impacta al enemigo más cercano aunque la lista esté invertida (simulación controlada)
+ok 218 - proyectil impacta al enemigo más cercano aunque la lista esté invertida (simulación controlada)
+  ---
+  duration_ms: 36.567946
+  type: 'test'
+  ...
+# Subtest: bh/sg: un hueco activo y su borde no bloquean proyectiles (controlado)
+ok 219 - bh/sg: un hueco activo y su borde no bloquean proyectiles (controlado)
+  ---
+  duration_ms: 8.756097
+  type: 'test'
+  ...
+# Subtest: bh/sg: un obstáculo delgado bloquea barrido continuo aun dentro de hueco (controlado)
+ok 220 - bh/sg: un obstáculo delgado bloquea barrido continuo aun dentro de hueco (controlado)
+  ---
+  duration_ms: 9.679101
+  type: 'test'
+  ...
+# Subtest: impacto en blanco antes del sólido se resuelve; blanco posterior queda protegido (controlado)
+ok 221 - impacto en blanco antes del sólido se resuelve; blanco posterior queda protegido (controlado)
+  ---
+  duration_ms: 13.49375
+  type: 'test'
+  ...
+# Subtest: proyectil hostil cruza hueco pero no el sólido; barrido respeta escudo (controlado)
+ok 222 - proyectil hostil cruza hueco pero no el sólido; barrido respeta escudo (controlado)
+  ---
+  duration_ms: 11.308764
+  type: 'test'
+  ...
+# Subtest: Gr responde a movilidad e inactividad con pesos y decisiones distintos
+ok 223 - Gr responde a movilidad e inactividad con pesos y decisiones distintos
+  ---
+  duration_ms: 1.772579
+  type: 'test'
+  ...
+# Subtest: daño y bajas cambian el perfil y la entrada al jefe fuerza BUILD
+ok 224 - daño y bajas cambian el perfil y la entrada al jefe fuerza BUILD
+  ---
+  duration_ms: 0.314193
+  type: 'test'
+  ...
+# Subtest: director no decide fuera de combate y reinicia sin arrastrar tiempos
+ok 225 - director no decide fuera de combate y reinicia sin arrastrar tiempos
+  ---
+  duration_ms: 0.496147
+  type: 'test'
+  ...
+# Subtest: slots priorizan proximidad y visibilidad, limitan tipos y se liberan al recuperar
+ok 226 - slots priorizan proximidad y visibilidad, limitan tipos y se liberan al recuperar
+  ---
+  duration_ms: 0.463664
+  type: 'test'
+  ...
+# Subtest: cupo y distancia cambian los ataques simultáneos; limpieza libera el límite
+ok 227 - cupo y distancia cambian los ataques simultáneos; limpieza libera el límite
+  ---
+  duration_ms: 0.288398
+  type: 'test'
+  ...
+# Subtest: campaña conecta daño, movimiento y limpieza de slots al reentrar
+ok 228 - campaña conecta daño, movimiento y limpieza de slots al reentrar
+  ---
+  duration_ms: 14.450122
+  type: 'test'
+  ...
+# Subtest: reacción móvil selecciona hueco con el peso original, respeta espera y jefe
+ok 229 - reacción móvil selecciona hueco con el peso original, respeta espera y jefe
+  ---
+  duration_ms: 0.348926
+  type: 'test'
+  ...
+# Subtest: reentrada de sala reinicia proyectiles, huecos pendientes y tiempos sin borrar progreso
+ok 230 - reentrada de sala reinicia proyectiles, huecos pendientes y tiempos sin borrar progreso
+  ---
+  duration_ms: 12.360844
+  type: 'test'
+  ...
+# Subtest: magneta: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 231 - magneta: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 19.34084
+  type: 'test'
+  ...
+# Subtest: bufe: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 232 - bufe: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 9.782879
+  type: 'test'
+  ...
+# Subtest: cajero: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 233 - cajero: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 5.031438
+  type: 'test'
+  ...
+# Subtest: pogo: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 234 - pogo: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 6.647701
+  type: 'test'
+  ...
+# Subtest: oficiante: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 235 - oficiante: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 2.105916
+  type: 'test'
+  ...
+# Subtest: matarife: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 236 - matarife: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 3.811254
+  type: 'test'
+  ...
+# Subtest: imitador: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 237 - imitador: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 5.199984
+  type: 'test'
+  ...
+# Subtest: traidor: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 238 - traidor: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 2.915398
+  type: 'test'
+  ...
+# Subtest: nucleo: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+ok 239 - nucleo: encuentro específico, desplazamiento, contacto y protección (simulación controlada)
+  ---
+  duration_ms: 0.945454
+  type: 'test'
+  ...
+# Subtest: magneta: aparición, fases, aviso y ataques en cámara (simulación controlada)
+ok 240 - magneta: aparición, fases, aviso y ataques en cámara (simulación controlada)
+  ---
+  duration_ms: 61.281226
+  type: 'test'
+  ...
+# Subtest: magneta: esbirro anunciado, protección, recompensa y guardado (simulación controlada)
+ok 241 - magneta: esbirro anunciado, protección, recompensa y guardado (simulación controlada)
+  ---
+  duration_ms: 16.336812
+  type: 'test'
+  ...
+# Subtest: cajero: aparición, fases, aviso y ataques en cámara (simulación controlada)
+ok 242 - cajero: aparición, fases, aviso y ataques en cámara (simulación controlada)
+  ---
+  duration_ms: 41.610405
+  type: 'test'
+  ...
+# Subtest: cajero: esbirro anunciado, protección, recompensa y guardado (simulación controlada)
+ok 243 - cajero: esbirro anunciado, protección, recompensa y guardado (simulación controlada)
+  ---
+  duration_ms: 2.753535
+  type: 'test'
+  ...
+# Subtest: imitador: aparición, fases, aviso y ataques en cámara (simulación controlada)
+ok 244 - imitador: aparición, fases, aviso y ataques en cámara (simulación controlada)
+  ---
+  duration_ms: 7.098243
+  type: 'test'
+  ...
+# Subtest: imitador: esbirro anunciado, protección, recompensa y guardado (simulación controlada)
+ok 245 - imitador: esbirro anunciado, protección, recompensa y guardado (simulación controlada)
+  ---
+  duration_ms: 7.046068
+  type: 'test'
+  ...
+# Subtest: bufe: fase pulse, patrón, zona y esbirros integrados (simulación controlada)
+ok 246 - bufe: fase pulse, patrón, zona y esbirros integrados (simulación controlada)
+  ---
+  duration_ms: 10.467159
+  type: 'test'
+  ...
+# Subtest: bufe: zona fire daña tras aviso y conserva recompensa (simulación controlada)
+ok 247 - bufe: zona fire daña tras aviso y conserva recompensa (simulación controlada)
+  ---
+  duration_ms: 2.946863
+  type: 'test'
+  ...
+# Subtest: oficiante: fase pulse, patrón, zona y esbirros integrados (simulación controlada)
+ok 248 - oficiante: fase pulse, patrón, zona y esbirros integrados (simulación controlada)
+  ---
+  duration_ms: 19.598871
+  type: 'test'
+  ...
+# Subtest: oficiante: zona elec daña tras aviso y conserva recompensa (simulación controlada)
+ok 249 - oficiante: zona elec daña tras aviso y conserva recompensa (simulación controlada)
+  ---
+  duration_ms: 12.696151
+  type: 'test'
+  ...
+# Subtest: pogo: barrido anunciado, impacto, fases y derrota (simulación controlada)
+ok 250 - pogo: barrido anunciado, impacto, fases y derrota (simulación controlada)
+  ---
+  duration_ms: 5.544728
+  type: 'test'
+  ...
+# Subtest: matarife: barrido anunciado, impacto, fases y derrota (simulación controlada)
+ok 251 - matarife: barrido anunciado, impacto, fases y derrota (simulación controlada)
+  ---
+  duration_ms: 0.901618
+  type: 'test'
+  ...
+# Subtest: traidor: barrido anunciado, impacto, fases y derrota (simulación controlada)
+ok 252 - traidor: barrido anunciado, impacto, fases y derrota (simulación controlada)
+  ---
+  duration_ms: 3.103918
+  type: 'test'
+  ...
+# Subtest: NÚCLEO FINAL: entrada, tres fases, electro, fuego y recompensa (simulación controlada)
+ok 253 - NÚCLEO FINAL: entrada, tres fases, electro, fuego y recompensa (simulación controlada)
+  ---
+  duration_ms: 24.82759
+  type: 'test'
+  ...
+# Subtest: NÚCLEO FINAL: Th invoca esbirros en patrón final cuando corresponde (simulación controlada)
+ok 254 - NÚCLEO FINAL: Th invoca esbirros en patrón final cuando corresponde (simulación controlada)
+  ---
+  duration_ms: 2.253679
+  type: 'test'
+  ...
+# Subtest: sr: temporizador de esbirros se congela durante entrada y freezeTimer (controlado)
+ok 255 - sr: temporizador de esbirros se congela durante entrada y freezeTimer (controlado)
+  ---
+  duration_ms: 5.685274
+  type: 'test'
+  ...
+# Subtest: sr: esbirro programado consume cupo antes del patrón summon (controlado)
+ok 256 - sr: esbirro programado consume cupo antes del patrón summon (controlado)
+  ---
+  duration_ms: 1.540744
+  type: 'test'
+  ...
+# Subtest: ANDÉN: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 257 - ANDÉN: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.996701
+  type: 'test'
+  ...
+# Subtest: MAGNETA: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 258 - MAGNETA: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.203025
+  type: 'test'
+  ...
+# Subtest: BUFÉ: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 259 - BUFÉ: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.116896
+  type: 'test'
+  ...
+# Subtest: EL CAJERO: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 260 - EL CAJERO: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.099653
+  type: 'test'
+  ...
+# Subtest: EL POGO: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 261 - EL POGO: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 1.210587
+  type: 'test'
+  ...
+# Subtest: EL OFICIANTE: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 262 - EL OFICIANTE: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.095318
+  type: 'test'
+  ...
+# Subtest: EL MATARIFE: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 263 - EL MATARIFE: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.062204
+  type: 'test'
+  ...
+# Subtest: EL IMITADOR: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 264 - EL IMITADOR: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.196698
+  type: 'test'
+  ...
+# Subtest: EL TRAIDOR: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 265 - EL TRAIDOR: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.225678
+  type: 'test'
+  ...
+# Subtest: NÚCLEO FINAL: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+ok 266 - NÚCLEO FINAL: límites y propiedades de esbirros del HTML (Sh aislado, no integrado)
+  ---
+  duration_ms: 0.483299
+  type: 'test'
+  ...
+# Subtest: Sh aplaza por capacidad, aparición próxima, hueco o bloqueo; no consume cupo
+ok 267 - Sh aplaza por capacidad, aparición próxima, hueco o bloqueo; no consume cupo
+  ---
+  duration_ms: 0.199605
+  type: 'test'
+  ...
+# Subtest: daño de residente combina exposición y esbirros vivos sin confundir protección con invulnerabilidad
+ok 268 - daño de residente combina exposición y esbirros vivos sin confundir protección con invulnerabilidad
+  ---
+  duration_ms: 0.081608
+  type: 'test'
+  ...
+# Subtest: jc/ae2: fuego daña a enemigos dentro o tocando el radio cada 0,5 s, no al residente (controlado)
+ok 269 - jc/ae2: fuego daña a enemigos dentro o tocando el radio cada 0,5 s, no al residente (controlado)
+  ---
+  duration_ms: 0.787895
+  type: 'test'
+  ...
+# Subtest: jc/ae2: electro acumula solo durante carga y distingue defensa de máquina y esbirro (controlado)
+ok 270 - jc/ae2: electro acumula solo durante carga y distingue defensa de máquina y esbirro (controlado)
+  ---
+  duration_ms: 0.285809
+  type: 'test'
+  ...
+# Subtest: jc/ae2: protección guardian y avisos sin daño (controlado)
+ok 271 - jc/ae2: protección guardian y avisos sin daño (controlado)
+  ---
+  duration_ms: 3.198694
+  type: 'test'
+  ...
+# Subtest: muerte de esbirro por fuego actualiza cuenta y recompensa (simulación controlada)
+ok 272 - muerte de esbirro por fuego actualiza cuenta y recompensa (simulación controlada)
+  ---
+  duration_ms: 64.917515
+  type: 'test'
+  ...
+# Subtest: inventario identifica la fuente intacta, recursos únicos y estados separados
+ok 273 - inventario identifica la fuente intacta, recursos únicos y estados separados
+  ---
+  duration_ms: 97.68067
+  type: 'test'
+  ...
+# Subtest: las rutas modulares y hashes del manifiesto coinciden con la extracción
+ok 274 - las rutas modulares y hashes del manifiesto coinciden con la extracción
+  ---
+  duration_ms: 33.711435
+  type: 'test'
+  ...
+# Subtest: inventario cubre todos los MIME incrustados, incluidos SVG y TTF
+ok 275 - inventario cubre todos los MIME incrustados, incluidos SVG y TTF
+  ---
+  duration_ms: 303.192577
+  type: 'test'
+  ...
+# Subtest: du: zona de residente puede solaparse con hueco; daño de zona no consulta hueco (controlado)
+ok 276 - du: zona de residente puede solaparse con hueco; daño de zona no consulta hueco (controlado)
+  ---
+  duration_ms: 1.666136
+  type: 'test'
+  ...
+# Subtest: barrido de residente usa segmento geométrico sin oclusión por hueco o sólido, como rama sr fuente (controlado)
+ok 277 - barrido de residente usa segmento geométrico sin oclusión por hueco o sólido, como rama sr fuente (controlado)
+  ---
+  duration_ms: 0.780061
+  type: 'test'
+  ...
+# Subtest: zona bloqueada vuelve a ser transitable después de retirada natural del hueco (controlado)
+ok 278 - zona bloqueada vuelve a ser transitable después de retirada natural del hueco (controlado)
+  ---
+  duration_ms: 24.63489
+  type: 'test'
+  ...
+# Subtest: tienda cobra precio fuente, respeta inventario de dos y persiste
+ok 279 - tienda cobra precio fuente, respeta inventario de dos y persiste
+  ---
+  duration_ms: 14.578077
+  type: 'test'
+  ...
+# Subtest: fuera de tienda no se pueden comprar armas
+ok 280 - fuera de tienda no se pueden comprar armas
+  ---
+  duration_ms: 1.507283
+  type: 'test'
+  ...
+# Subtest: material del HUB corresponde al generador fuente, sin ejecutar el HTML
+ok 281 - material del HUB corresponde al generador fuente, sin ejecutar el HTML
+  ---
+  duration_ms: 240.779078
+  type: 'test'
+  ...
+# Subtest: source mapping covers the inventory exactly and is tied to original bytes
+ok 282 - source mapping covers the inventory exactly and is tied to original bytes
+  ---
+  duration_ms: 106.473859
+  type: 'test'
+  ...
+# Subtest: dynamic and conditional selector mappings remain distinguishable from observed use
+ok 283 - dynamic and conditional selector mappings remain distinguishable from observed use
+  ---
+  duration_ms: 0.591149
+  type: 'test'
+  ...
+# Subtest: indirect V5 aliases resolve through the referenced manifest entry
+ok 284 - indirect V5 aliases resolve through the referenced manifest entry
+  ---
+  duration_ms: 7.543248
+  type: 'test'
+  ...
+# Subtest: la tabla de medallones y el terciopelo conservan condición de selección sin probar visibilidad
+ok 285 - la tabla de medallones y el terciopelo conservan condición de selección sin probar visibilidad
+  ---
+  duration_ms: 3.101149
+  type: 'test'
+  ...
+# Subtest: el recorte propio de Lujuria se identifica sin atribuir observación visual automática
+ok 286 - el recorte propio de Lujuria se identifica sin atribuir observación visual automática
+  ---
+  duration_ms: 0.322153
+  type: 'test'
+  ...
+# Subtest: recogibles usan recurso específico y tienen alternativa sin recursos
+ok 287 - recogibles usan recurso específico y tienen alternativa sin recursos
+  ---
+  duration_ms: 0.749661
+  type: 'test'
+  ...
+# Subtest: proyectiles seleccionan perdigón y orientan su sprite sin alterar colisión
+ok 288 - proyectiles seleccionan perdigón y orientan su sprite sin alterar colisión
+  ---
+  duration_ms: 0.722173
+  type: 'test'
+  ...
+# Subtest: efectos originales alternan chispas y plasma y respetan vida sin modificar partículas
+ok 289 - efectos originales alternan chispas y plasma y respetan vida sin modificar partículas
+  ---
+  duration_ms: 0.257662
+  type: 'test'
+  ...
+# Subtest: K2: sólo rectángulos activos, contacto estricto y esquinas euclidianas
+ok 290 - K2: sólo rectángulos activos, contacto estricto y esquinas euclidianas
+  ---
+  duration_ms: 0.832676
+  type: 'test'
+  ...
+# Subtest: Eh consulta huecos activos de la sala al comprobar corredor
+ok 291 - Eh consulta huecos activos de la sala al comprobar corredor
+  ---
+  duration_ms: 0.84175
+  type: 'test'
+  ...
+# Subtest: jc: aviso, activación, duración y retirada de medio segundo
+ok 292 - jc: aviso, activación, duración y retirada de medio segundo
+  ---
+  duration_ms: 10.387738
+  type: 'test'
+  ...
+# Subtest: jc: expulsión solo de huecos activos, eje y esquina
+ok 293 - jc: expulsión solo de huecos activos, eje y esquina
+  ---
+  duration_ms: 0.21877
+  type: 'test'
+  ...
+# Subtest: fallback busca alternativa si el primer desplazamiento queda dentro de otro hueco
+ok 294 - fallback busca alternativa si el primer desplazamiento queda dentro de otro hueco
+  ---
+  duration_ms: 16.560326
+  type: 'test'
+  ...
+# Subtest: jc.reset: volver a entrar en sala limpia huecos temporales sin borrar el progreso
+ok 295 - jc.reset: volver a entrar en sala limpia huecos temporales sin borrar el progreso
+  ---
+  duration_ms: 18.929121
+  type: 'test'
+  ...
+# Subtest: L2 y te2: propone hueco alejado, con límites y espacio transitable (adaptador controlado)
+ok 296 - L2 y te2: propone hueco alejado, con límites y espacio transitable (adaptador controlado)
+  ---
+  duration_ms: 26.132058
+  type: 'test'
+  ...
+# Subtest: ne2 rechaza cortar el suelo en dos bolsillos en un pasillo
+ok 297 - ne2 rechaza cortar el suelo en dos bolsillos en un pasillo
+  ---
+  duration_ms: 0.541603
+  type: 'test'
+  ...
+# Subtest: L2/R2: anuncia, espera, crea y termina el ciclo; deniega jefe e inicio
+ok 298 - L2/R2: anuncia, espera, crea y termina el ciclo; deniega jefe e inicio
+  ---
+  duration_ms: 12.204295
+  type: 'test'
+  ...
+# Subtest: anuncio se cancela al limpiar o entrar jefe; respeta cooldown
+ok 299 - anuncio se cancela al limpiar o entrar jefe; respeta cooldown
+  ---
+  duration_ms: 20.778363
+  type: 'test'
+  ...
+# Subtest: jugador se detiene ante hueco activo y puede cruzar el mismo sitio al desaparecer
+ok 300 - jugador se detiene ante hueco activo y puede cruzar el mismo sitio al desaparecer
+  ---
+  duration_ms: 0.991629
+  type: 'test'
+  ...
+# Subtest: commit reintenta cuatro veces si jugador entra en hueco activo y cancela al quinto
+ok 301 - commit reintenta cuatro veces si jugador entra en hueco activo y cancela al quinto
+  ---
+  duration_ms: 1.649618
+  type: 'test'
+  ...
+# Subtest: camino junto a hueco activo sigue transitable y no desaparece hasta agotar vida
+ok 302 - camino junto a hueco activo sigue transitable y no desaparece hasta agotar vida
+  ---
+  duration_ms: 0.508466
+  type: 'test'
+  ...
+# Subtest: al activarse un hueco bajo el jugador se expulsa con la geometría circular de K2 (controlado)
+ok 303 - al activarse un hueco bajo el jugador se expulsa con la geometría circular de K2 (controlado)
+  ---
+  duration_ms: 0.154211
+  type: 'test'
+  ...
+# Subtest: la limpieza por muerte elimina huecos en todas sus fases y cancela anuncio (controlado)
+ok 304 - la limpieza por muerte elimina huecos en todas sus fases y cancela anuncio (controlado)
+  ---
+  duration_ms: 0.240417
+  type: 'test'
+  ...
+# Subtest: vs y Ss: dos emisiones de muerte, parámetros fuente y limpieza temporal (controlado)
+ok 305 - vs y Ss: dos emisiones de muerte, parámetros fuente y limpieza temporal (controlado)
+  ---
+  duration_ms: 12.033159
+  type: 'test'
+  ...
+# Subtest: vs conserva el límite de reserva fuente antes de crear otra ráfaga
+ok 306 - vs conserva el límite de reserva fuente antes de crear otra ráfaga
+  ---
+  duration_ms: 20.826223
+  type: 'test'
+  ...
+# Subtest: wp y baja ordinaria: ráfagas originales se limpian sin conservar entidades
+ok 307 - wp y baja ordinaria: ráfagas originales se limpian sin conservar entidades
+  ---
+  duration_ms: 0.249766
+  type: 'test'
+  ...
+# Subtest: Qs proyecta iterativamente contra las semirrectas convexas
+ok 308 - Qs proyecta iterativamente contra las semirrectas convexas
+  ---
+  duration_ms: 0.88402
+  type: 'test'
+  ...
+# Subtest: du usa alternativa rectangular cuando los candidatos radiales no son válidos
+ok 309 - du usa alternativa rectangular cuando los candidatos radiales no son válidos
+  ---
+  duration_ms: 0.76949
+  type: 'test'
+  ...
+1..309
+# tests 309
+# suites 0
+# pass 309
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 19547.903799
