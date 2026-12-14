@@ -57,3 +57,7 @@ El aviso `fan` original/modular presenta en ambos sprite de ataque, halo y líne
 ### Observación dinámica de ANDÉN — fase 01
 
 El par natural de aviso normalizado en `evidence/escenas/fase-anden-01/alineacion/` muestra figura de la misma familia y el recurso central de pista en ambos motores. No demuestra igualdad de anclajes, composición, animación, halo ni escala intrínseca del recurso: cámara y posición fueron normalizadas sin deformación, pero los fotogramas son asíncronos y el escenario permanece detrás. Se observan distintos muebles y tratamiento aparente del anillo. No se sustituye ningún recurso ni se afirma paridad; ver tabla de estados y pendientes en `MATRIZ_PARIDAD_VISUAL.md`.
+
+### Cierre ANDÉN: recuperación y muerte
+
+La fuente `DD_WORLD.resolveBossFrame` exige anclajes y revisión compatibles con `boss_00_anden_idle` para usar otro estado. El inventario extraído sí contiene `boss_00_anden_hit` y `boss_00_anden_death`, pero esas entradas no tienen los anclajes/revisión necesarios: en esta ruta se usa `idle` y se aplica recuperación o caída procedural más halo, flash y otras capas. Esto es un diagnóstico de selección de recursos, no una afirmación de que las capas o su temporalidad ya sean equivalentes. Las parejas y limitaciones están en `evidence/escenas/cierre-anden/parejas/` y la matriz dinámica.

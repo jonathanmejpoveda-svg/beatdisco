@@ -88,3 +88,17 @@ Ver `INFORME_PARIDAD_DINAMICA.md` y `evidence/escenas/fase-anden-01/` para tiemp
 | Escenario / composición | suelo, muebles, marco y HUD del original | suelo y muebles de escena modular adaptada | Diferencias visibles incluso tras alinear jefe; no se ocultan mediante recorte ni se atribuyen automáticamente a la cámara. |
 
 La alineación separa conceptualmente cámara, figura, efectos y escenario, pero no extrae capas y no corrige diferencia alguna. No se abordó MAGNETA original porque esta matriz conserva estados críticos pendientes.
+
+## Cierre solicitado de ANDÉN — actualización de matriz
+
+Las rutas son relativas a `evidence/escenas/cierre-anden/`. Todas las comparaciones están limitadas por el orden de presentación del rAF; los recortes uniformes no aíslan capas ni sincronizan estados.
+
+| Estado | Original | Modular | Diferencia, causa y corrección | Resultado |
+|---|---|---|---|---|
+| Impacto durante fan | `original-rafagas/frames/00064–00066.jpg`: HP baja y figura se aclara sin cinemática observada, vida del jugador intacta | `modular-rafagas/frames/00070–00072.jpg`: HP baja, hitFlash positivo | `parejas/impacto-fan-*`, mundo (1088,54;847,37) escala 0,7089 vs (906,50;546,22) escala 0,711111, warn 0,32 vs 0,3332. Orientación y tiempo exacto del flash distintos. Fuente fija flash normal 0,12 s, intensidad no medida en original; sin corrección. | Observado en ambos; igualdad de duración/intensidad pendiente. |
+| Recuperación y retorno | `00135→00136→00154→00184`, burst→vacío→movimiento→ring | `00079→00080→00098→00124`, fan→exposición→reposo→burst | `parejas/recuperacion-candidata-*`: escalas 0,7/0,711111. Fuente usa pose procedural de idle + anillo de exposición, sin frame hit compatible; ataques diferentes y daño solapado. Sin corrección. | Secuencias observadas; equivalencia temporal exacta pendiente. |
+| Inicio de derrota / fin | `00653→00654→00675`, jefe ausente y bossLog; `o.t` casi no avanza después | `00253→00254→00262→00275`, registro de muerte 0,0333→0,4666→ausente | `parejas/inicio-derrota-*`, escalas 0,835/0,711111; ancla original última posición viva. Figura/efecto/botín no aislados, edad original desconocida. La cola de profundidad modular difiere de original, oclusión no demostrada; sin corrección. | Derrotas confirmadas; secuencia comparable y oclusión pendientes. |
+| Fan: líneas, halo y anillos | `Ch` y `ddBossRings` en HTML intacto | `drawBossTelegraph`, `drawBossRings`, `drawBossArt` | Tres rayos, arco naranja de progreso `r+8` y círculo cian pulsante `r+12` son capas distintas; se declara exposición también en aviso. La mira se fija al inicio. Código y pruebas coinciden para esas fórmulas; halo y composición requieren medición dinámica adicional. Sin corrección por intuición. | Causa de las dos capas identificada; diferencia completa no cerrada. |
+| Fases / ataques posteriores | Evidencia anterior fase 01 y nueva secuencia burst→ring | Regresión real, con registros de fase | Sin pareja de transición de fase de edad visual equivalente. | Pendiente. |
+
+**ANDÉN no validado todavía.** Ver diagnóstico y límites exactos en `INFORME_PARIDAD_DINAMICA.md`; no se abordó MAGNETA.
