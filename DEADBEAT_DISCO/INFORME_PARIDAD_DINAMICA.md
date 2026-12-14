@@ -100,3 +100,53 @@ Para ANDÉN, MAGNETA, BUFÉ, CAJERO, POGO, OFICIANTE, MATARIFE, IMITADOR, TRAIDO
 * `npm run check`, **305/305** pruebas y `git diff --check` pasaron en `d83864c`; logs `check-definitivo.log` y `tests-definitivo.log`. El motor visual no se modificó durante esta fase. El árbol y SHA final se verifican también después de los commits documentales.
 
 Siguiente paso: mejorar navegación y supervivencia con controles legítimos, registrar los diez encuentros originales, instrumentar de forma no invasiva los estados que faltan y emparejarlos con capturas modulares por tiempo/estado. Hasta entonces no hay paridad dinámica ni cierre.
+
+---
+
+# Acceso al primer residente original y primera comparación parcial
+
+**Estado: avance parcial; no paridad dinámica.** Inicio Git `de97ecbb71613de30cfbb752fb3e839384f83d2f`; código/herramientas verificadas en `1cf480b6682815403604f2ece0b63930458ca9ca`. SHA-256 del HTML original, tanto inicial como final: `4b4bdaca0bda036240c9f072bc77c3235b8019909e970318f4414a8ba86d7993`. Los commits de implementación/pruebas se listan con `git log --oneline de97ecb..1cf480b`; evidencia y documentación se agregan después en commits separados (el hash documental final no puede estar dentro de su propio contenido).
+
+## Diagnóstico de las cuatro derrotas anteriores
+
+Las trazas completas son `fase-observacion-original/original-{1,2,3,4}.log`; no registraban cada entrada, posición de peligros ni `damageByCause`. **No es posible atribuir retroactivamente golpes concretos, enemigo causante ni movimiento fatal.** Datos observados:
+
+| Intento anterior | Momento de derrota | Enemigos/recursos registrados | Interpretación limitada |
+|---|---|---|---|
+| 1 | r5, reloj de página 84,729 s | 20 enemigos vivos; Speaker y mini observados previamente; 3 bombas y 3 boosts sin gastar | El controlador no gestionaba recursos en esa versión; no demuestra qué causó cada golpe. |
+| 2 | r7, 115,766 s | 23 enemigos vivos; bombas agotadas, 3 boosts restantes; Speaker y huecos observados | La densidad y consumo anticipado de bombas son riesgos posibles, no causalidad de los golpes. |
+| 3 | r4, 79,733 s | 19 enemigos vivos; bombas agotadas, 2 boosts restantes | Derrota durante oleada; los logs no permiten reconstruir el movimiento o tipo de daño. |
+| 4 | r5, 210,379 s | 1 enemigo vivo; bombas y boosts agotados; modal de riesgo atendido | Pudo influir el combate prolongado y el agotamiento de recursos; no se identificó el golpe. |
+
+El modal de riesgo **sí se confirmó** en el intento 4 y el botón permitió iniciar la oleada. El puntero separado del jefe se había corregido, pero no se había validado. Análisis estático y nuevas trazas revelaron además que el original desactiva el disparo en `pointerleave`: mantener el botón pulsado mientras el puntero atraviesa elementos superpuestos puede dejar el controlador creyendo que dispara. El intento nuevo A registró solo **2 disparos, 0 impactos**, frente a cuatro daños (tres por láser y uno por contacto); no demuestra que esa misma causa ocurriera en los cuatro intentos históricos. El antiguo controlador tampoco evaluaba el láser y elegía movimiento por pasos locales sin ruta ante obstáculos. La dificultad real y el azar también influyen; no se atribuyen todas las derrotas exclusivamente a la instrumentación.
+
+## Controlador, entradas e intentos acotados
+
+Las partidas usan únicamente teclado/ratón y botones de interfaz, con lecturas de `DMO.observe`, estadísticas acumuladas y puente del juego; no escriben vida, coordenadas, progreso ni estados. `tools/original-controller.mjs` puntúa ocho direcciones frente a polígono, obstáculos visibles, enemigos, proyectiles previstos, zonas, huecos, avisos y láser; escoge objetivos visibles, usa recursos según riesgo y calcula una ruta aproximada en cuadrícula hacia la puerta. El controlador reactiva el puntero sobre el lienzo y elige la primera mejora mediante interfaz cuando aparece. Es una heurística sobre observación parcial, no una garantía de seguridad ni reproducción determinista. `original-{A,B,C,D,E}/entradas.jsonl` registra secuencia inicial, decisiones, teclas, ratón, objetivo, recursos, enemigos/peligros visibles, daños acumulados y tiempos de juego/reloj. La ruta del original es aleatoria: D y E prueban repetición del **procedimiento adaptativo**, no reproducción literal de una secuencia de teclas o semilla idéntica.
+
+| Intento | Resultado y evidencia |
+|---|---|
+| A | Derrota real en r5, 99,179 s de juego; `damageByCause={laser:3,contact:1}`, 2 disparos/0 impactos; `original-A.log` y captura de interrupción. |
+| B | Interrumpido manualmente, no éxito: atrapado en r0, x 831,8/y 921 durante un desplazamiento hacia la puerta; 0 daño y sin disparos. Registro `original-B.log`/`entradas.jsonl`; sin resumen final por interrupción. |
+| C | Interrumpido manualmente, no éxito: alcanzó r10 con jefe pendiente, 491 disparos/108 impactos y tres daños de contacto; reloj de juego detenido en 160,144 s. El diálogo no se registraba aún; **causa desconocida**, no afirmar que fuera la mejora. |
+| D | Alcanzó ANDÉN en r10 por `r0→r1→r3→r4→r5→r8→r10`; 258,827 s de juego al entrar. El registro `bossLog` confirma derrota a los 44,7 s y aparece la elección «Ronda 11 superada». Se atendió por botón real. Luego retrocedió a otras salas y alcanzó el límite; salida 1, no victoria de campaña. |
+| E | Nuevo recorrido `r0→r2→r6→r8→r9→r10`; ANDÉN entró en 227,172 s de juego y `bossLog` registró derrota a los 33,9 s. Se detuvo intencionadamente tras esa observación parcial; salida 1 porque no se completó la campaña. |
+
+Los dos encuentros D y E validan que el **procedimiento adaptativo** alcanzó y derrotó naturalmente al primer residente en dos partidas distintas; no validan el replay exacto de D ni el acceso a los nueve restantes. El detector de jefe separado y la puntería funcionaron en ambos: `bossDamage` acumulado fue 149,496 y 149,971 respectivamente. El modal de mejora se observó y atendió en D; no se deduce por ello la causa del bloqueo C. Tras derrotar al jefe, el controlador aún excluye los ascensores de su búsqueda de puerta y puede volver atrás; falta implementar interacción normal con el ascensor y un sistema de detección de atasco, además de replay con semilla/condiciones legítimas si se requiere una ruta idéntica.
+
+## Primera comparación natural de ANDÉN: aviso `fan`
+
+[Original D](evidence/escenas/fase-acceso/original-D/boss_00_anden/preparacion.jpg) y [modular](evidence/escenas/fase-acceso/modular-aviso/anden/preparacion.jpg) son capturas de partidas reales por controles, no fixtures. La modular esperó sin disparar a que el aviso se produjera de forma normal; no se escribió estado. Original: `pattern=fan`, `warn` 0,800→0,520 s, tiempo de juego 262,177→262,460; modular: `pattern=fan`, `warn` 0,7333→0,6667 s, juego 93,6295→93,6961. Ambos intervalos estaban en preparación antes y después; los intervalos de cuenta atrás se solapan. El fotograma exacto dentro de cada ventana es desconocido, las partidas no comparten reloj, ángulo, posición de jugador, cámara, semilla ni geometría. **No es una comparación frame a frame.**
+
+* Se observan en ambos el sprite/pose de ataque de ANDÉN, halo y líneas discontinuas anaranjadas abiertas hacia el jugador. **Coincidencia visual limitada** a la presencia y tipo general de esos elementos, no a su identidad por píxel ni su duración.
+* **Diferencia importante** en la escena completa: HUD, muros, decoración e iluminación son visiblemente distintos. También varían las orientaciones/posiciones de las líneas, lo que en estas muestras puede deberse a los ángulos de apuntado distintos; no se cuantifica como error de geometría.
+* Opacidad, escala, anclajes, composición fina y duración del aviso no son medibles con precisión entre estas ventanas y cámaras; impactos, partículas, proyectiles y ejecución no quedan validados por este par. El barrido corregido no pertenece a este evento y sigue sin pareja original comparable.
+
+Las capturas originales `entrada`, `combate` y `reposo-aparente` se obtuvieron durante la cinemática, por lo que no validan un reposo sin superposición. La preparación está acotada y visible; en E la captura `ataque` fue estable para `burst` con tiros 3→6, pero no hay pareja modular equivalente estable. Las capturas `dano-observado` son deliberadamente `stable:false`: una caída de HP entre observaciones no demuestra que el fotograma contenga destello de impacto. `bossLog` y «Ronda 11 superada» corroboran derrota del encuentro, pero **no** se capturó ni validó visualmente su animación de muerte. Recuperación, impacto visible y cambio de fase siguen sin detectar/validar; los nueve residentes restantes no se han alcanzado en el original. Los fixtures anteriores permanecen separados de estas partidas.
+
+## Regresión y archivos
+
+* `npm run check`, **311/311** pruebas, `git diff --check` y hash original pasaron; logs `fase-acceso/check-verificado.log` y `tests-verificados.log`.
+* `fase-acceso/modular.log`: regresión de los diez residentes, victoria persistente tras recarga, salida 0. `modular-aviso.log`: aviso de ANDÉN y regreso/persistencia, salida 0. Son pruebas funcionales modulares, no demuestran paridad.
+* Archivos de código: `tools/original-controller.mjs`, `tools/original-real-probe.mjs`, `tools/playthrough.mjs`; pruebas `tests/original-controller.test.js`. Documentos: este informe y las dos matrices. Evidencia nueva: `evidence/escenas/fase-acceso/`.
+* Próximos pasos: interacción de descenso legítima, registrar/reproducir condiciones de ruta, capturar pares de ejecución y estados transitorios con intervalos más estrechos, confirmar visualmente muerte/fases/recuperación e instrumentar los nueve encuentros restantes sin alterar el original.

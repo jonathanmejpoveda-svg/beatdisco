@@ -49,3 +49,7 @@ La clasificación y los límites por estado y ensayo se detallan en [`INFORME_PA
 ## Observación original posterior
 
 Ninguna familia de residente o efecto se reclasifica por las cuatro nuevas derrotas anteriores al jefe. Las capturas modulares de siete residentes y barridos de POGO/MATARIFE no tienen pareja original; siguen **No comparable todavía**. La integración funcional no demostrada de los recursos 468–476 y 480–484 continúa **No recuperado**. No se ha añadido ni sustituido ningún recurso visual en esta fase. Detalles y fallos conservados en [informe dinámico](INFORME_PARIDAD_DINAMICA.md#nueva-fase-diagnóstico-de-observación-del-original--parcial).
+
+## Primera observación natural de ANDÉN
+
+El aviso `fan` original/modular presenta en ambos sprite de ataque, halo y líneas discontinuas: **Coincidencia visual limitada** a presencia/tipo, sin verificación de identidad de píxel, escala ni tiempo. HUD/escenario completos presentan **Diferencia importante** en las capturas. El resto de efectos, estados y nueve residentes siguen **No comparable todavía**; los recursos no integrados 468–476 y 480–484 mantienen **No recuperado** funcional. Datos y ventanas temporales en [informe dinámico](INFORME_PARIDAD_DINAMICA.md#acceso-al-primer-residente-original-y-primera-comparación-parcial).
