@@ -21,6 +21,15 @@ const ids=['floor_00_limbo_marble','floor_01_lust_dancefloor','floor_02_gula_ter
 const bossSlugs=['boss_00_anden','boss_01_magneta','boss_02_bufe','boss_03_cajero','boss_04_pogo','boss_05_oficiante','boss_06_matarife','boss_07_imitador','boss_08_traidor','boss_09_nucleo'];
 for(const slug of bossSlugs)for(const state of ['idle','attack','hit','death'])ids.push(`${slug}_${state}`);
 const manifest={source:'../index.html',assets:{}}; mkdirSync(resolve(root,'assets/extracted'),{recursive:true});
+// Original outfit frames for the read-only visual wardrobe; never replace game sprites.
+for(const outfit of ['apocalypse','fightclub','gunslinger','kitchenriot','original','rapture','shadow','streetart']){
+ const dir=`assets/extracted/outfits/${outfit}`;mkdirSync(resolve(root,dir),{recursive:true});
+ for(const pose of ['aim','death','hurt','idle','roll','showcase','walk_a']){
+  const alias=`assets/characters/outfits/${outfit}/${pose}.png`,index=portable.get(alias);if(index===undefined)throw Error(`Falta recurso de atuendo ${alias}`);
+  const {type,bytes}=decode(images.get(index));if(type!=='webp')throw Error(`Formato inesperado ${alias}: ${type}`);writeFileSync(resolve(root,dir,`${pose}.webp`),bytes);
+ }
+}
+
 for(const id of ids){
  const escaped=id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
  const m=lookupSource.match(new RegExp('"'+escaped+'":\\{"id":"'+escaped+'"[\\s\\S]*?"src":(window\\.__DD_IMAGES_R1\\[(\\d+)\\]|window\\.__DD_PORTABLE_MAP\\["([^"]+)"\\])'));

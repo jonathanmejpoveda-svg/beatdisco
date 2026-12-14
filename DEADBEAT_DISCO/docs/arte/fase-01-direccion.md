@@ -92,3 +92,7 @@ En `style.css` se introducen tokens de interfaz y un foco cian visible, contrast
 3. Implementar selección/persistencia con versión y fallback del guardado; probar teclado, ratón y resoluciones.
 4. Integrar un único traje en las poses verificadas; contrastar con original, tiempos y controles. Solo después ampliar los otros siete.
 5. Retomar la integración de `CINE`/caída y validar secuencia real antes de proponer sustituciones visuales o una regresión completa de campaña.
+
+> Actualización: en fase 02 se habilita PERSONALIZAR como galería **solo de
+> vista previa**, sin equipar ni persistir. El diseño y su validación están en
+> [fase-02-protagonista-atuendos.md](fase-02-protagonista-atuendos.md).

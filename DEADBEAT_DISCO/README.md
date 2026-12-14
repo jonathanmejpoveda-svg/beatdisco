@@ -95,3 +95,14 @@ Para intentar **todos los círculos adaptados** con entradas reales, usar `PLAY_
 ### Residentes de campaña (implementación parcial)
 
 Los diez residentes tienen encuentros específicos conectados; `src/resident-hunters.js` y `src/anden.js` adaptan fases, patrones, esbirros, barridos y zonas del HTML. Esto **no es paridad completa**: faltan reglas del director, colisiones y zonas originales, variantes enemigas, efectos y sonidos. Para el recorrido real de los diez con Chromium: `PLAY_ALL_RESIDENTS=1 CHROME_PATH=/ruta/a/chromium node tools/playthrough.mjs`. Usa teclado/ratón y no inyecta estados de victoria; requiere `playwright-core`. Ver [matriz](MATRIZ_CAMPANA.md) e [informe](INFORME_FINAL.md).
+
+### Camerino visual (fase 02)
+
+Desde el menú principal, **PERSONALIZAR** abre una galería de los ocho atuendos
+originales y sus siete imágenes recuperadas. Es solo una vista previa: no equipa,
+no guarda la elección y no atribuye desbloqueos o progresión. **Volver** o
+**Escape** regresa al menú. Los 56 archivos se regeneran desde el HTML
+conservado mediante `npm run assets` y se cargan únicamente al abrir la galería;
+no se han cambiado los sprites ni las mecánicas del jugador. Consultar
+[`docs/arte/fase-02-protagonista-atuendos.md`](docs/arte/fase-02-protagonista-atuendos.md)
+para las fichas, discrepancias entre poses, matriz y límites de integración.

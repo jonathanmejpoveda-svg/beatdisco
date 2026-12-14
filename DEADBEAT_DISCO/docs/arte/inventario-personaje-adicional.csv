@@ -1,0 +1,14 @@
+indice,alias_fuente,archivo_regenerable,sha256,ancho,alto,conexion_modular
+75,assets/cinematics/backgrounds/final/cine_bg06_hero/cine_bg06_hero.png,assets/extracted/all/75.webp,47e191e80993f1a3ce47ebbbdd587ac75755ca4ae123bec1fdc51f256a725401,2560,1440,no demostrada
+157,assets/ui/hud_portrait_protagonist.png,assets/extracted/all/157.webp,c9e66c2ce2edec0b398fb48beb681dc649d82c7956d48e61dda22554dc62cd47,256,256,no demostrada
+158,assets/ui/scenes/hero.png,assets/extracted/all/158.webp,508c669699ffe238096daec6aecfecab38059e4346fd351b30584cd3746024ad,450,800,no demostrada
+293,player/player_boost_00.png,assets/extracted/all/293.png,38559865d0b5e9c05bc088ebb41a41ba56863fe83e0366732f930d3b1c0609cd,74,96,no demostrada
+294,player/player_death_00.png,assets/extracted/all/294.webp,4f23ce88de2b01a0206ca83ffb60bca6a04d2ced0b2dd2c7528557d4273c33be,96,29,no demostrada
+295,player/player_hurt_00.png,assets/extracted/all/295.png,cb0bfe9804680ed108449c8b6fbb944c47bbbb276a29c134b1842cc502c13968,52,96,no demostrada
+296,player/player_idle_00.png,assets/extracted/all/296.png,6fcf436114ad318900e87fb9019c0e5897d6d57728c28e6e8e4be493b898ba71,36,96,no demostrada
+297,player/player_roll_00.png,assets/extracted/all/297.png,c7e3c1e40a8a8b17938f77c9190fd0c9748c999e64c18197afa3adaa4a8b7da6,66,96,no demostrada
+298,player/player_shoot_00.png,assets/extracted/all/298.png,5dc6cab81b2b91d7667101945abc312eaf5f89bc2eb2a017e3519cbd27ebf8d6,56,96,no demostrada
+299,player/player_walk_00.png,assets/extracted/all/299.png,825bd292ff23ec09b8aa85ad651dc376f6b7c48a89455e602440a6362bc2e776,54,96,no demostrada
+300,player/player_walk_01.png,assets/extracted/all/300.png,5166f7895475bd9e8a0e41db83448cc00a9fe7010288ba2a8f29f75b923ad6ab,46,96,no demostrada
+301,player/player_walk_02.png,assets/extracted/all/301.png,255a774823e7ceef0809f8d820a6eb1aaee379e3d29f674ac67337912efa3036,55,96,no demostrada
+302,player/player_walk_03.png,assets/extracted/all/302.png,180364a0ee32baa451365f7eb8f34ac00273c502325e9dc5a4b1c581eb54f48c,42,96,no demostrada
