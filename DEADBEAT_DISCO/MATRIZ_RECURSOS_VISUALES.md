@@ -45,3 +45,7 @@ Los índices son de `window.__DD_IMAGES_R1`. Los activos sin conexión siguen di
 | Menú y refugio | Diferencia importante | Comparación natural en `fase-dinamica/escenas`; composición, decoración e iluminación aún divergentes. |
 
 La clasificación y los límites por estado y ensayo se detallan en [`INFORME_PARIDAD_DINAMICA.md`](INFORME_PARIDAD_DINAMICA.md).
+
+## Observación original posterior
+
+Ninguna familia de residente o efecto se reclasifica por las cuatro nuevas derrotas anteriores al jefe. Las capturas modulares de siete residentes y barridos de POGO/MATARIFE no tienen pareja original; siguen **No comparable todavía**. La integración funcional no demostrada de los recursos 468–476 y 480–484 continúa **No recuperado**. No se ha añadido ni sustituido ningún recurso visual en esta fase. Detalles y fallos conservados en [informe dinámico](INFORME_PARIDAD_DINAMICA.md#nueva-fase-diagnóstico-de-observación-del-original--parcial).
