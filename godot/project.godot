@@ -1,0 +1,17 @@
+; DEADBEAT DISCO — Godot 4.6.1
+; Native project. The legacy HTML game remains outside this directory and is not modified.
+
+config_version=5
+
+[application]
+config/name="DEADBEAT DISCO"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/deadbeat_auto_dev/plugin.cfg")
