@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DEADBEAT DISCO — Editor de Salas Piso 1</title>
+  <style>
+    body{margin:0;background:#120b18;color:#f4eef2;font-family:system-ui,sans-serif;display:grid;grid-template-columns:340px 1fr;height:100vh}
+    aside{padding:14px;border-right:1px solid #3a2a36;overflow:auto;background:#17101a}
+    h1{font-size:16px;margin:0 0 8px;color:#ff4f9a} h2{font-size:12px;margin:14px 0 6px;color:#f5d7e4;letter-spacing:.08em;text-transform:uppercase}
+    .row{display:flex;gap:6px;margin:4px 0;align-items:center} label{font-size:12px;min-width:54px;color:#d8cad2}
+    input,select,button,textarea{font:inherit;font-size:12px;background:#241822;color:#f4eef2;border:1px solid #4a3444;border-radius:6px;padding:6px}
+    input[type=number]{width:72px} select,input[type=text]{width:100%}
+    button{cursor:pointer;background:#3a1830} button:hover{background:#5a2348}
+    #list{max-height:26vh;overflow:auto;border:1px solid #33242f;border-radius:8px}
+    .item{padding:6px 8px;border-bottom:1px solid #2a1d27;cursor:pointer;font-size:12px}
+    .item:hover,.item.active{background:#3a1830}
+    main{position:relative;overflow:hidden}
+    canvas{width:100%;height:100%;display:block;background:#090713}
+    .hint{font-size:11px;color:#b9aab4;line-height:1.4;margin:6px 0}
+    textarea{width:100%;min-height:120px;resize:vertical}
+  </style>
+</head>
+<body>
+  <aside>
+    <h1>Editor de Salas (Piso 1)</h1>
+    <p class="hint">Previsualiza, inspecciona y ajusta props/spawn de las 20 salas. Exporta JSON para aplicar en <code>src/floor1-rooms.js</code>.</p>
+    <div class="row"><label>Sala</label><select id="roomSel"></select></div>
+    <div class="row"><button id="prev">Anterior</button><button id="next">Siguiente</button><a id="play" class="hint" target="_blank">▶ Probar en juego</a></div>
+    <div class="row"><label>Snap</label><input id="snap" type="number" value="10" min="1" max="100"></div>
+    <h2>Elementos</h2>
+    <div id="list"></div>
+    <h2>Selección</h2>
+    <div id="selNone" class="hint">Ningún elemento seleccionado.</div>
+    <div id="selForm" style="display:none">
+      <div class="row"><label>ID</label><input id="fId" type="text" readonly></div>
+      <div class="row"><label>X</label><input id="fX" type="number"><label>Y</label><input id="fY" type="number"></div>
+      <div class="row"><label>W</label><input id="fW" type="number"><label>H</label><input id="fH" type="number"></div>
+      <div class="row"><button id="apply">Aplicar</button><button id="dup">Duplicar</button><button id="del">Borrar</button></div>
+    </div>
+    <h2>Exportar / importar</h2>
+    <div class="row"><button id="export">Exportar sala JSON</button><button id="copy">Copiar</button></div>
+    <div class="row"><button id="import">Importar JSON</button></div>
+    <textarea id="io" spellcheck="false"></textarea>
+  </aside>
+  <main><canvas id="c"></canvas></main>
+  <script type="module">
+    import {FLOOR1_ROOMS} from '../src/floor1-rooms.js';
+    import {validateRoomDefinition} from '../src/room-library.js';
+    const canvas=document.getElementById('c'), ctx=canvas.getContext('2d');
+    const sel=document.getElementById('roomSel');
+    let rooms=JSON.parse(JSON.stringify(FLOOR1_ROOMS));
+    let idx=0, selected=null, drag=null, view={zoom:0.55,x:0,y:0};
+    for(const r of rooms){ const o=document.createElement('option'); o.value=r.id; o.textContent=`${r.id} — ${r.name}`; sel.appendChild(o); }
+    sel.onchange=()=>{ idx=rooms.findIndex(r=>r.id===sel.value); selected=null; sync(); };
+    document.getElementById('prev').onclick=()=>{ idx=(idx-1+rooms.length)%rooms.length; sel.value=rooms[idx].id; selected=null; sync(); };
+    document.getElementById('next').onclick=()=>{ idx=(idx+1)%rooms.length; sel.value=rooms[idx].id; selected=null; sync(); };
+    function room(){ return rooms[idx]; }
+    function items(){
+      const r=room(), out=[];
+      out.push({type:'spawn',id:'spawn',x:r.spawn.x,y:r.spawn.y,w:30,h:30,color:'#4ade80'});
+      for(let i=0;i<r.props.length;i++){ const p=r.props[i]; out.push({type:'prop',index:i,id:p.id,x:p.x,y:p.y,w:p.width||(p.solid?.w)||(p.solid?.r? p.solid.r*2:50),h:p.height||(p.solid?.h)||(p.solid?.r?p.solid.r*2:50),color:p.solid?'#facc15':'#8b8295'}); }
+      for(let i=0;i<(r.doors||[]).length;i++){ const d=r.doors[i]; const cx=d.side==='west'?0:d.side==='east'?r.size.w:r.size.w/2; const cy=d.side==='north'?0:d.side==='south'?r.size.h:r.size.h/2; out.push({type:'door',index:i,id:d.id,x:cx,y:cy,w:30,h:30,color:'#22d3ee'}); }
+      for(const [k,arr] of Object.entries(r.zones||{})){ (arr||[]).forEach((z,i)=>out.push({type:'zone',zoneKey:k,index:i,id:`${k}:${i}`,x:z.x+z.w/2,y:z.y+z.h/2,w:z.w,h:z.h,color:k==='enemySpawns'?'#f43f8e':k==='rewards'?'#facc15':'#c084fc'})); }
+      return out;
+    }
+    function resize(){const r=canvas.getBoundingClientRect(); const dpr=Math.min(devicePixelRatio||1,2); canvas.width=Math.floor(r.width*dpr); canvas.height=Math.floor(r.height*dpr); draw(); }
+    window.addEventListener('resize',resize);
+    function draw(){
+      const r=room(); const {width,height}=canvas; ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,width,height); ctx.fillStyle='#090713'; ctx.fillRect(0,0,width,height);
+      const z=view.zoom; ctx.setTransform(z,0,0,z,view.x*z+40,view.y*z+40);
+      const W=r.size.w,H=r.size.h;
+      ctx.beginPath(); r.boundary.forEach(([px,py],i)=>{const x=px*W,y=py*H; i?ctx.lineTo(x,y):ctx.moveTo(x,y);}); ctx.closePath(); ctx.fillStyle='#1b1522'; ctx.fill(); ctx.strokeStyle='#f43f8e'; ctx.lineWidth=3; ctx.stroke();
+      ctx.strokeStyle='rgba(255,255,255,0.05)'; ctx.lineWidth=1; for(let x=0;x<=W;x+=100){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();} for(let y=0;y<=H;y+=100){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
+      for(const it of items()){
+        if(it.type==='zone'){ ctx.globalAlpha=0.12; ctx.fillStyle=it.color; ctx.fillRect(it.x-it.w/2,it.y-it.h/2,it.w,it.h); ctx.globalAlpha=1; ctx.strokeStyle=it.color; ctx.strokeRect(it.x-it.w/2,it.y-it.h/2,it.w,it.h); }
+        else if(it.type==='door'){ ctx.fillStyle=it.color; ctx.fillRect(it.x-18,it.y-6,36,12); ctx.fillStyle='#fff'; ctx.font='10px sans-serif'; ctx.fillText(it.id,it.x-14,it.y-10); }
+        else { ctx.fillStyle=it.color; ctx.globalAlpha=0.25; ctx.fillRect(it.x-it.w/2,it.y-it.h/2,it.w,it.h); ctx.globalAlpha=1; ctx.strokeStyle=it.color; ctx.strokeRect(it.x-it.w/2,it.y-it.h/2,it.w,it.h); ctx.fillStyle='#eee'; ctx.font='10px sans-serif'; ctx.fillText(it.id,it.x-it.w/2+2,it.y-it.h/2-3); }
+      }
+      // spawn marker
+      ctx.fillStyle='#4ade80'; ctx.beginPath(); ctx.arc(r.spawn.x,r.spawn.y,10,0,Math.PI*2); ctx.fill(); ctx.fillStyle='#fff'; ctx.fillText('spawn',r.spawn.x+12,r.spawn.y+4);
+      if(selected){ const it=items().find(i=>i.type===selected.type && i.id===selected.id); if(it){ ctx.strokeStyle='#fff'; ctx.lineWidth=2; ctx.strokeRect(it.x-it.w/2-4,it.y-it.h/2-4,it.w+8,it.h+8); } }
+      ctx.setTransform(1,0,0,1,0,0);
+      const v=validateRoomDefinition(r);
+      ctx.fillStyle='#fff'; ctx.font='13px sans-serif'; ctx.fillText(`${r.name} (${r.id}) ${v.ok?'✓ válida':'⚠ '+v.errors.length+' issues'}`, 12, canvas.height-12);
+    }
+    function worldPos(ev){ const rect=canvas.getBoundingClientRect(); return {x:(ev.clientX-rect.left)*(canvas.width/rect.width)/view.zoom - view.x - 40/view.zoom, y:(ev.clientY-rect.top)*(canvas.height/rect.height)/view.zoom - view.y - 40/view.zoom}; }
+    function pick(p){ const list=items().filter(i=>i.type==='prop'||i.type==='spawn'); for(const it of list.reverse()){ if(p.x>=it.x-it.w/2 && p.x<=it.x+it.w/2 && p.y>=it.y-it.h/2 && p.y<=it.y+it.h/2) return it; } return null; }
+    canvas.addEventListener('pointerdown',ev=>{ const p=worldPos(ev); const hit=pick(p); selected=hit?{type:hit.type,id:hit.id,index:hit.index}:null; if(hit){ drag={type:hit.type,id:hit.id,index:hit.index,ox:p.x-hit.x,oy:p.y-hit.y}; canvas.setPointerCapture(ev.pointerId); } syncForm(); draw(); });
+    canvas.addEventListener('pointermove',ev=>{ if(!drag) return; const p=worldPos(ev); const snap=Math.max(1,Number(document.getElementById('snap').value)||10); const nx=Math.round((p.x-drag.ox)/snap)*snap, ny=Math.round((p.y-drag.oy)/snap)*snap; const r=room(); if(drag.type==='spawn'){ r.spawn.x=nx; r.spawn.y=ny; } else if(drag.type==='prop'){ const pr=r.props[drag.index]; if(pr){ pr.x=nx; pr.y=ny; } } syncForm(); draw(); });
+    canvas.addEventListener('pointerup',()=>{ drag=null; });
+    function syncForm(){ const f=document.getElementById('selForm'); document.getElementById('selNone').style.display=selected?'none':'block'; f.style.display=selected?'block':'none'; document.getElementById('play').href=`../index.html?room=${encodeURIComponent(room().id)}`; document.getElementById('play').textContent=`▶ Probar ${room().id}`;
+      const list=document.getElementById('list'); list.innerHTML=''; for(const it of items().filter(i=>i.type!=='zone'||i.zoneKey==='enemySpawns'||i.zoneKey==='rewards')){ const d=document.createElement('div'); d.className='item'+(selected&&selected.id===it.id&&selected.type===it.type?' active':''); d.textContent=`${it.type}: ${it.id}`; d.onclick=()=>{ selected={type:it.type,id:it.id,index:it.index}; syncForm(); draw(); }; list.appendChild(d); }
+      if(!selected) return; const it=items().find(i=>i.type===selected.type&&i.id===selected.id); if(!it) return;
+      document.getElementById('fId').value=it.id; document.getElementById('fX').value=Math.round(it.x); document.getElementById('fY').value=Math.round(it.y); document.getElementById('fW').value=Math.round(it.w); document.getElementById('fH').value=Math.round(it.h);
+    }
+    document.getElementById('apply').onclick=()=>{ if(!selected) return; const r=room(); const nx=Number(document.getElementById('fX').value), ny=Number(document.getElementById('fY').value); if(selected.type==='spawn'){r.spawn.x=nx;r.spawn.y=ny;} else if(selected.type==='prop'){const p=r.props[selected.index]; if(p){p.x=nx;p.y=ny;}} sync(); };
+    document.getElementById('dup').onclick=()=>{ if(!selected||selected.type!=='prop') return; const r=room(); const p=r.props[selected.index]; if(!p) return; const c=JSON.parse(JSON.stringify(p)); c.id=c.id+'_copy'; c.x+=20; c.y+=20; r.props.push(c); selected={type:'prop',id:c.id,index:r.props.length-1}; sync(); };
+    document.getElementById('del').onclick=()=>{ if(!selected||selected.type!=='prop') return; const r=room(); r.props.splice(selected.index,1); selected=null; sync(); };
+    document.getElementById('export').onclick=()=>{ document.getElementById('io').value=JSON.stringify(room(),null,2); };
+    document.getElementById('copy').onclick=async()=>{ const t=document.getElementById('io').value; if(t) try{await navigator.clipboard.writeText(t);}catch{} };
+    document.getElementById('import').onclick=()=>{ try{ const d=JSON.parse(document.getElementById('io').value); if(!d||!d.id) throw new Error('sin id'); rooms[idx]=d; sel.options[idx].text=d.id+' — '+(d.name||''); sync(); }catch(e){ alert('JSON inválido: '+e.message); } };
+    function sync(){ sel.value=room().id; syncForm(); draw(); }
+    sync(); resize();
+  </script>
+</body>
+</html>

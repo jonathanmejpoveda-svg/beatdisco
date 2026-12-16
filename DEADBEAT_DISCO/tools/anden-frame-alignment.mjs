@@ -1,6 +1,6 @@
 // Transform canvas frames to a uniform world-unit viewport. This intentionally
 // does not mirror, erase the room, or claim identical render/presentation time.
-import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';import {chromium} from 'playwright-core';import {pathToFileURL} from 'node:url';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';import {pathToFileURL} from 'node:url';
 export function projectWorld(mode,sample,point){
  const v=sample.view,c=sample.canvas;if(!c||!v||!point)throw Error('Missing view, canvas or world point');
  const cssScale=mode==='original'?v.zoom:c.width/v.width,scale=cssScale*c.bufferWidth/c.width;
@@ -10,6 +10,7 @@ export function projectWorld(mode,sample,point){
  return {x:(point.x-left)*scale,y:(point.y-top)*scale,scale};
 }
 export async function alignAndenWindows(root='evidence/escenas/cierre-anden'){
+ const {chromium}=await import('playwright-core');
  const dir=`${root}/parejas`;mkdirSync(dir,{recursive:true});const summaries={};for(const side of ['original','modular'])summaries[side]=JSON.parse(readFileSync(`${root}/${side}-rafagas/resumen.json`));
  // Different attack patterns and unknown original death-age are deliberately
  // retained in the metadata rather than presented as equal animation phases.
