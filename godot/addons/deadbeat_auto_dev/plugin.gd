@@ -1,8 +1,8 @@
 @tool
 extends EditorPlugin
 
-const VALIDATE_ARGS := ["--headless", "--editor", "--quit"]
-const SMOKE_ARGS := ["--headless", "--script", "res://tests/smoke_test.gd"]
+const VALIDATE_ARGS := PackedStringArray(["--headless", "--editor", "--quit"])
+const SMOKE_ARGS := PackedStringArray(["--headless", "--script", "res://tests/smoke_test.gd"])
 
 func _enter_tree() -> void:
 	add_tool_menu_item("DEADBEAT AUTO DEV / Validar proyecto", _run_validation)
