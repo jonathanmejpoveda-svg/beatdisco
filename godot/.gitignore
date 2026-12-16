@@ -1,0 +1,9 @@
+# Godot generated/import cache
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
