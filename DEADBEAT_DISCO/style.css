@@ -64,3 +64,11 @@ body.scene-active .touch button{pointer-events:auto}
 .idle-preview-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:10px;color:#f3d9e7}
 .idle-preview-controls button{padding:6px 8px;border:1px solid #a7446c;background:#26101e;color:#fce9f0;font-size:10px;font-weight:800;cursor:pointer}
 .idle-preview-controls button[aria-pressed=true]{border-color:#67e8f9;color:#67e8f9}
+
+/* Shop/arsenal/lift panel enhancements */
+#shop-menu .overlay-content{width:min(760px,94%);max-height:92vh;overflow:auto}
+#shop-offers{max-width:none;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));max-height:52vh;overflow:auto;padding-right:4px}
+#shop-offers button{font-size:10px;padding:10px 12px;gap:8px}
+#shop-menu label[for="shop-replace"],#shop-menu select#shop-replace{display:block;margin-top:6px}
+#shop-menu select#shop-replace{width:min(320px,100%);background:#1b0d18;color:#fce9f0;border:1px solid #a7446c;padding:8px 10px}
+#shop-close{margin-top:12px}

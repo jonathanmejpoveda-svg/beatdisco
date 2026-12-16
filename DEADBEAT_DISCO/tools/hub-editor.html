@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DEADBEAT DISCO — Hub Editor</title>
+  <style>
+    body{margin:0;background:#120b18;color:#f4eef2;font-family:system-ui,sans-serif;display:grid;grid-template-columns:320px 1fr;height:100vh}
+    aside{padding:14px;border-right:1px solid #3a2a36;overflow:auto;background:#17101a}
+    h1{font-size:16px;margin:0 0 8px;color:#ff4f9a} h2{font-size:12px;margin:14px 0 6px;color:#f5d7e4;letter-spacing:.08em;text-transform:uppercase}
+    .row{display:flex;gap:6px;margin:4px 0;align-items:center} label{font-size:12px;min-width:54px;color:#d8cad2}
+    input,select,button,textarea{font:inherit;font-size:12px;background:#241822;color:#f4eef2;border:1px solid #4a3444;border-radius:6px;padding:6px}
+    input[type=number]{width:72px} input[type=text]{width:100%}
+    button{cursor:pointer;background:#3a1830} button:hover{background:#5a2348}
+    #list{max-height:28vh;overflow:auto;border:1px solid #33242f;border-radius:8px}
+    .item{padding:6px 8px;border-bottom:1px solid #2a1d27;cursor:pointer;font-size:12px}
+    .item:hover,.item.active{background:#3a1830}
+    main{position:relative;overflow:hidden}
+    canvas{width:100%;height:100%;display:block;background:#090713}
+    .hint{font-size:11px;color:#b9aab4;line-height:1.4;margin:6px 0}
+    textarea{width:100%;min-height:120px;resize:vertical}
+    .pill{display:inline-block;padding:2px 6px;border-radius:999px;background:#2a1d27;font-size:11px;margin-left:6px}
+  </style>
+</head>
+<body>
+  <aside>
+    <h1>Hub Editor <span class="pill">interno</span></h1>
+    <p class="hint">Herramienta de ajuste del HUB. Arrastra props/estaciones sobre el plano. Exporta JSON para aplicar cambios en <code>src/hub.js</code>.</p>
+    <div class="row"><label>Vista</label><select id="layer"><option value="all">Todo</option><option value="props">Props</option><option value="stations">Estaciones</option><option value="zones">Zonas</option><option value="lights">Luces</option></select></div>
+    <div class="row"><label>Snap</label><input id="snap" type="number" value="5" min="1" max="100"></div>
+    <h2>Elementos</h2>
+    <div id="list"></div>
+    <h2>Selección</h2>
+    <div id="selNone" class="hint">Ningún elemento seleccionado.</div>
+    <div id="selForm" style="display:none">
+      <div class="row"><label>ID</label><input id="fId" type="text" readonly></div>
+      <div class="row"><label>X</label><input id="fX" type="number"><label>Y</label><input id="fY" type="number"></div>
+      <div class="row"><label>W</label><input id="fW" type="number"><label>H</label><input id="fH" type="number"></div>
+      <div class="row"><label>Radius</label><input id="fR" type="number"></div>
+      <div class="row"><label>Sólido</label><select id="fSolid"><option value="keep">mantener</option><option value="none">no sólido</option><option value="rect">rect</option></select></div>
+      <div class="row"><label>SW</label><input id="fSW" type="number"><label>SH</label><input id="fSH" type="number"></div>
+      <div class="row"><button id="apply">Aplicar</button><button id="dup">Duplicar</button><button id="del">Borrar</button></div>
+    </div>
+    <h2>Exportar / importar</h2>
+    <div class="row"><button id="export">Exportar JSON</button><button id="copy">Copiar</button></div>
+    <div class="row"><button id="import">Importar JSON</button></div>
+    <textarea id="io" spellcheck="false" placeholder="El JSON exportado aparece aquí."></textarea>
+    <p class="hint">Para aplicar: sustituye los arrays correspondientes en <code>src/hub.js</code> (props/stations/zones/lights/markings) con los valores exportados. El motor no requiere cambios.</p>
+  </aside>
+  <main><canvas id="c"></canvas></main>
+  <script type="module">
+    import {HUB_STATIONS,HUB_ZONES,HUB_PROPS,HUB_LIGHTS,HUB_MARKINGS,HUB_SIZE,HUB_SPAWN,hubLayoutSnapshot} from '../src/hub.js';
+    const canvas=document.getElementById('c');
+    const ctx=canvas.getContext('2d');
+    const state={
+      stations:JSON.parse(JSON.stringify(HUB_STATIONS)),
+      zones:JSON.parse(JSON.stringify(HUB_ZONES)),
+      props:JSON.parse(JSON.stringify(HUB_PROPS)),
+      lights:JSON.parse(JSON.stringify(HUB_LIGHTS)),
+      markings:JSON.parse(JSON.stringify(HUB_MARKINGS)),
+      selected:null, // {type,index}
+      drag:null,
+      view:{x:0,y:0,zoom:0.45},
+    };
+    function resize(){const r=canvas.getBoundingClientRect(); const dpr=Math.min(devicePixelRatio||1,2); canvas.width=Math.max(1,Math.floor(r.width*dpr)); canvas.height=Math.max(1,Math.floor(r.height*dpr)); draw(); }
+    window.addEventListener('resize',resize);
+    function allItems(){
+      const layer=document.getElementById('layer').value;
+      const items=[];
+      if(layer==='all'||layer==='zones') state.zones.forEach((z,i)=>items.push({type:'zone',index:i,id:z.id,name:z.name,x:z.cx,y:z.cy,w:z.w,h:z.h,color:z.color}));
+      if(layer==='all'||layer==='props') state.props.forEach((p,i)=>items.push({type:'prop',index:i,id:p.id,name:p.arch||p.sprite||p.id,x:p.x,y:p.y,w:p.width||p.w||60,h:p.height||p.h||60,color:p.solid?'#facc15':'#8b8295'}));
+      if(layer==='all'||layer==='stations') state.stations.forEach((s,i)=>items.push({type:'station',index:i,id:s.id,name:s.label,x:s.x,y:s.y,r:s.radius,color:s.color}));
+      if(layer==='all'||layer==='lights') state.lights.forEach((l,i)=>items.push({type:'light',index:i,id:l.id,name:l.id,x:l.x,y:l.y,r:l.r,color:l.color}));
+      return items;
+    }
+    function draw(){
+      const {width,height}=canvas; ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,width,height); ctx.fillStyle='#090713'; ctx.fillRect(0,0,width,height);
+      const z=state.view.zoom; ctx.setTransform(z,0,0,z,state.view.x*z,state.view.y*z);
+      // room
+      ctx.strokeStyle='#f43f8e'; ctx.lineWidth=3; ctx.strokeRect(0,0,HUB_SIZE.width,HUB_SIZE.height);
+      // octagon
+      const rx=290,ry=265,rw=1920,rh=1320,cut=210; const pts=[[rx+cut,ry],[rx+rw-cut,ry],[rx+rw,ry+cut],[rx+rw,ry+rh-cut],[rx+rw-cut,ry+rh],[rx+cut,ry+rh],[rx,ry+rh-cut],[rx,ry+cut]];
+      ctx.beginPath(); pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y)); ctx.closePath(); ctx.fillStyle='rgba(30,20,40,0.8)'; ctx.fill(); ctx.strokeStyle='#be2767'; ctx.lineWidth=4; ctx.stroke();
+      // grid
+      ctx.strokeStyle='rgba(255,255,255,0.05)'; ctx.lineWidth=1; for(let x=0;x<=HUB_SIZE.width;x+=100){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,HUB_SIZE.height);ctx.stroke();} for(let y=0;y<=HUB_SIZE.height;y+=100){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(HUB_SIZE.width,y);ctx.stroke();}
+      // zones
+      for(const zn of state.zones){ ctx.strokeStyle=zn.color; ctx.globalAlpha=0.35; ctx.strokeRect(zn.cx-zn.w/2,zn.cy-zn.h/2,zn.w,zn.h); ctx.globalAlpha=0.8; ctx.fillStyle=zn.color; ctx.font='bold 16px sans-serif'; ctx.fillText(zn.id+' '+zn.name, zn.cx-zn.w/2+6, zn.cy-zn.h/2+18); }
+      ctx.globalAlpha=1;
+      // markings
+      for(const m of state.markings){ ctx.globalAlpha=0.2; ctx.fillStyle=m.color||'#fff'; ctx.fillRect(m.x,m.y,m.w,m.h); }
+      ctx.globalAlpha=1;
+      // props
+      for(const p of state.props){ const w=p.width||p.w||60,h=p.height||p.h||60; ctx.fillStyle=p.solid?'rgba(250,204,21,0.18)':'rgba(150,140,160,0.12)'; ctx.strokeStyle=p.solid?'#facc15':'#8b8295'; ctx.lineWidth=2; ctx.fillRect(p.x-w/2,p.y-h/2,w,h); ctx.strokeRect(p.x-w/2,p.y-h/2,w,h); if(p.solid){ ctx.strokeStyle='rgba(255,100,100,0.6)'; const sw=p.solid.w||w,sh=p.solid.h||h; ctx.strokeRect(p.x-sw/2,p.y-sh/2,sw,sh); } ctx.fillStyle='#e8dde4'; ctx.font='10px sans-serif'; ctx.fillText(p.id,p.x-w/2+2,p.y-h/2-4); }
+      // stations
+      for(const s of state.stations){ ctx.beginPath(); ctx.arc(s.x,s.y,s.radius||100,0,Math.PI*2); ctx.fillStyle='rgba(34,211,238,0.07)'; ctx.fill(); ctx.strokeStyle=s.color||'#22d3ee'; ctx.lineWidth=2; ctx.stroke(); ctx.fillStyle=s.color||'#fff'; ctx.font='bold 12px sans-serif'; ctx.fillText(s.id+': '+s.label,s.x-s.radius+4,s.y-4); }
+      // lights
+      for(const l of state.lights){ ctx.beginPath(); ctx.arc(l.x,l.y,l.r||100,0,Math.PI*2); ctx.strokeStyle=l.color||'#fff'; ctx.globalAlpha=0.25; ctx.lineWidth=2; ctx.stroke(); ctx.globalAlpha=1; ctx.fillStyle=l.color; ctx.fillText('💡'+l.id,l.x+4,l.y); }
+      // spawn
+      ctx.fillStyle='#4ade80'; ctx.beginPath(); ctx.arc(HUB_SPAWN.x,HUB_SPAWN.y,14,0,Math.PI*2); ctx.fill(); ctx.fillStyle='#fff'; ctx.fillText('SPAWN',HUB_SPAWN.x+16,HUB_SPAWN.y+4);
+      // selected
+      if(state.selected){ const it=getSelected(); if(it){ ctx.strokeStyle='#ffffff'; ctx.lineWidth=3; if(it.type==='station'||it.type==='light'){ ctx.beginPath(); ctx.arc(it.x,it.y,(it.r||60)+4,0,Math.PI*2); ctx.stroke(); } else { const w=it.w||60,h=it.h||60; ctx.strokeRect(it.x-w/2-4,it.y-h/2-4,w+8,h+8); } } }
+      ctx.setTransform(1,0,0,1,0,0);
+    }
+    function getSelected(){ if(!state.selected) return null; const {type,index}=state.selected; const arr=type==='prop'?state.props:type==='station'?state.stations:type==='zone'?state.zones:state.lights; const o=arr[index]; if(!o) return null; if(type==='zone') return {type,index,id:o.id,x:o.cx,y:o.cy,w:o.w,h:o.h,r:0,obj:o}; if(type==='station') return {type,index,id:o.id,x:o.x,y:o.y,w:0,h:0,r:o.radius,obj:o}; if(type==='light') return {type,index,id:o.id,x:o.x,y:o.y,w:0,h:0,r:o.r,obj:o}; return {type,index,id:o.id,x:o.x,y:o.y,w:o.width||o.w||60,h:o.height||o.h||60,r:0,obj:o}; }
+    function refreshList(){ const list=document.getElementById('list'); list.innerHTML=''; for(const it of allItems()){ const div=document.createElement('div'); div.className='item'+(state.selected&&state.selected.type===it.type&&state.selected.index===it.index?' active':''); div.textContent=`${it.type}: ${it.id}`; div.onclick=()=>{ state.selected={type:it.type,index:it.index}; syncForm(); refreshList(); draw(); }; list.appendChild(div); } }
+    function syncForm(){ const it=getSelected(); const f=document.getElementById('selForm'); document.getElementById('selNone').style.display=it?'none':'block'; f.style.display=it?'block':'none'; if(!it) return; document.getElementById('fId').value=it.id||''; document.getElementById('fX').value=Math.round(it.x); document.getElementById('fY').value=Math.round(it.y); document.getElementById('fW').value=Math.round(it.w||0); document.getElementById('fH').value=Math.round(it.h||0); document.getElementById('fR').value=Math.round(it.r||0); const sol=document.getElementById('fSolid'); sol.value=it.obj.solid===false?'none':(it.obj.solid?'rect':'keep'); document.getElementById('fSW').value=it.obj.solid?.w||0; document.getElementById('fSH').value=it.obj.solid?.h||0; }
+    function worldPos(ev){ const r=canvas.getBoundingClientRect(); return {x:(ev.clientX-r.left)*(canvas.width/r.width)/state.view.zoom - state.view.x, y:(ev.clientY-r.top)*(canvas.height/r.height)/state.view.zoom - state.view.y}; }
+    function pickAt(p){ const items=allItems().reverse(); for(const it of items){ if(it.type==='station'||it.type==='light'){ if(Math.hypot(p.x-it.x,p.y-it.y) <= Math.max(20,(it.r||30))) return {type:it.type,index:it.index}; } else { const w=it.w||60,h=it.h||60; if(p.x>=it.x-w/2 && p.x<=it.x+w/2 && p.y>=it.y-h/2 && p.y<=it.y+h/2) return {type:it.type,index:it.index}; } } return null; }
+    canvas.addEventListener('pointerdown',ev=>{ const p=worldPos(ev); const hit=pickAt(p); state.selected=hit; if(hit){ const it=getSelected(); state.drag={type:hit.type,index:hit.index,ox:p.x-it.x,oy:p.y-it.y}; canvas.setPointerCapture(ev.pointerId); } syncForm(); refreshList(); draw(); });
+    canvas.addEventListener('pointermove',ev=>{ if(!state.drag) return; const p=worldPos(ev); const snap=Math.max(1,Number(document.getElementById('snap').value)||5); const nx=Math.round((p.x-state.drag.ox)/snap)*snap; const ny=Math.round((p.y-state.drag.oy)/snap)*snap; const it=getSelected(); if(!it) return; if(it.type==='zone'){ it.obj.cx=nx; it.obj.cy=ny; } else { it.obj.x=nx; it.obj.y=ny; } syncForm(); draw(); });
+    canvas.addEventListener('pointerup',()=>{ state.drag=null; });
+    canvas.addEventListener('wheel',ev=>{ ev.preventDefault(); const factor=ev.deltaY<0?1.1:0.9; state.view.zoom=Math.max(0.15,Math.min(2,state.view.zoom*factor)); draw(); },{passive:false});
+    document.getElementById('apply').onclick=()=>{ const it=getSelected(); if(!it) return; const nx=Number(document.getElementById('fX').value), ny=Number(document.getElementById('fY').value); if(it.type==='zone'){ it.obj.cx=nx; it.obj.cy=ny; it.obj.w=Number(document.getElementById('fW').value)||it.obj.w; it.obj.h=Number(document.getElementById('fH').value)||it.obj.h; } else { it.obj.x=nx; it.obj.y=ny; }
+      if(it.type==='station'){ it.obj.radius=Number(document.getElementById('fR').value)||it.obj.radius; }
+      if(it.type==='light'){ it.obj.r=Number(document.getElementById('fR').value)||it.obj.r; }
+      if(it.type==='prop'){ if(document.getElementById('fW').value) it.obj.width=Number(document.getElementById('fW').value); if(document.getElementById('fH').value) it.obj.height=Number(document.getElementById('fH').value); const sol=document.getElementById('fSolid').value; if(sol==='none') it.obj.solid=false; else if(sol==='rect') it.obj.solid={w:Number(document.getElementById('fSW').value)||60,h:Number(document.getElementById('fSH').value)||40}; }
+      draw(); refreshList(); };
+    document.getElementById('del').onclick=()=>{ const s=state.selected; if(!s) return; const arr=s.type==='prop'?state.props:s.type==='station'?state.stations:s.type==='zone'?state.zones:state.lights; arr.splice(s.index,1); state.selected=null; syncForm(); refreshList(); draw(); };
+    document.getElementById('dup').onclick=()=>{ const it=getSelected(); if(!it) return; const copy=JSON.parse(JSON.stringify(it.obj)); copy.id=(copy.id||'item')+'_copy'; if(copy.x!=null) copy.x+=20; if(copy.y!=null) copy.y+=20; if(copy.cx!=null) copy.cx+=20; if(copy.cy!=null) copy.cy+=20; const arr=it.type==='prop'?state.props:it.type==='station'?state.stations:it.type==='zone'?state.zones:state.lights; arr.push(copy); state.selected={type:it.type,index:arr.length-1}; syncForm(); refreshList(); draw(); };
+    document.getElementById('export').onclick=()=>{ const out={size:HUB_SIZE, spawn:HUB_SPAWN, zones:state.zones, stations:state.stations, props:state.props, lights:state.lights, markings:state.markings}; document.getElementById('io').value=JSON.stringify(out,null,2); };
+    document.getElementById('copy').onclick=async()=>{ const t=document.getElementById('io').value; if(!t) return; try{ await navigator.clipboard.writeText(t); }catch{} };
+    document.getElementById('import').onclick=()=>{ try{ const d=JSON.parse(document.getElementById('io').value); if(Array.isArray(d.zones)) state.zones=d.zones; if(Array.isArray(d.stations)) state.stations=d.stations; if(Array.isArray(d.props)) state.props=d.props; if(Array.isArray(d.lights)) state.lights=d.lights; if(Array.isArray(d.markings)) state.markings=d.markings; state.selected=null; syncForm(); refreshList(); draw(); }catch(e){ alert('JSON inválido: '+e.message); } };
+    document.getElementById('layer').onchange=()=>{ refreshList(); draw(); };
+    refreshList(); resize();
+  </script>
+</body>
+</html>

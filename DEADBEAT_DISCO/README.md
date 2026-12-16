@@ -18,6 +18,7 @@ npm start
 - Los botones táctiles aparecen en dispositivos de puntero grueso. El mapa muestra el grafo entero y sus tipos, no el sistema de descubrimiento original.
 - Un guardado independiente `deadbeat_modular_v1` almacena planta, sala, posición, enemigos y progreso en `localStorage`, aproximadamente una vez por segundo. No toca ni importa los guardados de la build conservada. El último intervalo puede perderse al cerrar bruscamente o si el navegador suspende el bucle; si el almacenamiento no está disponible no se guarda. Para empezar desde cero, usar Nueva partida.
 - `?demo=1` conserva la demostración anterior de dos salas y no lee ni borra el guardado de campaña. El enlace «Abrir build HTML conservada» sirve la build monolítica en `/legacy`. Esta contiene un script inyectado al final que solicita `/cdn-cgi/challenge-platform/scripts/jsd/main.js` (404 en el servidor local); no se ha alterado la fuente.
+- **R** tras morir o completar el núcleo devuelve al refugio manteniendo el progreso desbloqueado.
 
 ## Recuperación y procedencia
 
@@ -32,7 +33,7 @@ npm start
 
 ## Implementación y limitaciones
 
-`src/campaign.js` conecta catálogos, grafo, salas, cámara, movimiento, disparos, enemigos, créditos, avance de planta y guardado. Dancer, sprinter, tanque y speaker tienen adaptaciones parciales de sus estados originales; las oleadas, valores de vida, daño de contacto, premios, composición de tienda, condiciones de avance y combate de residente son **adaptaciones**. El disparo usa campos de daño, cadencia, velocidad y número de proyectiles recuperados, pero la escala de daño es adaptada: la build original aplica `damage/23` antes de otras fórmulas; aquí se usa `damage` directamente con vidas aproximadas. Tampoco reproduce todas las fórmulas, mejoras ni efectos. Las 121 armas están en datos, no son 121 armas jugables. Los diez residentes tienen patrones conectados parcialmente; faltan reglas originales de sus encuentros, combate cuerpo a cuerpo, estados especiales, animaciones completas, música de campaña y mezcla completa, economía, tienda completa, objetivos, pactos, diálogos completos, resto de cinemáticas, HUB completo o guardados de la build.
+`src/campaign.js` conecta catálogos, grafo, salas, cámara, movimiento, disparos, enemigos, créditos, avance de planta y guardado. Dancer, sprinter, tanque y speaker tienen adaptaciones parciales de sus estados originales; las oleadas, valores de vida, daño de contacto, premios, composición de tienda, condiciones de avance y combate de residente son **adaptaciones**. El disparo usa campos de daño, cadencia, velocidad, proyectiles, alcance (`life`) y rebotes (`bounces`) recuperados del catálogo; la escala de daño sigue siendo adaptada: la build original aplica `damage/23` antes de otras fórmulas, aquí se usa `damage` directamente con vidas aproximadas. Las 121 armas del catálogo son seleccionables/usables en la adaptación (arsenal del HUB y cabina de planta), con límite de dos armas equipadas; no se han portado todas las fórmulas, pasivos, mejoras ni economía completa de la build. Los diez residentes tienen patrones conectados parcialmente; faltan reglas originales de sus encuentros, combate cuerpo a cuerpo completo, estados especiales, animaciones completas, música de campaña y mezcla completa, moneda permanente, objetivos, pactos, diálogos completos y parte de las cinemáticas internas.
 
 El render sigue siendo Canvas 2D con Y-sort, sprites y materiales recuperados, cámara y sombras aproximadas. No reproduce toda la composición ni iluminación. El contorno de sala admite polígonos cóncavos y convexos con resolución por candidatos; los props usan círculos y rectángulos alineados. Los anclajes de puerta siguen la selección de aristas de la fuente, pero sus representaciones visuales y transición son aproximadas. Hay huecos de funcionalidad geométrica: no hay SAT polígono-polígono, resolución dinámica general ni detección continua exacta. El generador de grafo está recuperado, pero la generación integral y validación de geometría y colocación del juego no lo están. El proyecto no es independiente del HTML padre para extraer las imágenes.
 
@@ -60,13 +61,29 @@ Ver `INFORME_FINAL.md` para resultados y límites de validación. El smoke headl
 
 `src/enemy-ai.js` conserva las fórmulas base y probabilidades estándar de `iu` para los cuatro tipos. En campaña se usa esa elección, con una semilla determinista de adaptación y sin el director ni el filtro por planta original, para seleccionar los cuatro tipos, con comportamientos parciales. El sprinter usa radio/velocidad y vida base originales (vida multiplicada por 23 para compensar la escala actual de armas), y una adaptación de las fases `stalk`, `windup`, `dash` y `recover` de `eu`. El tanque incorpora las fases `advance`, `windup`, `charge` y `recover` con estadísticas base en la misma escala. Ambos usan las imágenes originales `fanatic` y `chef`. Se simplificaron navegación, selección de turnos, predicción y colisión; no se portaron élites, guardianes, variantes ni director; dancer y speaker siguen siendo parciales. La composición y número de enemigos por sala siguen siendo aproximados.
 
-### Refugio integrado parcialmente
+### Refugio / HUB (reconstrucción fase HUB 01)
 
-Nueva partida comienza en `THE LAST AFTERPARTY`: el contorno octogonal, punto de aparición y seis estaciones usan coordenadas de `buildHubSpace`. Acércate a la grieta sur y pulsa **E** para entrar; tras despejar al residente pulsa **E** para volver y abrir la planta siguiente. La grieta accede directamente a la última planta abierta (el selector original aún no está portado). Se conservan los guardados anteriores sin refugio y se guarda ubicación y desbloqueo en los nuevos. Dos personajes muestran líneas originales; el resto de estaciones indica explícitamente que su interacción está pendiente. No están portados el decorado completo, diálogo narrativo, invasión, selector, animación de transición ni extracción con baliza originales; la colocación visual de las imágenes y el retorno son adaptaciones.
+Nueva partida comienza en `THE LAST AFTERPARTY` (hub `hub_afterparty`, contorno octogonal conservado, spawn central). El HUB se reconstruyó como espacio físico explorable (dirección: fusión industrial + discoteca infernal) con zonas conectadas:
 
-### Cabina de campaña (parcial)
+- **A Núcleo central**: spawn y orientación, medallón/crest y zona de paso.
+- **B Arsenal de Caronte** (`arsenal`): mostrador físico + panel de arsenal existente (catálogo completo, compra/reequipación, arma equipada, créditos). Sin duplicar economía.
+- **C La Cabina / Barra** (`cabina`, `bar`): cabina con ofertas sembradas (compra/sustitución con el sistema de tienda existente) y barra de Caronte Jr. (cura por 50 CR, interacción existente).
+- **D Grieta** (`lift`): estructura física sur con pórtico/energía; abre selector de círculos desbloqueados y lanza descenso a campaña (sistema existente).
+- **E DJ / Virgilio** (`dj`): cabina física con interacción de diálogo existente.
+- **F Arcade** (`arcade`): zona física de récords.
+- **G Progresión / Sellos** (`seals`): abre el panel de progresión existente (fichas, mejoras permanentes, récords, sellos/estadísticas/campaña) sin duplicar datos.
 
-En una sala `LA CABINA`, **E** abre una tienda con M1911 inicial y ofertas de MP-40 y Olympia (las únicas otras armas actualmente conectadas). El coste sigue `min(1100, ja[id].cost + 25*floor)` de `Dg`; el límite de dos armas, sustitución explícita, créditos y artículos vendidos se guardan en el progreso modular. Guardados antiguos conservan sus tres armas previas. El surtido fijo de dos armas, interfaz, premios de sala y combate son adaptaciones: no se han portado la selección de surtido, pasivos, mejoras, moneda permanente ni toda la economía y tienda de la build.
+**Interacciones:** proximidad + `[E]` / toque (data-action interact); indicador contextual por estación; compras usan créditos/sistemas existentes; progreso se conserva al entrar/salir del HUB. El selector de círculos usa el desbloqueo real (`unlockedFloor`).
+
+**Persistencia/compatibilidad:** no se cambió el formato de guardado (campos nuevos previos ya eran aditivos); las partidas antiguas mantienen armas/créditos/círculos/progreso. La posición/estado en HUB se guarda en `deadbeat_modular_v1`.
+
+**Herramienta de ajuste:** `tools/hub-editor.html` (abrir con el servidor) permite arrastrar/editar zonas, props, estaciones y luces y exportar JSON para aplicar en `src/hub.js` sin reescribir el motor.
+
+**Limitaciones reales del HUB:** no hay cinemática interna nueva del HUB; diálogos son los existentes/adaptados; el "invasión/extracción con baliza" original no está portada; la ambientación es procedural + assets recuperados (no composición 1:1 del original); no se reconstruyeron niveles de campaña.
+
+### Cabina y arsenal (adaptación)
+
+En una sala `LA CABINA`, **E** abre una tienda con ofertas seleccionadas por planta a partir del catálogo completo (incluyendo MP-40 y Olympia) y precio `min(1100, coste + 25*planta)`. En el HUB, la estación **ARSENAL DE CARONTE** abre el catálogo completo para comprar o reequipar armas ya obtenidas. El límite es de dos armas equipadas, con sustitución explícita; créditos, armas propias y compras de planta se guardan en el progreso modular. Guardados antiguos conservan sus armas previas. La selección/economía sigue siendo una adaptación: no se han portado pasivos, mejoras, moneda permanente ni toda la economía de la build.
 
 ### Audio recuperado parcialmente
 
@@ -75,6 +92,39 @@ El botón **Activar audio** (menú o pausa) requiere una interacción del usuari
 ### Secuencias de apertura y descenso
 
 `dd-opening-24` se recupera con `npm run recover:opening`; solo se adapta el puente de activación/volumen de audio para respetar los controles modulares. Los 16 recursos de la secuencia se recuperan del mapa portable mediante `npm run assets`; el servidor de este proyecto sirve sus rutas originales. Nueva partida reproduce la introducción de 32 segundos y la grieta reproduce el descenso de 4,6 segundos antes de entrar en campaña. Espacio o clic permiten saltarlas tras 0,4 segundos. El tiempo de juego se detiene durante la secuencia. La conexión con el HUB modular es una adaptación; `dd-cine-24`, cinemáticas narrativas internas, residentes y transiciones restantes no están portadas.
+
+### HUB 02 — escala, cámara y redistribución espacial
+
+Segunda pasada sobre el HUB físico existente; conserva sus IDs, sistemas e interacciones (no se cambió economía, armas, progreso ni el formato de guardado). Área de juego ampliada de 2500×1860 a **3550×2600**, con props/stations redistribuidos sobre la composición original; la pista central queda despejada, el arco de la Grieta se desplazó hacia el sur y las columnas de los pasillos Este/Oeste se recolocaron para abrir circulación. El punto seguro de entrada ahora usa el spawn del HUB actualizado.
+
+La cámara de juego del HUB pasa a `h/900` (limitada a 0,72–0,94), mantiene seguimiento del jugador y límites del mundo; la tecla **O** alterna el encuadre general del mapa. Al acercarse a Virgilio, un offset suave muestra el escenario sin tapar al jugador. El candelabro/disco se dibuja antes que los actores para que no oculte personajes ni avisos. El HUD y las interacciones existentes siguen igual.
+
+**Validación visual real:** capturas del Canvas en Chromium a 1280×800; se entró al HUB jugable y se recorrieron las zonas con eventos WASD reales, sin teletransportar ni inyectar posición/estado. Ver `evidence/hub-02/README.md` para las diez capturas, el registro de verificaciones y la comparación con `evidence/escenas/fase-dinamica/escenas/hub-modular.jpg` (captura HUB 01).
+
+- Vista general: `evidence/hub-02/01-hub-overview.png` (tecla O)
+- Núcleo central: `evidence/hub-02/02-central-core.png`
+- DJ/Virgilio: `evidence/hub-02/03-dj.png`
+- Arsenal: `evidence/hub-02/04-arsenal.png`
+- Cabina: `evidence/hub-02/05-cabina.png`
+- Progresión/sellos: `evidence/hub-02/06-seals.png`
+- Grieta: `evidence/hub-02/07-lift.png`
+- Arcade: `evidence/hub-02/08-arcade.png`
+- Escala jugador/arquitectura: `evidence/hub-02/09-player-scale.png`
+- Barra: `evidence/hub-02/10-bar.png`
+
+Se verificó navegación a las siete funciones, incluidas la Barra y la Grieta sin descender. DJ respondió con diálogo; Arsenal y Cabina abrieron sus paneles; Arcade y Progresión respondieron. La Barra se dejó sin activar para no cambiar salud/créditos. No se compró ni alteró economía, armas, guardado o progreso.
+
+### Fase Level Design 01 — Biblioteca de 20 salas (Piso 1)
+
+Se definieron 20 salas artesanales únicas del Piso 1 (`src/floor1-rooms.js`) con ficha completa (identidad, arquitectura, conexiones, gameplay, presentación, rendimiento) y compilación al motor existente (`src/room-library.js`). No se ha integrado la selección aleatoria de 10 salas ni el generador completo de campaña; la estructura queda preparada para esa fase.
+
+- Galería visual/estructural (20 salas): abrir `http://localhost:3000/tools/rooms-gallery.html`
+- Editor/inspección por sala (arrastrar props/spawn, exportar JSON): `http://localhost:3000/tools/room-editor.html`
+- Preview jugable de una sala (movimiento + combate real del motor): `http://localhost:3000/index.html?room=f1_reception` (cambiar el id).
+
+IDs: `f1_reception`, `f1_machinery_nave`, `f1_column_gallery`, `f1_pressure_chamber`, `f1_loading_patio`, `f1_catwalk`, `f1_workshop`, `f1_archive`, `f1_generator`, `f1_interchange`, `f1_arena`, `f1_ambush`, `f1_cooling`, `f1_electrical`, `f1_waste`, `f1_ritual`, `f1_reward`, `f1_surveillance`, `f1_transition`, `f1_guardian`.
+
+Validación: `node --test tests/floor1-rooms.test.js` (estructura, compilación, contornos/spawn, puertas, movimiento dentro de límite, smoke de combate/preview).
 
 ### Prueba automatizada con entradas reales
 

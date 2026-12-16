@@ -20679,15 +20679,23 @@
       ],
       "visiblePixels": 18520,
       "extractedPath": "assets/extracted/all/577.webp",
-      "modularIds": [],
+      "modularIds": [
+        "descent_abyssal_lift_pad"
+      ],
       "modularPaths": [],
       "loaded": false,
       "integrated": false,
-      "usage": [],
+      "usage": [
+        {
+          "file": "src/source-floor-methods-original.js",
+          "kind": "runtime-reference"
+        }
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
-      "functionalValidation": "not-established-by-inventory"
+      "functionalValidation": "not-established-by-inventory",
+      "path": "assets/extracted/descent_abyssal_lift_pad.webp"
     },
     {
       "id": "__DD_IMAGES_R1[578]",
@@ -22427,15 +22435,23 @@
       ],
       "visiblePixels": 2280,
       "extractedPath": "assets/extracted/all/629.webp",
-      "modularIds": [],
+      "modularIds": [
+        "cine_pa_horn_speaker"
+      ],
       "modularPaths": [],
       "loaded": false,
       "integrated": false,
-      "usage": [],
+      "usage": [
+        {
+          "file": "src/source-cine-original.js",
+          "kind": "runtime-reference"
+        }
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
-      "functionalValidation": "not-established-by-inventory"
+      "functionalValidation": "not-established-by-inventory",
+      "path": "assets/extracted/cine_pa_horn_speaker.webp"
     },
     {
       "id": "__DD_IMAGES_R1[630]",
@@ -22457,15 +22473,23 @@
       ],
       "visiblePixels": 3054,
       "extractedPath": "assets/extracted/all/630.webp",
-      "modularIds": [],
+      "modularIds": [
+        "hub_bouncer_npc"
+      ],
       "modularPaths": [],
       "loaded": false,
       "integrated": false,
-      "usage": [],
+      "usage": [
+        {
+          "file": "src/source-cine-original.js",
+          "kind": "runtime-reference"
+        }
+      ],
       "sourceOpeningReferences": [],
       "visualPixelComparison": false,
       "observedInGame": null,
-      "functionalValidation": "not-established-by-inventory"
+      "functionalValidation": "not-established-by-inventory",
+      "path": "assets/extracted/hub_bouncer_npc.webp"
     },
     {
       "id": "__DD_IMAGES_R1[631]",
